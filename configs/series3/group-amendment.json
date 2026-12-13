@@ -1,0 +1,5 @@
+{
+  "protocol": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+  "sha": "37f6c3d671ec4e1b50838b390f4d36f1273546f8fcb4752301319557ab33dad6",
+  "reason": "exact equality assertion for h0 and V0 failed at step 75 before first checkpoint. Enforce shared decoded V0 by broadcast, log pre-broadcast spread; unchanged targets and objectives. Discard incomplete 74 steps."
+}

@@ -1,0 +1,115 @@
+{
+  "scope": "Known history before registration, research and submission working copies. Text search plus integer seed/world arrays. Excludes Git internals, caches, virtual environments and tracking directories.",
+  "range": [
+    18000000,
+    18000999
+  ],
+  "matches_as_world_seeds": 0,
+  "decimal_false_positives": [
+    "Series 3 training.csv: 0.18000442",
+    "Series 3 K4-Control updates.csv: 0.18000442"
+  ],
+  "unknown": "Offline collector seeds",
+  "observed_numeric_array_ranges_including_training_seeds": [
+    [
+      0,
+      0
+    ],
+    [
+      837461,
+      837461
+    ],
+    [
+      910000,
+      910009
+    ],
+    [
+      934700,
+      934999
+    ],
+    [
+      935100,
+      935219
+    ],
+    [
+      935400,
+      935699
+    ],
+    [
+      935800,
+      936099
+    ],
+    [
+      937400,
+      937699
+    ],
+    [
+      938500,
+      938799
+    ],
+    [
+      939000,
+      939299
+    ],
+    [
+      939400,
+      939699
+    ],
+    [
+      958000,
+      958299
+    ],
+    [
+      962000,
+      962299
+    ],
+    [
+      6121201,
+      6121205
+    ],
+    [
+      6121298,
+      6121299
+    ],
+    [
+      16000000,
+      16000899
+    ],
+    [
+      16100000,
+      16100299
+    ],
+    [
+      106121201,
+      106121205
+    ],
+    [
+      106121299,
+      106121299
+    ]
+  ],
+  "scanned": {
+    "research/py": 416,
+    "research/json": 796,
+    "research/md": 7,
+    "research/toml": 1,
+    "research/npz": 3951,
+    "research/jsonl": 5,
+    "research/sh": 1,
+    "research/csv": 275,
+    "research/npy": 29,
+    "research/log": 61,
+    "research/txt": 1,
+    "research/ps1": 1,
+    "submission/py": 58,
+    "submission/json": 148,
+    "submission/md": 7,
+    "submission/toml": 1,
+    "submission/npz": 165,
+    "submission/txt": 1,
+    "submission/csv": 25,
+    "submission/jsonl": 1,
+    "submission/log": 3,
+    "submission/sh": 3
+  }
+}

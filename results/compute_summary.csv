@@ -1,0 +1,21 @@
+group,stage,gpu,timing_scope,seconds,batch,updates,work,peak_jax_bytes,source
+Selected,Tokenizer + HUD head,RTX 5070,training trace elapsed,486.304932,256,9000,2304000 frame draws,,compute_sources.json
+Selected,HUD decoder,RTX 5070,training trace elapsed,217.464331,256,9000,2304000 frame draws,,compute_sources.json
+Selected,World model,RTX 5070,fit only,683.412908,64,19000,500000 offline transitions reused,3690335488,world_model/training.json + memory-report.json
+Selected,BC10000,RTX 5070,fit only,255.505787,64,10000,19531239 supervised targets,1454769152,behavior_cloning/bc10000/result.json
+Selected,Original PMPO x 5,RTX 5070,training blocks with checks,876.541249,16,5000 actor / 5000 value,1268114 active imagined,,sampling/training.csv + compute_sources.json (whole S1 peak)
+Research,S1 other blocks,RTX 5070,training blocks with checks,4364.732162,16,20000 actor / 25000 value,6358105 active imagined,1370483712,sampling/training.csv + compute_sources.json (whole S1 peak)
+Research,S1 native,RTX 5070,evaluation with replay,1323.029286,30,0,1525632 active native,,sampling/verification.json + compute_sources.json
+Research,S1 probe,RTX 5070,evaluation,128.525981,16,0,,,compute_sources.json
+Research,S2 actions,RTX 5070,successful evaluation process wall,1578.996264,32,0,969283 native / 1238083 WM active,,signal/verification.json + compute_sources.json
+Research,S2 policies,RTX 5070,successful evaluation process wall,3367.089619,32,0,2143050 native / 3431844 WM active,,signal/verification.json + compute_sources.json
+Research,S2 terminal,RTX 5070,successful evaluation process wall,205.781927,32,0,26112 native / 121438 WM active,,signal/verification.json + compute_sources.json
+Research,S2 extra,RTX 5070,successful evaluation process wall,342.101846,32,0,240741 native / 320924 WM active,,signal/verification.json + compute_sources.json
+Research,S2 sleep,RTX 5070,successful evaluation process wall,1100.297681,30,0,985015 native,,signal/verification.json + compute_sources.json
+Research,S3 new fits,RTX 5070,training blocks with checks,5890.071473,16,35000,8877170,1370377984,series3/verification.json
+Research,S3 native,RTX 5070,evaluation with replay,1795.145664,30,0,2240027,,series3/verification.json
+Research,S3 calibration,RTX 5070,process wall including serialization retry,349.821906,varies,0,,,compute_sources.json
+Research,S3 probe,RTX 5070,evaluation process wall,1263.089323,varies,0,,,compute_sources.json
+Research,S3 diagnostics,RTX 5070,evaluation process wall,504.859827,varies,0,,,compute_sources.json
+Final,native,RTX 5070,evaluation wall including loading and JIT,871.282462,40,0,1114850 active,551550976,final/native.json
+Final,forecast,RTX 5070,evaluation wall including loading and JIT,683.526495,40,0,1334466 active / 1433600 generated,565499136,final/forecast.json

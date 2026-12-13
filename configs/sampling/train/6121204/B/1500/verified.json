@@ -1,0 +1,19 @@
+{
+  "seed": 6121204,
+  "arm": "B",
+  "actor_steps": 1500,
+  "value_steps": 1500,
+  "frozen": [
+    "2b557cdc451e44b612ae5b0d1ff8c4b6e083e12472df3128e91b450e9fc8a6f2",
+    "e2388bf86ce9cbd5b3116b9d77e56db6e1d18ccdf2b398c90fa4ad519632f65b"
+  ],
+  "seconds": 84.15668764200018,
+  "active": 127325,
+  "protocol": "5d0bb79feabe6ee401a662dc2d9b1831bb3128418a60b6f9750f00ebeaa784d8",
+  "sha256": {
+    "policy.npz": "87abae1bdd0168a15e2924ed3c9df955ed8972590f719671a217d4b5ee1a851d",
+    "value.npz": "0162f726847dabbc999e408a57fa87c5b39b5e0fe3a9153e40ea3a7669d594dc",
+    "updates.csv": "a0108de81a197f1a7f012ac76396a2f41a4c2ec75349a5c866ab815dbd28921a",
+    "advantages.npz": "f2f9da4e1b6723a93778a7f0db6b6cd0a89b35676233b010f05e4059d68e3a9d"
+  }
+}

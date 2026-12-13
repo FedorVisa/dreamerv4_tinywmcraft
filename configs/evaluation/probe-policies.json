@@ -1,0 +1,7 @@
+{
+  "bc10000": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+  "H16-500": "runs/imagination-h16-pilot-seed20261208/policy.npz",
+  "H8-1000": "runs/imagination-h8-1000-seed20261208/policy.npz",
+  "H16-1000": "runs/imagination-h16-1000-seed20261208/policy.npz",
+  "H16-rerun500": "runs/imagination-h16-1000-seed20261208/checkpoints/policy-step00500.npz"
+}

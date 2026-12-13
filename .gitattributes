@@ -1,0 +1,9 @@
+# Preserve protocol bytes and source hashes across platforms.
+* -text
+*.py -text
+*.md text eol=lf
+*.toml text eol=lf
+*.png binary
+*.gif binary
+*.mp4 binary
+*.npz binary

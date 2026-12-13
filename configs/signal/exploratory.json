@@ -1,0 +1,6 @@
+{
+  "reason": "SLEEP in BC top four once among 256; high model survival; investigate both separately",
+  "branch": "force SLEEP vs argmax non-SLEEP on 256 + 64, BC thereafter, 8 draws, same keys as 2.1, H4:64, no native filtering before rollout",
+  "statistics": "eligible vs ineligible; also partition H64 optimism before and after the first terminal and repeated placement contributions using saved data",
+  "protocol": "4bef127167e8defdb486ac4958f0389ab7137bf67f228b5c557e60c0be7f8222"
+}

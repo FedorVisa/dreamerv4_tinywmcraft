@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "optimizer_updates_observed": 19000,
+  "verification_optimizer_updates": 0,
+  "original_stream_mapping_exact": true,
+  "full_raw_hash_verified": true,
+  "independent_full_train_moments": true,
+  "count_per_channel": 8004000,
+  "source_tokenizer_and_frozen_parameters_unchanged": true,
+  "model_roundtrip_and_tokenizer_normalization_exact": true,
+  "no_validation_rows": true,
+  "periodic_optimizer_checkpoints": 19,
+  "full_external_evaluation": true,
+  "evaluator_unchanged": true,
+  "model_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9"
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "step": 1000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.0003854711540043354,
+        "head_known_accuracy": 0.995296560991998,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.0005678768502548337,
+        "head_known_accuracy": 0.9423076923076923,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.00067835149820894,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 2000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.0002829913282766938,
+        "head_known_accuracy": 0.9974039460020768,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.0004152822948526591,
+        "head_known_accuracy": 0.9569230769230769,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0004196505469735712,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 3000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.0002572552766650915,
+        "head_known_accuracy": 0.9972206951316352,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.0003179545165039599,
+        "head_known_accuracy": 0.9592307692307692,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0002010919852182269,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 4000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.00024151270918082446,
+        "head_known_accuracy": 0.9976177386842587,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.0002873482881113887,
+        "head_known_accuracy": 0.96,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0001894841407192871,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 5000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.00025274435756728053,
+        "head_known_accuracy": 0.9981980331073239,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.00026992379571311176,
+        "head_known_accuracy": 0.9638461538461538,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.00032013034797273576,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 6000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.00023346328816842288,
+        "head_known_accuracy": 0.9977399059312199,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.000262711284449324,
+        "head_known_accuracy": 0.963076923076923,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.00026751289260573685,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 7000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.00023187801707535982,
+        "head_known_accuracy": 0.9980453240486226,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.00028921657940372825,
+        "head_known_accuracy": 0.963076923076923,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0006446224870160222,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 8000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.0002068643952952698,
+        "head_known_accuracy": 0.9982285749190642,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.00027931947261095047,
+        "head_known_accuracy": 0.9646153846153847,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0001884777593659237,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  },
+  {
+    "step": 9000,
+    "cohorts": {
+      "uniform": {
+        "mse": 0.0001926333352457732,
+        "head_known_accuracy": 0.9984423676012462,
+        "known_slots": 32742,
+        "unknown_slots": 26
+      },
+      "rare": {
+        "mse": 0.00021424601436592638,
+        "head_known_accuracy": 0.9669230769230769,
+        "known_slots": 1300,
+        "unknown_slots": 12
+      },
+      "known_probe": {
+        "mse": 0.0003512489784043282,
+        "head_known_accuracy": 1.0,
+        "known_slots": 480,
+        "unknown_slots": 32
+      }
+    }
+  }
+]

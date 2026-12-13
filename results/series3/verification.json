@@ -1,0 +1,48 @@
+{
+  "train": {
+    "blocks": 70,
+    "updates": 35000,
+    "active": 8877170,
+    "planned": 8960000,
+    "seconds": 5890.071472695,
+    "peak": 1370377984,
+    "max_v_spread": 0.0027027130126953125,
+    "grad_batches": 160
+  },
+  "calibration": true,
+  "independent_bootstrap_max_abs": {
+    "G990": 0.002269166629419811,
+    "G970": 0.0027004166181206213,
+    "K4-LOO": 0.0020329163316940013,
+    "K4-LOO-CRN": 0.011098750046514394
+  },
+  "replays": 138,
+  "seconds": 1795.1456635309987,
+  "steps": 2240027,
+  "episodes": 13800,
+  "max_length": 617,
+  "names": [
+    "collect_wood",
+    "place_table",
+    "eat_cow",
+    "collect_sapling",
+    "collect_drink",
+    "make_wood_pickaxe",
+    "make_wood_sword",
+    "place_plant",
+    "defeat_zombie",
+    "collect_stone",
+    "place_stone",
+    "eat_plant",
+    "defeat_skeleton",
+    "make_stone_pickaxe",
+    "make_stone_sword",
+    "wake_up",
+    "place_furnace",
+    "collect_coal",
+    "collect_iron",
+    "collect_diamond",
+    "make_iron_pickaxe",
+    "make_iron_sword"
+  ]
+}

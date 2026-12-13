@@ -1,0 +1,54 @@
+{
+  "source": "runs/bc-real-diagnostic-seeds910000",
+  "protected_files": {
+    "runs/original-ft-full-seed0/model.npz": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+    "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+    "runs/reward-post-ft-full-seed0/reward.npz": "3a8e9967708730789e70b42f0a1f1284e597dab16a13c447ad9023921be06785"
+  },
+  "anchors": [
+    7,
+    31,
+    63,
+    95
+  ],
+  "horizons": [
+    8,
+    16,
+    32
+  ],
+  "worlds": [
+    910000,
+    910001,
+    910002,
+    910003,
+    910004,
+    910005,
+    910006,
+    910007,
+    910008,
+    910009
+  ],
+  "pairs": 40,
+  "branches": [
+    "bc10000",
+    "random"
+  ],
+  "model_repeats": 4,
+  "model_noise": "Same key and batch shape in separate BC/random calls: common noise per pair/repeat",
+  "real_rng": "Both branches share fresh future environment keys, distinct from source-prefix keys",
+  "true_return_tie_epsilon": 1e-05,
+  "predicted_return_tie_epsilon": 1e-05,
+  "death_tail": 16,
+  "policy_sampling": "BC10000 categoricalT1; random uniform17; actions generated in real env then replayed open-loop in WM",
+  "ordinary_window": "start=min(31,length-horizon-1), ends strictly before recorded death; context lengths stored",
+  "post_terminal_actions": "NOOP, true rewards absorbing zero after real death",
+  "final_test_used": false,
+  "optimizer_updates": 0,
+  "new_training_data": false,
+  "source_sha256": {
+    "evaluate_reward_long.py": "619cfbbe3ece99588aec589a0fb08236a8c29b1386053ce0c158871e6f5336dc",
+    "prepare_reward_control_probes.py": "ac50b2855e2f032c3c626c4d683960ef7eafa2b4e09e8b8b83252401efd826e3",
+    "train.py": "3bd7183f8d222917a1c0cc400cdc08851bc913ff053b0807f691d89ad7ee209a",
+    "train_bc_frozen.py": "e7d6711eea434f177534d14ccfed6bab08edb911a3518363a7e0a9d705dea574"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "run": "runs/final-evaluation-20261213-v1",
+  "start": 18000000,
+  "worlds": 1000,
+  "training_seeds": [
+    6121201,
+    6121202,
+    6121203,
+    6121204,
+    6121205
+  ],
+  "batch": 40,
+  "block": 20,
+  "actor_key": 713291,
+  "forecast_key": 813291,
+  "forecast_worlds": 200,
+  "forecast_batch": 10,
+  "draws": 4,
+  "horizons": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "bootstrap_seed": 12132026,
+  "repetitions": 50000,
+  "training": {
+    "algorithm": "Original PMPO",
+    "arm": "A",
+    "actor_updates": 1000,
+    "value_updates": 1000,
+    "batch": 16,
+    "horizon": 16,
+    "temperature": 1,
+    "gamma": 0.997,
+    "lambda": 0.95,
+    "alpha": 0.5,
+    "beta": 0.3,
+    "actor_lr": 0.00003,
+    "value_lr": 0.0003,
+    "sampling": "uniform",
+    "warmup": 0
+  }
+}

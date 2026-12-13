@@ -1,0 +1,283 @@
+{
+  "runs/tokenizer-hud-head-seed0/joint_aux/trace-1796598075445387477/tokenizer.json": {
+    "seconds": 486.30493196399993,
+    "sha256": "104ab1c60b4dbf54bdf60a8a41b1278058894a5e69b3934e6e4875852b5ad55c"
+  },
+  "runs/decoder-probe-joint-seed19/original_ft/training.json": {
+    "seconds": 217.46433057599998,
+    "sha256": "bb7679911f28ef6e153bc5f391557422feb451113c16b737f821862319968ade"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A-6121201/verified.json": {
+    "seconds": 46.41921809900032,
+    "sha256": "17655f52d633e4079b5c45ff5dc9e90051c66b5d52836a6b931325ed78982f8f"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A-6121202/verified.json": {
+    "seconds": 43.62107927099987,
+    "sha256": "91044d49968180fe534cbd19d3b9f26b6abea50e58d2843e2395ab011e2d25b5"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A-6121203/verified.json": {
+    "seconds": 39.060441089999586,
+    "sha256": "d7fd549853924f500ee47858ebf6b6e2a8799f0f311025c829f62d0db9e497a1"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A-6121204/verified.json": {
+    "seconds": 44.336905172000115,
+    "sha256": "203047f5f0d8105d3c9b8bf31c0b66c534702742790a186915ed784cad391008"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A-6121205/verified.json": {
+    "seconds": 40.89727924999988,
+    "sha256": "96bf66aa11be505f2ce275b86e58ae25158b4c0f23ea779593138ce02fae2b89"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A1500-6121201/verified.json": {
+    "seconds": 45.912327592999645,
+    "sha256": "ff9cc794321e83d50c9f226cdba8922ebf7d190c2b80f0b60a1092e288489d20"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A1500-6121202/verified.json": {
+    "seconds": 42.49952701299935,
+    "sha256": "6a46990b59a93b1a728488b418ea10366a2d5a553ed956cead6de080a76294d2"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A1500-6121203/verified.json": {
+    "seconds": 44.11108084500029,
+    "sha256": "9a41348729eedb7a89a55c999f4ca4a85a627806bf0c888f30f5f3a469dcb9e8"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A1500-6121204/verified.json": {
+    "seconds": 40.38622441500047,
+    "sha256": "03e5475dd3ec70a3c39185c04588314a809fbcfaed6bec9551757c3072b49383"
+  },
+  "runs/imagination-improvements-20261212-v1/real/A1500-6121205/verified.json": {
+    "seconds": 44.05045305100066,
+    "sha256": "f2f077cb76c4b45b825cda49722d624ffbb4a782e15aec13e9951bad406ebd7f"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B-6121201/verified.json": {
+    "seconds": 37.54311637899991,
+    "sha256": "da56023b5c816f3458713c5222770061ffb5d0a89fbedcc3c5128f7e6d0f441e"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B-6121202/verified.json": {
+    "seconds": 36.30812044099912,
+    "sha256": "189e94a09cc08e2f5dbd6637040f4e3708eb7d59988de394d2491c5f7301b5f4"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B-6121203/verified.json": {
+    "seconds": 38.709813946000395,
+    "sha256": "5bba352bff775d062f2ec7998b482cadb171df9f93bd6fcb80b3f6004e575007"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B-6121204/verified.json": {
+    "seconds": 42.815397675000895,
+    "sha256": "f5125afa3e0d8c3aad155b15611bae57302a385beab0eabf90daae428b9aba58"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B-6121205/verified.json": {
+    "seconds": 40.05298821999986,
+    "sha256": "2ae4122e41b02d4bce6228c46d205cc24aee7ffc0b4253c7cbdc28bc7b47dee4"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B1500-6121201/verified.json": {
+    "seconds": 39.63434383499953,
+    "sha256": "7d63517fc8e26df30fd0cf7f35b0d50ac0f7ec3ce9ad45fe5973de3c5f66576d"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B1500-6121202/verified.json": {
+    "seconds": 37.56789763600045,
+    "sha256": "bcac46246c7eafd3a9a42bb12ab274cfdbe1f69d1c0903a8d221695a5e8c95e2"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B1500-6121203/verified.json": {
+    "seconds": 38.63311046099989,
+    "sha256": "73d3998aaa2b00a098a6268ffe5dac73f400dfc62c0236b2814a08b881199bd9"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B1500-6121204/verified.json": {
+    "seconds": 41.01716366399978,
+    "sha256": "5fcf07c928d4e2c154e62d4dac2c8ee52051bab890a751c6eb585da0879d9dcc"
+  },
+  "runs/imagination-improvements-20261212-v1/real/B1500-6121205/verified.json": {
+    "seconds": 40.16456279399972,
+    "sha256": "ec9dad7543292eed18b383e3f88fc2c890b943332088bed44a2694c1ce05d3f5"
+  },
+  "runs/imagination-improvements-20261212-v1/real/BC-0/verified.json": {
+    "seconds": 75.64399535100074,
+    "sha256": "8153e35a11e96bde7d4485509e3faf4b11ed27edaf1ff644cbaa897157e4b130"
+  },
+  "runs/imagination-improvements-20261212-v1/real/C-6121201/verified.json": {
+    "seconds": 38.862036878000254,
+    "sha256": "b922a2014c7fe0e0abbd6edae894d614c2397c3fd92d1a3d9e11c0eacf0ddb7e"
+  },
+  "runs/imagination-improvements-20261212-v1/real/C-6121202/verified.json": {
+    "seconds": 42.61511797499952,
+    "sha256": "e340b48ebe67f9877e2b848e26d724a840fc019dfc565a2bdb049ccb4a1ad26b"
+  },
+  "runs/imagination-improvements-20261212-v1/real/C-6121203/verified.json": {
+    "seconds": 44.99406701600037,
+    "sha256": "92db51f65594556db69d5ced7a740be5180381f49dafe47d6c4034dec1c67a4a"
+  },
+  "runs/imagination-improvements-20261212-v1/real/C-6121204/verified.json": {
+    "seconds": 48.65670391999993,
+    "sha256": "5f62b5efc2d359450d170849e3ee210fa87febbf7b771c2bc0570695c17af6f7"
+  },
+  "runs/imagination-improvements-20261212-v1/real/C-6121205/verified.json": {
+    "seconds": 42.0647314480002,
+    "sha256": "f9f01734477a85c39097162f4dc061c44d3479ff1a63e3153d7e2e537e07d5ce"
+  },
+  "runs/imagination-improvements-20261212-v1/real/D-6121201/verified.json": {
+    "seconds": 41.260776943000565,
+    "sha256": "934dc21442c790489d76a64dd07676cdf263be5ab8af6637fa009459ba1b2114"
+  },
+  "runs/imagination-improvements-20261212-v1/real/D-6121202/verified.json": {
+    "seconds": 35.846131835999586,
+    "sha256": "1558dd8a6f888393ae470c06bd8dd3284872e8953a58e0e66dd6cb5e7cf3ff73"
+  },
+  "runs/imagination-improvements-20261212-v1/real/D-6121203/verified.json": {
+    "seconds": 41.66655726099998,
+    "sha256": "094c5a6f05e8213fd1bc5d4f29c288fb5f45fb1acb67c0f2861676b27f1c76e4"
+  },
+  "runs/imagination-improvements-20261212-v1/real/D-6121204/verified.json": {
+    "seconds": 45.12096195999948,
+    "sha256": "cb4152183f75964e81390c1c94f975140f601551722aecceaba2dc5c5056b7ca"
+  },
+  "runs/imagination-improvements-20261212-v1/real/D-6121205/verified.json": {
+    "seconds": 42.55715441299981,
+    "sha256": "4717ae66a94ccde6af1107ffdb7c50484bb920a37e8a595ffa14cb9d0d3857ed"
+  },
+  "runs/imagination-improvements-20261212-v1/probe/results.json": {
+    "seconds": 128.5259806740005,
+    "sha256": "e54d7f99ecdaa3e4fceca6a0a8a8b7097e3d9c40281ac9d3ad7a9a6229f368d6"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121201/A/complete.json": {
+    "peak": 1364413952,
+    "sha256": "5c7b712c7bbacf78ba296338242579b825af71f2e252e72b28ec860ec899f9c3"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121201/B/complete.json": {
+    "peak": 1365316352,
+    "sha256": "c70b0e39648a13a004b30e962f7188fbd0ccff0e60d64a7d8903e51399a7c8a1"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121201/C/complete.json": {
+    "peak": 1368372224,
+    "sha256": "3cb3600094f4f7801d10ff0c26e657873de8a9043cc87d2fb02c033760cbdb52"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121201/D/complete.json": {
+    "peak": 1368372224,
+    "sha256": "9ad2c74ed5ef0a45c0172b162d5a64802ed87c373591e2a78c2b2ea8ba6bfd50"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121202/A/complete.json": {
+    "peak": 1368372224,
+    "sha256": "86ef5c016803429a5f761538cfcc03430313631054cc7ed17d2b4d854a08998f"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121202/B/complete.json": {
+    "peak": 1369025280,
+    "sha256": "7a3c22d9e288e141211fa23344e605a7fa06db03488496b578ec0b614c42370d"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121202/C/complete.json": {
+    "peak": 1369025280,
+    "sha256": "da7ba83e84663b190f9180b17cabf2b52de0d3a3a5635df9a09bea7f5decf49b"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121202/D/complete.json": {
+    "peak": 1369025280,
+    "sha256": "87eea5b53780b1cdda1b08d04a5f2279f05024befeba996bf7b159b04babdfd3"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121203/A/complete.json": {
+    "peak": 1370226432,
+    "sha256": "af3042fa275eccf841d39a53b9c84750ef5681bb2075d6343a15730e97239e6f"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121203/B/complete.json": {
+    "peak": 1370226432,
+    "sha256": "c4254e2aff764fdbe4ffe17e400ef385a8e7fbb3259a308135f9512b1bc4cd1a"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121203/C/complete.json": {
+    "peak": 1370226432,
+    "sha256": "200f88a77209e627eea6b32dce522ec1c557c4f1a72a35504d9567f2bfb49932"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121203/D/complete.json": {
+    "peak": 1370226432,
+    "sha256": "5f0f81117f295a469970eb157631102dc5a55b5a7bfd87cf6bd08cf6ec6a1389"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121204/A/complete.json": {
+    "peak": 1370483712,
+    "sha256": "4c88ab25a44ed4a931a0b89f787434e8c75d8a4e105116fbf95dd632cf42f5b5"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121204/B/complete.json": {
+    "peak": 1370483712,
+    "sha256": "25d83ccc6f421c885d1517d9bf758ee7dc5ad3112773c9b7eb4bf8c2939661f8"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121204/C/complete.json": {
+    "peak": 1370483712,
+    "sha256": "5f981a0a738b2b8bcb7b20c6723b2f097edae963b6ed1d9acb740381fb713438"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121204/D/complete.json": {
+    "peak": 1370483712,
+    "sha256": "6b9217f20fe2f5dc1fa9d7f6f408d9297b8c435bd0a0da6026c386b1069048a5"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121205/A/complete.json": {
+    "peak": 1370483712,
+    "sha256": "834127168a9ddefad2e736a3cee0dce15fb1481fc1892159beae29fbb29c3be2"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121205/B/complete.json": {
+    "peak": 1370483712,
+    "sha256": "1f65192b6a22e76e99f25008ad3ddb33fdea62e838d599c00d219b79a6c72770"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121205/C/complete.json": {
+    "peak": 1370483712,
+    "sha256": "0be6bb48261f50646dde24dbaf1611553f664590c193ae649fc25a853d8ac014"
+  },
+  "runs/imagination-improvements-20261212-v1/train/6121205/D/complete.json": {
+    "peak": 1370483712,
+    "sha256": "a359981dea12ed1b16690f82b2e6382fb641b8b9de03adb8c1669c1f6877f5ee"
+  },
+  "runs/imagination-series3-20261212-v1/logs/calibration-1797097248523008877.log": {
+    "seconds": 347.5789906978607,
+    "exit": 1,
+    "sha256": "9c54db8ef84002032ac96588f7968946502e24896d73ced0248cdaba60b2501f"
+  },
+  "runs/imagination-series3-20261212-v1/logs/calibration-1797097609767716110.log": {
+    "seconds": 2.242914915084839,
+    "exit": 0,
+    "sha256": "cab9f835274ac3b5c23a2e91d89fd39d1ed9bf4e35cc5ad05ddfd69f675b426f"
+  },
+  "runs/imagination-series3-20261212-v1/logs/diagnostics-1797108424908312171.log": {
+    "seconds": 504.8598268032074,
+    "exit": 0,
+    "sha256": "6903099b82be58f9294d1b2683b2d684e6df59a376673fa610e3782f5415388b"
+  },
+  "runs/imagination-series3-20261212-v1/logs/probe-1797101259503081989.log": {
+    "seconds": 1263.089322566986,
+    "exit": 0,
+    "sha256": "6d3b16e8a91b62ed9feb1c61b9f7951b373fb309e48b706088e3b9a4443fc6eb"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/contexts-1797082952868721110.log": {
+    "seconds": 73.63614225387573,
+    "exit": 1,
+    "sha256": "2d37185e214bcd4e8f5684c3ca6d4c5c8fde94ebd80fb46a1c85de0c51b8c499"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/contexts-1797083041571197681.log": {
+    "seconds": 105.28257870674133,
+    "exit": 0,
+    "sha256": "088c2bec9036195721253ab992bc029be6014ab9e51e582418e1e12cc85f3c80"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/experiment-1797083164353988347.log": {
+    "seconds": 1578.9962644577026,
+    "exit": 0,
+    "sha256": "ecd8cc56cae2b1f91a75a1672dd3dc58ff5e9042c0c9d6b952641582cd94a790"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/experiment-1797085879601933962.log": {
+    "seconds": 3367.089619398117,
+    "exit": 0,
+    "sha256": "983b50fad6f1e0d35511fffe1ca26893aa29d95dca111c9fe69c62cf6c125224"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/experiment-1797089265895752309.log": {
+    "seconds": 59.02144527435303,
+    "exit": 1,
+    "sha256": "5071dde75224eb214e5001105cfba1635cef6cc1362b904be148b6311e84732d"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/experiment-1797089350185286951.log": {
+    "seconds": 205.78192734718323,
+    "exit": 0,
+    "sha256": "7619ba085650d87a46c3eefe9f3cf811b0c57c686a7d815befc8214cfa4e1186"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/extra-1797089839367347914.log": {
+    "seconds": 342.101845741272,
+    "exit": 0,
+    "sha256": "696f74a24fd77df0e04b93601c44a2dfcc82314bcb9de30ddce87e73dbe34b36"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/sleep-1797082741826086312.log": {
+    "seconds": 61.29895043373108,
+    "exit": 0,
+    "sha256": "317ef328e7b22fdc6749738cb63fee65db584518306e12fa477b53bfd068d9a0"
+  },
+  "runs/imagination-signal-diagnostics-20261212-v1/logs/sleep-1797084761229023767.log": {
+    "seconds": 1100.2976813316345,
+    "exit": 0,
+    "sha256": "b1799914b2130babdf18e219032a551c700b8fb3f9cf10933dd16f6829ddc78b"
+  }
+}

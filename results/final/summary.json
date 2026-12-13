@@ -1,0 +1,48 @@
+{
+  "primary": {
+    "mean": 0.4184400012359015,
+    "lo": 0.3050595005903396,
+    "hi": 0.5336400019163291
+  },
+  "relative_percent": {
+    "mean": 11.144135566984401,
+    "lo": 7.961658676882251,
+    "hi": 14.500684296155482
+  },
+  "positive": 5,
+  "independent": {
+    "mean": 0.4184400012359023,
+    "interval": [
+      0.3050595005903393,
+      0.5336400019163267
+    ],
+    "replicates": 50000,
+    "maximum_error": 6.2727600891321345e-15
+  },
+  "zero_event_upper_95": 0.0029912495450953314,
+  "unit": "world with any success among fixed heads",
+  "achievements": [
+    "collect_wood",
+    "place_table",
+    "eat_cow",
+    "collect_sapling",
+    "collect_drink",
+    "make_wood_pickaxe",
+    "make_wood_sword",
+    "place_plant",
+    "defeat_zombie",
+    "collect_stone",
+    "place_stone",
+    "eat_plant",
+    "defeat_skeleton",
+    "make_stone_pickaxe",
+    "make_stone_sword",
+    "wake_up",
+    "place_furnace",
+    "collect_coal",
+    "collect_iron",
+    "collect_diamond",
+    "make_iron_pickaxe",
+    "make_iron_sword"
+  ]
+}

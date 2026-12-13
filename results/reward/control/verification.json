@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "native_state_files": 4,
+  "common_state_pairs": 40,
+  "model_draws": 4,
+  "native_2560_transitions_independently_replayed": true,
+  "exact_real_death_window_labels": 180,
+  "ranking_summaries_recomputed": 36,
+  "death_return_summaries_recomputed": 288,
+  "frozen_and_file_hashes_unchanged": true,
+  "source_sha256": {
+    "evaluate_reward_control_probes.py": "c7a8fb55deb99c224307e3ca559554295aed13be3c6e789f85b9f2237950ded4",
+    "evaluate_reward_long.py": "619cfbbe3ece99588aec589a0fb08236a8c29b1386053ce0c158871e6f5336dc",
+    "finetune_reward_post.py": "87ef088abc216e0e640b1ca08bfda45b90e10e5c4a1e67b1cdb2324556813132",
+    "prepare_reward_control_probes.py": "ac50b2855e2f032c3c626c4d683960ef7eafa2b4e09e8b8b83252401efd826e3",
+    "replay_reward_control_forks.py": "0c6b30c603f43f5cce02ae1c9bb87944d59cd82fc7d33238b6311f78d614e1b9",
+    "summarize_reward_control_probes.py": "63adf9a1a6e2ddbe2e6ab78a21b0bf9619b053a9dc8e867a0fd5827f6af7504f",
+    "test_reward_control_statistics.py": "222fdbc35093e1fdc40ab2cf0ee4a757856abc9e1d41d95ffe9e3a00ae29cbbe",
+    "train.py": "3bd7183f8d222917a1c0cc400cdc08851bc913ff053b0807f691d89ad7ee209a",
+    "train_bc_frozen.py": "e7d6711eea434f177534d14ccfed6bab08edb911a3518363a7e0a9d705dea574",
+    "train_reward_twohot.py": "f16c32cb33bd5142101ca304a2955c6b1f74c6811472eefd2663bb70bb42e4ae",
+    "verify_reward_control_probes.py": "13880c7262303a773199d99ba9fd9143cb409df2e2be8823f2f17305206157fe"
+  },
+  "report_sha256": {
+    "summary.json": "150ad837611cf5bacbd370a8271d5d786120a215ae43b34be5fcbd60e1ffc1cd",
+    "ranking-cases.json": "1c894f2424dcad9f562ed025290520ee2df7e48d589cdd4e76ee08714d4e9c34",
+    "death-cases.json": "39df23172b69500da043999654464b3ae04adb251e91d4266d21c45e5a586aae"
+  }
+}

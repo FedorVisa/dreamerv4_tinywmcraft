@@ -1,0 +1,24 @@
+[project]
+name = "mini-dreamerv4"
+version = "0.1.0"
+description = "Offline world modeling and imagination training on Craftax Classic"
+requires-python = ">=3.12"
+dependencies = [
+  "craftax==1.5.0",
+  "jax==0.10.1",
+  "flax==0.12.7",
+  "optax==0.2.8",
+  "numpy==2.5.5",
+  "matplotlib==3.11.2",
+  "imageio==2.38.2",
+  "pillow==13.0.0",
+]
+
+[project.optional-dependencies]
+cuda = ["jax[cuda13]==0.10.1"]
+diagnostics = ["pandas==3.1.2", "scipy==1.18.1"]
+dataset = ["huggingface-hub"]
+tracking = ["wandb==0.31.3"]
+
+[tool.uv]
+package = false

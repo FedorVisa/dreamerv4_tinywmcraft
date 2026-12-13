@@ -1,0 +1,157 @@
+{
+  "local_root": "checkpoints/local",
+  "weights": [
+    {
+      "path": "runs/original-ft-full-seed0/model.npz",
+      "group": "world",
+      "stage": "dynamics",
+      "seed": 0,
+      "updates": 19000,
+      "initialization": "Fresh Model(0), frozen runs/original-ft-seed0/tokenizer.npz",
+      "architecture": "train.Model + original_ft_split_v1",
+      "config": "results/world_model/training.json",
+      "bytes": 65936582,
+      "sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9"
+    },
+    {
+      "path": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "group": "bc",
+      "stage": "behavior cloning",
+      "seed": 0,
+      "updates": 10000,
+      "initialization": "Fresh PolicyHead(0), frozen runs/original-ft-full-seed0/model.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/behavior_cloning/bc10000.json",
+      "bytes": 865516,
+      "sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121201/A/1000/policy.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121201,
+      "updates": 1000,
+      "initialization": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 857740,
+      "sha256": "bbc0d435329eb263f8f60538fd9169ccdad620b3051788e28a59c6747368e1be"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121201/A/1000/value.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121201,
+      "updates": 1000,
+      "initialization": "Fresh ValueHead(seed)",
+      "architecture": "train_imagination.ValueHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 1591736,
+      "sha256": "9b27a68eaedb0b0444d2e0113293a6863c8f34cedd207ea35e9441ca28df79ee"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121202/A/1000/policy.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121202,
+      "updates": 1000,
+      "initialization": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 857740,
+      "sha256": "09eb0f87bd599ca79d0b79c673519f3a3a62d4975308e92d92812cda11f7cb83"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121202/A/1000/value.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121202,
+      "updates": 1000,
+      "initialization": "Fresh ValueHead(seed)",
+      "architecture": "train_imagination.ValueHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 1591736,
+      "sha256": "d29c982396f51bd7915cc477d491b02637b1607959b305380af362151a125817"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121203/A/1000/policy.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121203,
+      "updates": 1000,
+      "initialization": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 857740,
+      "sha256": "199d37ec260e5d4c6f4625625ed0a60cfb296f0d7a98e6825bf0ef004cf99bee"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121203/A/1000/value.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121203,
+      "updates": 1000,
+      "initialization": "Fresh ValueHead(seed)",
+      "architecture": "train_imagination.ValueHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 1591736,
+      "sha256": "b71a426d2a2040447280e15a994e2b5570c3316bb5d436acee0613e64765d6a7"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121204/A/1000/policy.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121204,
+      "updates": 1000,
+      "initialization": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 857740,
+      "sha256": "1fb80eaf16ff3fa8f0f899356158f7f2daf401011e5448048bcff007a0b5f02a"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121204/A/1000/value.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121204,
+      "updates": 1000,
+      "initialization": "Fresh ValueHead(seed)",
+      "architecture": "train_imagination.ValueHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 1591736,
+      "sha256": "fe1c06a30c193fe7caf05d73baab47bfa0d71a5f33335b0bf5a2f8f70f78c46c"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121205/A/1000/policy.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121205,
+      "updates": 1000,
+      "initialization": "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz",
+      "architecture": "train_bc_frozen.PolicyHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 857740,
+      "sha256": "32ccbcb4bdc481dac262f3fc805b1a659b2214241564e1e81ed48920520d8661"
+    },
+    {
+      "path": "runs/imagination-improvements-20261212-v1/train/6121205/A/1000/value.npz",
+      "group": "series",
+      "stage": "A1000",
+      "seed": 6121205,
+      "updates": 1000,
+      "initialization": "Fresh ValueHead(seed)",
+      "architecture": "train_imagination.ValueHead",
+      "config": "configs/sampling/protocol.json",
+      "bytes": 1591736,
+      "sha256": "b55e0f9cdd06c9f971d0ab9e006985ce491f0290313a2cf958b74f8136d003b2"
+    }
+  ],
+  "sidecars": [
+    {
+      "group": "pilots",
+      "path": "runs/imagination-h16-1000-seed20261208/plan.json",
+      "source": "configs/imagination/h16-1000.json",
+      "sha256": "87e6535038612c164dd612e043872a2a271eb843722e900d8ad412b7206ce25c"
+    }
+  ]
+}

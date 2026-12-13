@@ -1,0 +1,47 @@
+{
+  "kind": "post_reward_twohot_ft_v1",
+  "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+  "model": "runs/original-ft-full-seed0/model.npz",
+  "protected_files": {
+    "runs/original-ft-full-seed0/model.npz": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+    "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+    "runs/reward-twohot-full-seed0/reward.npz": "8dc0cfc3d040e8c2139cb362da954eecf653339354918bc5b353d32e739ee30c"
+  },
+  "architecture": "Exact copy of inherited Linear256,256 -> GELU -> Linear256,255",
+  "initialization": "Inherited reward weights; fresh head-only AdamW state",
+  "head_initial_sha256": "2607a323c243ef9319dda8c4cc2e1d253771ed27688fe2964b96c0551a348c37",
+  "loss": "Unweighted twohot symlog CE, same255 bins and[-20,20]",
+  "signal": 0.9,
+  "delta": 0.0,
+  "total_steps": 10000,
+  "batch_windows": 64,
+  "peak_lr": 0.0001,
+  "warmup_steps": 100,
+  "seed": 0,
+  "train_streams": 250,
+  "holdout_streams": 0,
+  "source_targets": 500000,
+  "valid_targets": 498690,
+  "excluded_death": 802,
+  "excluded_truncation": 508,
+  "excluded_nonzero_rewards": 688,
+  "excluded_reward_sum": -101.88623046875,
+  "exclusion_reason": "Missing post-transition RGB at packed death/truncation; never train on replacement reset frame",
+  "sampling": "Episode-bounded32-frame windows, one context frame overlap, each available transition once/epoch",
+  "updates": {
+    "reward_copy": true,
+    "tokenizer": false,
+    "dynamics": false,
+    "original_reward": false,
+    "BC": false
+  },
+  "selection": "Final fixed step, not selected by real evaluation",
+  "source_sha256": {
+    "finetune_reward_post.py": "87ef088abc216e0e640b1ca08bfda45b90e10e5c4a1e67b1cdb2324556813132",
+    "kernels.py": "bfecb21f1bc60f837bf678e975ab7c9ba980c3e26ee2c193c4a1431bb9ea6076",
+    "original_ft_tokenizer.py": "3c5fc1d9bfb75e853ffa69dcfa16f5dc669c3f2af247b2ed355301c1950a86ce",
+    "train.py": "3bd7183f8d222917a1c0cc400cdc08851bc913ff053b0807f691d89ad7ee209a",
+    "train_bc_frozen.py": "e7d6711eea434f177534d14ccfed6bab08edb911a3518363a7e0a9d705dea574",
+    "train_reward_twohot.py": "f16c32cb33bd5142101ca304a2955c6b1f74c6811472eefd2663bb70bb42e4ae"
+  }
+}

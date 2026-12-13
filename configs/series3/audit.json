@@ -1,0 +1,228 @@
+{
+  "data": {
+    "meta": "{\"env\": \"Craftax-Classic-Pixels-v1\", \"split\": \"train\", \"transitions\": 500000, \"envs\": 250, \"steps\": 2000, \"num_actions\": 17, \"alignment\": \"actions[t, e] and rewards[t, e] describe frames[t, e] -> frames[t + 1, e]; a done or truncated transition stores the next piece's first frame.\", \"boundaries\": \"dones marks deaths only; truncated marks pieces cut at quiet transitions (no reward, no inventory or vitals change, not in a return trip or a complete rollout) or ended by the time limit; starts marks the first frame of every piece that begins at an episode start (step 0).\", \"policy\": \"60% goal walker on the pixel PPO diamond fine-tune; 15% pixel PPO; 10% pixel, distilled from symbolic; 15% symbolic PPO (per episode; switches inside them)\", \"recipe\": \"collect/collect.py: behaviour schedule, short loops out of view and back and longer return trips, event-balanced pieces of 128-512 transitions, complete rollouts up to 1000\", \"pools\": [\"v5p1\", \"v5p2\", \"v5p3\", \"v5p4\", \"v5b1\", \"v5b2\", \"v5b3\", \"v5b4\", \"v5b5\", \"v5b6\", \"v4b3\", \"v4b4\", \"v4b5\", \"v4b6\", \"v4b7\", \"v4b8\", \"v5b13\", \"v5b14\"], \"events_supply\": {\"cells_128\": 16627934, \"cells_16\": 14826432, \"cells_2\": 11382530, \"cells_32\": 20727909, \"cells_4\": 15261884, \"cells_8\": 16928450, \"cells_new\": 38628860, \"coal_no_pickaxe\": 59367, \"craft_failed\": 48293, \"damage\": 307724, \"dawn\": 80369, \"day_chop\": 366282, \"day_craft\": 107214, \"day_drink\": 415744, \"day_eat\": 135521, \"day_mine\": 671242, \"day_place\": 569760, \"death_exhaustion\": 3679, \"death_lava\": 1324, \"death_lava_walk\": 212, \"death_other\": 40, \"death_skeleton\": 1919, \"death_starvation\": 1693, \"death_thirst\": 6256, \"death_zombie\": 13026, \"drink\": 851984, \"dusk\": 101112, \"eat\": 234391, \"episode_exhaustion\": 794, \"episode_lava\": 361, \"episode_skeleton\": 570, \"episode_starvation\": 493, \"episode_thirst\": 1798, \"episode_zombie\": 4503, \"first_furnace_3stone\": 4332, \"full_view_32\": 575894, \"furnace_then_no_iron_press\": 58663, \"iron_at_old_furnace\": 1646, \"iron_craft_diagonal\": 796, \"iron_craft_low_stone\": 1333, \"iron_craft_no_stone_sword\": 734, \"iron_pickaxe_first\": 3268, \"iron_press_furnace_in_view\": 2380, \"iron_press_missing_one\": 2575, \"iron_press_no_furnace\": 13981, \"iron_press_spell\": 520, \"iron_sword_after_diamond\": 52, \"iron_sword_after_pickaxe\": 372, \"iron_sword_first\": 8333, \"mine_weak_tool\": 611303, \"more_coal\": 69667, \"more_diamond\": 2627, \"more_iron\": 52042, \"more_iron_pickaxe\": 7600, \"more_iron_sword\": 8800, \"more_sapling\": 53379, \"more_stone\": 1141596, \"more_stone_pickaxe\": 32418, \"more_stone_sword\": 33356, \"more_wood\": 612564, \"more_wood_pickaxe\": 40149, \"more_wood_sword\": 43513, \"place_furnace\": 81361, \"place_furnace_failed\": 54709, \"place_plant\": 51201, \"place_plant_failed\": 261131, \"place_stone\": 756645, \"place_stone_failed\": 89205, \"place_table\": 133932, \"place_table_failed\": 61002, \"repeat_iron_craft\": 1750, \"repeat_table_in_view\": 15620, \"return_scale0\": 113369, \"return_scale1\": 106964, \"return_scale2\": 29665, \"return_scale3\": 5502, \"return_scale4\": 743, \"rollout_diamond\": 842, \"rollout_plant\": 3233, \"second_furnace\": 3554, \"second_table\": 2289, \"sleep_by_day\": 73141, \"sleep_onset\": 120285, \"stone_pickaxe_first\": 11940, \"stone_sword_after_pickaxe\": 8260, \"stone_sword_first\": 20494, \"unlock_collect_coal\": 29776, \"unlock_collect_diamond\": 2151, \"unlock_collect_drink\": 34203, \"unlock_collect_iron\": 22594, \"unlock_collect_sapling\": 34757, \"unlock_collect_stone\": 32273, \"unlock_collect_wood\": 35933, \"unlock_defeat_skeleton\": 26128, \"unlock_defeat_zombie\": 39424, \"unlock_eat_cow\": 38257, \"unlock_eat_plant\": 4674, \"unlock_make_iron_pickaxe\": 7345, \"unlock_make_iron_sword\": 7305, \"unlock_make_stone_pickaxe\": 27393, \"unlock_make_stone_sword\": 25829, \"unlock_make_wood_pickaxe\": 30537, \"unlock_make_wood_sword\": 33711, \"unlock_place_furnace\": 28032, \"unlock_place_plant\": 34711, \"unlock_place_stone\": 31292, \"unlock_place_table\": 36267, \"unlock_wake_up\": 29444, \"wood_craft_7_wood\": 948, \"wood_pickaxe_first\": 25692, \"wood_press_after_craft\": 14100, \"wood_press_table_in_view\": 36631, \"wood_sword_after_pickaxe\": 21134, \"wood_sword_first\": 13309}, \"events_picked\": {\"cells_128\": 195044.0, \"cells_16\": 253386.0, \"cells_2\": 172119.0, \"cells_32\": 324640.0, \"cells_4\": 256124.0, \"cells_8\": 289629.0, \"cells_new\": 699103.0, \"coal_no_pickaxe\": 676.0, \"craft_failed\": 2064.0, \"damage\": 5159.0, \"dawn\": 1264.0, \"day_chop\": 9706.0, \"day_craft\": 3949.0, \"day_drink\": 6181.0, \"day_eat\": 2310.0, \"day_mine\": 16890.0, \"day_place\": 13009.0, \"death_exhaustion\": 86.0, \"death_lava\": 119.0, \"death_lava_walk\": 100.0, \"death_other\": 0.0, \"death_skeleton\": 110.0, \"death_starvation\": 120.0, \"death_thirst\": 150.0, \"death_zombie\": 215.0, \"drink\": 12715.0, \"dusk\": 1661.0, \"eat\": 3872.0, \"episode_exhaustion\": 46.0, \"episode_lava\": 53.0, \"episode_skeleton\": 58.0, \"episode_starvation\": 48.0, \"episode_thirst\": 58.0, \"episode_zombie\": 110.0, \"first_furnace_3stone\": 215.0, \"full_view_32\": 9783.0, \"furnace_then_no_iron_press\": 1796.0, \"iron_at_old_furnace\": 300.0, \"iron_craft_diagonal\": 174.0, \"iron_craft_low_stone\": 191.0, \"iron_craft_no_stone_sword\": 172.0, \"iron_pickaxe_first\": 363.0, \"iron_press_furnace_in_view\": 400.0, \"iron_press_missing_one\": 453.0, \"iron_press_no_furnace\": 901.0, \"iron_press_spell\": 94.0, \"iron_sword_after_diamond\": 52.0, \"iron_sword_after_pickaxe\": 97.0, \"iron_sword_first\": 442.0, \"mine_weak_tool\": 2944.0, \"more_coal\": 2070.0, \"more_diamond\": 316.0, \"more_iron\": 1875.0, \"more_iron_pickaxe\": 587.0, \"more_iron_sword\": 572.0, \"more_sapling\": 1320.0, \"more_stone\": 24276.0, \"more_stone_pickaxe\": 1059.0, \"more_stone_sword\": 1000.0, \"more_wood\": 14445.0, \"more_wood_pickaxe\": 1165.0, \"more_wood_sword\": 1210.0, \"place_furnace\": 2997.0, \"place_furnace_failed\": 676.0, \"place_plant\": 1272.0, \"place_plant_failed\": 3211.0, \"place_stone\": 12694.0, \"place_stone_failed\": 1342.0, \"place_table\": 3504.0, \"place_table_failed\": 771.0, \"repeat_iron_craft\": 214.0, \"repeat_table_in_view\": 601.0, \"return_scale0\": 1914.0, \"return_scale1\": 1834.0, \"return_scale2\": 479.0, \"return_scale3\": 68.0, \"return_scale4\": 5.0, \"rollout_diamond\": 233.0, \"rollout_plant\": 137.0, \"second_furnace\": 318.0, \"second_table\": 78.0, \"sleep_by_day\": 1160.0, \"sleep_onset\": 1591.0, \"stone_pickaxe_first\": 487.0, \"stone_sword_after_pickaxe\": 370.0, \"stone_sword_first\": 500.0, \"unlock_collect_coal\": 850.0, \"unlock_collect_diamond\": 281.0, \"unlock_collect_drink\": 759.0, \"unlock_collect_iron\": 795.0, \"unlock_collect_sapling\": 873.0, \"unlock_collect_stone\": 894.0, \"unlock_collect_wood\": 880.0, \"unlock_defeat_skeleton\": 629.0, \"unlock_defeat_zombie\": 873.0, \"unlock_eat_cow\": 852.0, \"unlock_eat_plant\": 132.0, \"unlock_make_iron_pickaxe\": 537.0, \"unlock_make_iron_sword\": 408.0, \"unlock_make_stone_pickaxe\": 882.0, \"unlock_make_stone_sword\": 825.0, \"unlock_make_wood_pickaxe\": 890.0, \"unlock_make_wood_sword\": 881.0, \"unlock_place_furnace\": 879.0, \"unlock_place_plant\": 872.0, \"unlock_place_stone\": 876.0, \"unlock_place_table\": 888.0, \"unlock_wake_up\": 627.0, \"wood_craft_7_wood\": 43.0, \"wood_pickaxe_first\": 737.0, \"wood_press_after_craft\": 628.0, \"wood_press_table_in_view\": 1044.0, \"wood_sword_after_pickaxe\": 647.0, \"wood_sword_first\": 263.0}}",
+    "labels": [
+      "hud",
+      "events",
+      "first",
+      "known_first",
+      "tags",
+      "starts",
+      "boundary",
+      "actions",
+      "slots"
+    ],
+    "death": 802,
+    "trunc": 508,
+    "negative": 498690,
+    "starts": 1020,
+    "invalid": 0,
+    "labels_hash": "1993ee6e988bc11b58a583cb87b05cadf6d39727bd5c87ee8b4fab7f9009896a"
+  },
+  "plans": [
+    "runs/bc-frozen-original-ft-full-seed0/plan.json",
+    "runs/bc-frozen-original-ft-full-seed0-10000/plan.json",
+    "runs/bc-pair-h16-seed20261208/plan.json",
+    "runs/bc-real-diagnostic-seeds910000/plan.json",
+    "runs/bc-real-smoke/plan.json",
+    "runs/bc-temperature-seed20261208/plan.json",
+    "runs/bc-temperature-smoke-seed909990/plan.json",
+    "runs/death-reward-head-seed20261208/plan.json",
+    "runs/decoder-noise-seed23/plan.json",
+    "runs/decoder-probe-joint-seed19/plan.json",
+    "runs/diamond-20261210-bc/plan.json",
+    "runs/diamond-20261210-rl/plan.json",
+    "runs/diamond-20261210-signal/plan.json",
+    "runs/imagination-followup-20261210/plan.json",
+    "runs/imagination-h16-1000-real-seed920000/plan.json",
+    "runs/imagination-h16-1000-seed20261208/plan.json",
+    "runs/imagination-h16-pilot-seed20261208/plan.json",
+    "runs/imagination-h16-real-seed920000/plan.json",
+    "runs/imagination-h16-rerun500-real-seed920000/plan.json",
+    "runs/imagination-h16-smoke-final-seed20261208/plan.json",
+    "runs/imagination-h16-smoke-seed20261208/plan.json",
+    "runs/imagination-h16-smoke-v2-seed20261208/plan.json",
+    "runs/imagination-h8-1000-real-seed920000/plan.json",
+    "runs/imagination-h8-1000-seed20261208/plan.json",
+    "runs/imagination-improvements-20261212-v1/native-plan-v2.json",
+    "runs/imagination-improvements-20261212-v1/native-plan.json",
+    "runs/imagination-improvements-20261212-v1/protocol.json",
+    "runs/imagination-signal-diagnostics-20261212-v1/protocol.json",
+    "runs/part4-20261211/plan.json",
+    "runs/resource-imagination-20261211/feature-audit-plan.json",
+    "runs/resource-imagination-20261211/pmpo-plan.json",
+    "runs/resource-priority-20261211/plan.json",
+    "runs/resource-priority-20261211/targeted-plan.json",
+    "runs/reward-control-probes-seed20261208/plan.json",
+    "runs/reward-post-ft-full-seed0/plan.json",
+    "runs/reward-twohot-full-seed0/plan.json",
+    "runs/tokenizer-cv3-split123/plan.json",
+    "runs/tokenizer-hud-ablation-seed17/plan.json",
+    "runs/tokenizer-hud-head-seed0/plan.json",
+    "runs/diamond-20261210-real/bc10000/plan.json",
+    "runs/diamond-20261210-real/goal_bc/plan.json",
+    "runs/diamond-20261210-real/goal_bc_rl/plan.json",
+    "runs/diamond-20261210-real/h16_1000/plan.json",
+    "runs/part4-20261211/ablation/main/actor_only/plan.json",
+    "runs/part4-20261211/ablation/main/C/plan.json",
+    "runs/part4-20261211/ablation/main/C_PMPO/plan.json",
+    "runs/part4-20261211/ablation/main/head_only/plan.json",
+    "runs/part4-20261211/final/main/C/plan.json",
+    "runs/part4-20261211/final/main/C_PMPO/plan.json",
+    "runs/part4-20261211/final/main/Random/plan.json",
+    "runs/progression-20261210/bc/plan.json",
+    "runs/progression-20261210/rl/plan.json",
+    "runs/progression-20261210/controller/controller_bc/plan.json",
+    "runs/progression-20261210/controller/old_bc/plan.json",
+    "runs/progression-20261210/main/compound_bc/plan.json",
+    "runs/progression-20261210/main/compound_rl/plan.json",
+    "runs/progression-20261210/main/controller_bc/plan.json",
+    "runs/progression-20261210/main/old_bc/plan.json",
+    "runs/progression-20261210/main/old_rl/plan.json",
+    "runs/progression-20261210/repeats/real/compound_bc-seed935610/plan.json",
+    "runs/progression-20261210/repeats/real/compound_bc-seed935611/plan.json",
+    "runs/progression-20261210/repeats/real/compound_bc-seed935612/plan.json",
+    "runs/progression-20261210/repeats/train-935611/bc/plan.json",
+    "runs/progression-20261210/repeats/train-935612/bc/plan.json",
+    "runs/resource-imagination-20261211/main/C/plan.json",
+    "runs/resource-imagination-20261211/main/C_PMPO/plan.json",
+    "runs/resource-nav-20261210/train/plan.json",
+    "runs/resource-nav-20261210/main/A/plan.json",
+    "runs/resource-nav-20261210/main/B/plan.json",
+    "runs/resource-nav-20261210/main/C/plan.json",
+    "runs/resource-priority-20261211/main/BC/plan.json",
+    "runs/resource-priority-20261211/main/C/plan.json",
+    "runs/reward-post-ft-full-seed0/evaluation/plan.json",
+    "runs/reward-twohot-full-seed0/evaluation/plan.json",
+    "runs/station-skill-20261210/train/plan.json",
+    "runs/station-skill-20261210/main/approach/plan.json",
+    "runs/station-skill-20261210/main/base/plan.json"
+  ],
+  "previous": {
+    "BC": [
+      3.958666657432914,
+      6.060922515504472
+    ],
+    "A": [
+      4.272266658539573,
+      6.408790542349923
+    ],
+    "A1500": [
+      4.373666659702858,
+      6.632724668409675
+    ],
+    "B": [
+      4.146533322791258,
+      6.2341939883248605
+    ],
+    "C": [
+      4.3131333264609175,
+      6.524970909034114
+    ],
+    "D": [
+      4.182866656358043,
+      6.2967729915765585
+    ],
+    "B1500": [
+      4.115333322659135,
+      6.012961889736129
+    ],
+    "BC_pair": [
+      0.5830078125,
+      0.564453125
+    ],
+    "C_sign": {
+      "single": 0.511474609375,
+      "eight": 0.515625,
+      "mc": 0.5810546875,
+      "centered": 0.58203125,
+      "same": 0.65625,
+      "shared_centered": 0.5372314453125,
+      "approx_loo_4": 0.512451171875
+    },
+    "C_probe": {
+      "terminal": {
+        "4": [
+          0.032552083333333336,
+          0.0013020833333333333
+        ],
+        "8": [
+          0.06197916666666667,
+          0.0026041666666666665
+        ],
+        "16": [
+          0.12916666666666668,
+          0.0046875
+        ],
+        "32": [
+          0.24505208333333334,
+          0.009375
+        ],
+        "64": [
+          0.42578125,
+          0.020572916666666666
+        ],
+        "128": [
+          0.7041666666666667,
+          0.06796875
+        ]
+      },
+      "v": 2.677456643463423,
+      "mc128": [
+        1.1773794367461208,
+        2.4328249588369535
+      ],
+      "delta64": [
+        0.17074808641004158,
+        0.4286049297725498
+      ]
+    },
+    "A1500_probe": {
+      "terminal": {
+        "4": [
+          0.032552083333333336,
+          0.0013020833333333333
+        ],
+        "8": [
+          0.06015625,
+          0.0026041666666666665
+        ],
+        "16": [
+          0.12916666666666668,
+          0.0049479166666666664
+        ],
+        "32": [
+          0.24505208333333334,
+          0.010416666666666666
+        ],
+        "64": [
+          0.4328125,
+          0.023697916666666666
+        ],
+        "128": [
+          0.7083333333333334,
+          0.07057291666666667
+        ]
+      },
+      "v": 2.5983368566259744,
+      "mc128": [
+        1.1933715095208848,
+        2.545167666608024
+      ],
+      "delta64": [
+        0.1986009527242123,
+        0.5241980092501144
+      ]
+    },
+    "sleep_return_wake": [
+      0.1646000039875508,
+      0.47800000000000004
+    ]
+  },
+  "modules": {
+    "scipy": true,
+    "sklearn": false,
+    "matplotlib": true,
+    "pandas": true
+  }
+}

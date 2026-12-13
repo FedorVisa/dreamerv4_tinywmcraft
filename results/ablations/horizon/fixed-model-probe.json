@@ -1,0 +1,226 @@
+{
+  "scope": "Train diagnostic on fixed offline contexts, not independent validation or real return",
+  "starts": 64,
+  "H": 16,
+  "seed": 81261209,
+  "optimizer_updates": 0,
+  "policies": [
+    "bc10000",
+    "H16-500",
+    "H8-1000",
+    "H16-1000",
+    "H16-rerun500"
+  ],
+  "policy_sha256": {
+    "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+    "runs/imagination-h16-pilot-seed20261208/policy.npz": "ce37afac0bb1faabb6800b6f706fa5075955b9f6b9735ff0d15fa8e6f560dea4",
+    "runs/imagination-h8-1000-seed20261208/policy.npz": "132357b9fee217ce10913fbd978954c22963c41594d56dd5ea61fb6c4a917515",
+    "runs/imagination-h16-1000-seed20261208/policy.npz": "e4dc1971cd8906c4925233dc938cb48f23e31ca3bc3cfe7b50244e64765556df",
+    "runs/imagination-h16-1000-seed20261208/checkpoints/policy-step00500.npz": "58facbbd5ba8ad5add23d1e7ef767e561390fd99f48b5b0dc2eed14b38a28750"
+  },
+  "starts_source": "runs/imagination-h16-pilot-seed20261208",
+  "context_index_sha256": "78a274ba09031bfa31b07e3ec9b7ada6f58e368e1341836b05aacf0457434f98",
+  "pairing": "Same offline prefix, rollout key and batch shape across BC/RL; one rollout per start/policy",
+  "summary": {
+    "bc10000": {
+      "predicted_return": 0.15543301403522491,
+      "kl": 0.0,
+      "entropy": 1.8090585470199585,
+      "done_fraction": 0.03125
+    },
+    "H16-500": {
+      "predicted_return": 0.21017345786094666,
+      "kl": 0.0111501170322299,
+      "entropy": 1.8408076763153076,
+      "done_fraction": 0.03125
+    },
+    "H8-1000": {
+      "predicted_return": 0.2843877077102661,
+      "kl": 0.042253341525793076,
+      "entropy": 1.8212964534759521,
+      "done_fraction": 0.03125
+    },
+    "H16-1000": {
+      "predicted_return": 0.25064367055892944,
+      "kl": 0.030645236372947693,
+      "entropy": 1.8787692785263062,
+      "done_fraction": 0.03125
+    },
+    "H16-rerun500": {
+      "predicted_return": 0.22464364767074585,
+      "kl": 0.014654654078185558,
+      "entropy": 1.8645479679107666,
+      "done_fraction": 0.03125
+    }
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "policy": "bc10000",
+      "predicted_return": -0.00435994379222393,
+      "kl": 0.0,
+      "entropy": 1.8014198541641235,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 0,
+      "policy": "H16-500",
+      "predicted_return": 0.025089865550398827,
+      "kl": 0.010906752198934555,
+      "entropy": 1.8178027868270874,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 0,
+      "policy": "H8-1000",
+      "predicted_return": 0.03424397110939026,
+      "kl": 0.037616755813360214,
+      "entropy": 1.8105084896087646,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 0,
+      "policy": "H16-1000",
+      "predicted_return": -0.002344307489693165,
+      "kl": 0.03199930489063263,
+      "entropy": 1.8787704706192017,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 0,
+      "policy": "H16-rerun500",
+      "predicted_return": 0.015121949836611748,
+      "kl": 0.015902232378721237,
+      "entropy": 1.8420650959014893,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 1,
+      "policy": "bc10000",
+      "predicted_return": 0.39388954639434814,
+      "kl": 0.0,
+      "entropy": 1.7428600788116455,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 1,
+      "policy": "H16-500",
+      "predicted_return": 0.39353615045547485,
+      "kl": 0.0127766914665699,
+      "entropy": 1.7874155044555664,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 1,
+      "policy": "H8-1000",
+      "predicted_return": 0.5430973768234253,
+      "kl": 0.04575830698013306,
+      "entropy": 1.786078691482544,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 1,
+      "policy": "H16-1000",
+      "predicted_return": 0.47367215156555176,
+      "kl": 0.032185520976781845,
+      "entropy": 1.8124688863754272,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 1,
+      "policy": "H16-rerun500",
+      "predicted_return": 0.3482897877693176,
+      "kl": 0.015655038878321648,
+      "entropy": 1.8038580417633057,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 2,
+      "policy": "bc10000",
+      "predicted_return": 0.11314485967159271,
+      "kl": 0.0,
+      "entropy": 1.8539372682571411,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 2,
+      "policy": "H16-500",
+      "predicted_return": 0.2994510233402252,
+      "kl": 0.010835366323590279,
+      "entropy": 1.8561955690383911,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 2,
+      "policy": "H8-1000",
+      "predicted_return": 0.26813608407974243,
+      "kl": 0.04602406173944473,
+      "entropy": 1.7832865715026855,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 2,
+      "policy": "H16-1000",
+      "predicted_return": 0.3064517378807068,
+      "kl": 0.030337879434227943,
+      "entropy": 1.8835211992263794,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 2,
+      "policy": "H16-rerun500",
+      "predicted_return": 0.24414317309856415,
+      "kl": 0.014038902707397938,
+      "entropy": 1.87209951877594,
+      "done_fraction": 0.0625
+    },
+    {
+      "batch": 3,
+      "policy": "bc10000",
+      "predicted_return": 0.11905760318040848,
+      "kl": 0.0,
+      "entropy": 1.8393521308898926,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 3,
+      "policy": "H16-500",
+      "predicted_return": 0.12261681258678436,
+      "kl": 0.010056054219603539,
+      "entropy": 1.9011595249176025,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 3,
+      "policy": "H8-1000",
+      "predicted_return": 0.29207339882850647,
+      "kl": 0.03954421356320381,
+      "entropy": 1.9033219814300537,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 3,
+      "policy": "H16-1000",
+      "predicted_return": 0.2247951775789261,
+      "kl": 0.028120283037424088,
+      "entropy": 1.9405021667480469,
+      "done_fraction": 0.0
+    },
+    {
+      "batch": 3,
+      "policy": "H16-rerun500",
+      "predicted_return": 0.2910197377204895,
+      "kl": 0.013066619634628296,
+      "entropy": 1.9392348527908325,
+      "done_fraction": 0.0
+    }
+  ],
+  "frozen_hashes_equal": true,
+  "predicted_return_delta": 0.06921063363552094,
+  "source_sha256": {
+    "probe_imagination.py": "2f2f78f05db90c706970fe465705e82e3eff34c835f696ab7574d6da5c74b097",
+    "train_imagination.py": "53e136621c16d34ad5aa0ae15866fa28546a6edda903a7df180a5dc8258b412e"
+  },
+  "training_policy_sha256": "ce37afac0bb1faabb6800b6f706fa5075955b9f6b9735ff0d15fa8e6f560dea4",
+  "arrays_sha256": "bb0e941911e6b45351d0f88cec9bd5b4a242be690e88e5910aa7899cc780f9e0"
+}

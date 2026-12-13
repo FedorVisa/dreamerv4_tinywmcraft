@@ -1,0 +1,62 @@
+{
+  "environment": "Craftax-Classic-Pixels-v1",
+  "auto_reset": false,
+  "diagnostic_seeds": [
+    920000,
+    920001,
+    920002,
+    920003,
+    920004,
+    920005,
+    920006,
+    920007,
+    920008,
+    920009,
+    920010,
+    920011,
+    920012,
+    920013,
+    920014,
+    920015,
+    920016,
+    920017,
+    920018,
+    920019
+  ],
+  "policies": [
+    "bc10000",
+    "H16-rerun500"
+  ],
+  "actor_repeats": 3,
+  "max_steps": 10000,
+  "temperature": 1.0,
+  "rng": "Matched native states and env keys across policies/repeats. Same actor key and B shape across policies; independent actor draws across repeat rows.",
+  "actor_key_base": 81261208,
+  "row_order": "policy, then actor_repeat, then world",
+  "actor_inputs": "Real RGB, own past executed actions, <=32-frame context, CTX_SIGNAL0.9 delta0",
+  "weights": {
+    "runs/original-ft-full-seed0/model.npz": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+    "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+    "runs/imagination-h16-1000-seed20261208/checkpoints/policy-step00500.npz": "58facbbd5ba8ad5add23d1e7ef767e561390fd99f48b5b0dc2eed14b38a28750"
+  },
+  "optimizer_updates": 0,
+  "final_policy_test_used": false,
+  "source_offline_world_seed_disjointness": "Unknown; offline source world seeds unavailable",
+  "selection": "Predeclared final checkpoint or conditional rerun500 diagnostic; reused diagnostic worlds, not final test",
+  "training_run": "runs/imagination-h16-1000-seed20261208",
+  "checkpoint_step": 500,
+  "primary": "Full episode return paired RL minus BC, 95% percentile bootstrap over worlds keeping repeats together",
+  "source_sha256": {
+    "evaluate_bc_real.py": "a7f787e7e9f019abba01ae8764041d4bf1dd9ac523c11c68859d8fdc285abf64",
+    "evaluate_bc_temperature.py": "40ee025e5636ff015ba2b43432ab3fadd05feb9d6432ee9d98e47e3966adaf8b",
+    "evaluate_imagination.py": "ddc2a5897fbce1eb6b391bd39853fc594b932bc023529d455913b2b8b06141cb",
+    "evaluate_reward_long.py": "619cfbbe3ece99588aec589a0fb08236a8c29b1386053ce0c158871e6f5336dc",
+    "kernels.py": "bfecb21f1bc60f837bf678e975ab7c9ba980c3e26ee2c193c4a1431bb9ea6076",
+    "original_ft_tokenizer.py": "3c5fc1d9bfb75e853ffa69dcfa16f5dc669c3f2af247b2ed355301c1950a86ce",
+    "reward_choice_value.py": "bbc26c4fa7942c6ed3d4940368060aba7a060b3d52dbe6dffdce05f63c92c837",
+    "train.py": "3bd7183f8d222917a1c0cc400cdc08851bc913ff053b0807f691d89ad7ee209a",
+    "train_bc_frozen.py": "e7d6711eea434f177534d14ccfed6bab08edb911a3518363a7e0a9d705dea574",
+    "train_imagination.py": "53e136621c16d34ad5aa0ae15866fa28546a6edda903a7df180a5dc8258b412e",
+    "train_reward_twohot.py": "f16c32cb33bd5142101ca304a2955c6b1f74c6811472eefd2663bb70bb42e4ae"
+  }
+}

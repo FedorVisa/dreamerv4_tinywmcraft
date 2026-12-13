@@ -1,0 +1,130 @@
+{
+  "Random-real": {
+    "codec_name": "h264",
+    "width": 410,
+    "height": 534,
+    "nb_read_frames": "202",
+    "sha256": "ab0f1130c5936fc214a84977ca92faacc1116a108ce73bae1acad6ab30a5e8f3",
+    "world": 18000000,
+    "title": "Craftax Classic",
+    "tracks": [
+      "Real   /   Random"
+    ]
+  },
+  "Random-open": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "de3b64e24799132a1534d0462a73bb110049244b1e55e163a39a49c7dc8d4202",
+    "world": 18000000,
+    "title": "Same recorded actions    /    Draw 1",
+    "tracks": [
+      "Real   /   Random",
+      "Imagined   /   Random"
+    ]
+  },
+  "Random-closed": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "030f15eadb3cf10d857013497fed1c6883b96527713f1fcd07b2f2fd7027eee7",
+    "world": 18000000,
+    "title": "Independent policy rollout    /    Draw 1",
+    "tracks": [
+      "Real   /   Random",
+      "Imagined   /   Random"
+    ]
+  },
+  "BC10000-real": {
+    "codec_name": "h264",
+    "width": 410,
+    "height": 534,
+    "nb_read_frames": "339",
+    "sha256": "4c91873076d5deb94e731dc86f4d8dd536a55ae406c8d03401d80be29d19ae6c",
+    "world": 18000000,
+    "title": "Craftax Classic",
+    "tracks": [
+      "Real   /   BC10000"
+    ]
+  },
+  "BC10000-open": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "94fd9866f15eec47ce7af4776aa16b0caf645330029de17597211be383ccdbe4",
+    "world": 18000000,
+    "title": "Same recorded actions    /    Draw 1",
+    "tracks": [
+      "Real   /   BC10000",
+      "Imagined   /   BC10000"
+    ]
+  },
+  "BC10000-closed": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "af15ae5bb8a6e680d6bde89e6f2c160712b94c3dcd5565ad6ccca95097dec3ec",
+    "world": 18000000,
+    "title": "Independent policy rollout    /    Draw 1",
+    "tracks": [
+      "Real   /   BC10000",
+      "Imagined   /   BC10000"
+    ]
+  },
+  "A997-6121201-real": {
+    "codec_name": "h264",
+    "width": 410,
+    "height": 534,
+    "nb_read_frames": "245",
+    "sha256": "45cfdd441645e564b225d3e212be75ffd562dcfe646a8371dd0ed2f3e456eb0a",
+    "world": 18000000,
+    "title": "Craftax Classic",
+    "tracks": [
+      "Real   /   A997-6121201"
+    ]
+  },
+  "A997-6121201-open": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "1feed63bcabce4908418b216296acfab2118ea9cc56f425b3feb49ff20a56ede",
+    "world": 18000000,
+    "title": "Same recorded actions    /    Draw 1",
+    "tracks": [
+      "Real   /   A997-6121201",
+      "Imagined   /   A997-6121201"
+    ]
+  },
+  "A997-6121201-closed": {
+    "codec_name": "h264",
+    "width": 820,
+    "height": 534,
+    "nb_read_frames": "129",
+    "sha256": "0b8c6a65e9d361513a2ef83030aa539bbcec3b08a8a50c623e2d36a0ffacc31a",
+    "world": 18000000,
+    "title": "Independent policy rollout    /    Draw 1",
+    "tracks": [
+      "Real   /   A997-6121201",
+      "Imagined   /   A997-6121201"
+    ]
+  },
+  "matched": {
+    "codec_name": "h264",
+    "width": 1230,
+    "height": 534,
+    "nb_read_frames": "339",
+    "sha256": "1c01eb2786a2163e55bd8ae80b03e70dcecdfc9b32e1ee5e8408b7de725d7558",
+    "world": 18000000,
+    "title": "Matched world    /    Finished episodes held at terminal",
+    "tracks": [
+      "Real   /   Random",
+      "Real   /   BC10000",
+      "Real   /   A997-6121201"
+    ]
+  }
+}

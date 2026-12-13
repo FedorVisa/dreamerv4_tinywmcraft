@@ -1,0 +1,25 @@
+{
+  "model_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+  "reward_sha256": "8dc0cfc3d040e8c2139cb362da954eecf653339354918bc5b353d32e739ee30c",
+  "context_frames": 8,
+  "window": 32,
+  "horizons": [
+    64,
+    128
+  ],
+  "selection_rule": "All matched diagnostic worlds with each policy length>=136, selected before reward inference; terminal reward excluded from long clips",
+  "selected_worlds": [
+    910001,
+    910002,
+    910003,
+    910004
+  ],
+  "clips": 12,
+  "optimizer_updates": 0,
+  "fitting_data": "train.npz only",
+  "eval_source": "runs/bc-real-diagnostic-seeds910000",
+  "replay_frames_sha256": "6654fa76118c0f11ca341c52f628a96849185b95de2d605ef7352c0461d32131",
+  "actions": "recorded outgoing actions shared by real/generated continuations",
+  "stopping": "Fixed horizons, no early model-done stop; selected recorded episodes survive both horizons",
+  "comparison": "New pre-action readout vs inherited post-state reward head; information availability differs"
+}

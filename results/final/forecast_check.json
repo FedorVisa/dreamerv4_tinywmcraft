@@ -1,0 +1,8 @@
+{
+  "protocol": "826a925a9702f4fe99d4cabf8207e764b6ec7ec839971e8424091136e21e3658",
+  "forecast_rows": 80,
+  "checks": 800,
+  "max_error": 3.552713678800501e-15,
+  "reference": "0bfcc10be2c77c2e12875be5a46a9d422b71671ef83d93139fc0969d97ed7b58",
+  "replay_cases": 70
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "frozen_bc_policy_v1",
+  "model": "runs/original-ft-full-seed0/model.npz",
+  "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+  "latent_cache": "runs/original-ft-full-seed0/latent-cache",
+  "raw_cache_sha256": "6674e7545ac5b7b521bf174b2089fdae7812477057d58caf424f540798317a4e",
+  "data": "data/train.npz",
+  "source_fingerprint": {
+    "path": "tinywmcraft\\data\\train.npz",
+    "size_bytes": 1367039725,
+    "meta_sha256": "829244b2b595edbcd3134c8f553be5da898aee69575f108aa086a59c7c425828",
+    "array_crc32": {
+      "meta": "6cb9ef5a",
+      "frames": "66e4f43a",
+      "actions": "40d466be",
+      "dones": "0e4ef04d",
+      "truncated": "fa5bb209",
+      "starts": "80d1bd97",
+      "rewards": "00fa5032"
+    }
+  },
+  "seed": 0,
+  "total_steps": 3000,
+  "batch_windows": 64,
+  "context": 32,
+  "signal": 0.9,
+  "architecture": "RMSNorm256 -> Linear256,256 -> GELU -> Linear256,17",
+  "loss": "plain masked categorical action NLL; no class/reward weighting",
+  "optimizer": {
+    "name": "AdamW",
+    "peak_lr": 0.0003,
+    "warmup_steps": 100,
+    "end_lr": 2.9999999999999997e-05,
+    "weight_decay": 0.0,
+    "gradient_clip": 1.0
+  },
+  "train_streams": 250,
+  "holdout_streams": 0,
+  "sampling": "episode-bounded nonoverlapping windows, shuffled once per epoch; all positions supervised",
+  "windows": 16325,
+  "targets_per_epoch": 500000,
+  "feature_prefix": "Each position sees the available prefix within its <=32-frame window; not always32 frames.",
+  "checkpoint_selection": "last predeclared step, no validation selection",
+  "majority_action": 5,
+  "majority_accuracy": 0.204646,
+  "empirical_frequency_nll": 2.186337036329477,
+  "updates": {
+    "policy": true,
+    "tokenizer": false,
+    "dynamics": false,
+    "reward": false
+  },
+  "source_sha256": {
+    "train_bc_frozen.py": "e7d6711eea434f177534d14ccfed6bab08edb911a3518363a7e0a9d705dea574",
+    "train.py": "3bd7183f8d222917a1c0cc400cdc08851bc913ff053b0807f691d89ad7ee209a",
+    "original_ft_tokenizer.py": "3c5fc1d9bfb75e853ffa69dcfa16f5dc669c3f2af247b2ed355301c1950a86ce",
+    "kernels.py": "bfecb21f1bc60f837bf678e975ab7c9ba980c3e26ee2c193c4a1431bb9ea6076"
+  }
+}

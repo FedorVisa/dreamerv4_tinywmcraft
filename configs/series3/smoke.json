@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "differences": {
+    "initial": 0.0,
+    "forward": 0.0,
+    "actor_grad": 0.0,
+    "value_grad": 0.0,
+    "targets": 0.0,
+    "audit": 0.0,
+    "loss": 0.0,
+    "kl": 0.0,
+    "adam": 0.0,
+    "independent_target": 0.0,
+    "archive_adv_max_abs": 0.06893093592952937,
+    "archive_delta": {
+      "active_transitions": 0.0,
+      "actor_grad_norm": 0.16536879539489746,
+      "actor_loss": -0.01830989122390747,
+      "done_fraction": 0.0,
+      "entropy": -0.0019330978393554688,
+      "kl": 0.0,
+      "mean_done_probability": -2.253276761621237e-06,
+      "mean_lambda_return": 0.0021323710680007935,
+      "mean_value": 0.0,
+      "negative_count": -1.0,
+      "negative_logp": -0.03173840045928955,
+      "positive_count": 1.0,
+      "positive_fraction": 0.00390625,
+      "positive_logp": 0.004881381988525391,
+      "predicted_return": 0.006317853927612305,
+      "value_grad_norm": 0.05394554138183594,
+      "value_loss": 0.0
+    },
+    "identity_cal_vs_native": 0.0
+  },
+  "seconds_per_update": {
+    "A997": 0.1494181995000048,
+    "G990": 0.1540253885000027,
+    "G970": 0.15086771599999338,
+    "K4-Control": 0.16646149549999478,
+    "K4-LOO": 0.16975637950000078,
+    "K4-LOO-CRN": 0.17025739299999998,
+    "K4-Control-CRN": 0.16611538399999404,
+    "CAL997": 0.1549156404999934
+  }
+}

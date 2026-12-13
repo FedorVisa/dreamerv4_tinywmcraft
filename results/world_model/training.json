@@ -1,0 +1,25 @@
+{
+  "status": "trained",
+  "optimizer_updates": 19000,
+  "cfg": {
+    "seed": 0,
+    "tok_steps": 9000,
+    "tok_batch": 256,
+    "wm_steps": 19000,
+    "wm_batch": 64,
+    "lr": 0.0009
+  },
+  "first_loss": 0.9075580835342407,
+  "last_loss": 0.016125965863466263,
+  "last100_mean": 0.01646255888044834,
+  "fit_s": 683.412908229,
+  "preparation_and_fit_s": 721.4859769990001,
+  "model_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+  "source_tokenizer_unchanged": true,
+  "cache_stream_mapping_exact": true,
+  "normalization_count_per_channel": 8004000,
+  "train_stream_count": 250,
+  "validation_stream_count": 0,
+  "validation_scope": "All source streams used for dynamics and normalization; no internal validation. External development evaluation is reused.",
+  "evaluation_completed": true
+}

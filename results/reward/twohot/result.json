@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "optimizer_updates": 10000,
+  "seen_targets": 19531239,
+  "fit_s": 277.6295564459997,
+  "total_s": 310.8499190399998,
+  "full_train": {
+    "n": 500000,
+    "mae": 0.0384090393781662,
+    "rmse": 0.13759051263332367,
+    "bias": -0.006531253922730684,
+    "event_support": 32887,
+    "positive_support": 24440,
+    "negative_support": 8447,
+    "event_ap": 0.4700919306642507,
+    "event_sign_accuracy": 0.914038981968559,
+    "zero_false_positive_rate": 0.07753370169530713,
+    "positive_miss_rate": 0.35081833060556467,
+    "zero_baseline_mae": 0.038770854473114014,
+    "target_mean": 0.03335364907979965,
+    "predicted_mean": 0.026822395622730255,
+    "ce": 0.17772378272914552,
+    "terminal": {
+      "n": 802,
+      "mae": 0.12345623970031738,
+      "rmse": 0.17343850433826447,
+      "bias": 0.09641768783330917,
+      "event_support": 688,
+      "positive_support": 21,
+      "negative_support": 667,
+      "event_ap": 0.9079209965393551,
+      "event_sign_accuracy": 0.9011627906976745,
+      "zero_false_positive_rate": 0.0,
+      "positive_miss_rate": 0.9523809523809523,
+      "zero_baseline_mae": 0.14449776709079742,
+      "target_mean": -0.12704019248485565,
+      "predicted_mean": -0.030622493475675583
+    }
+  },
+  "frozen_before": "2b557cdc451e44b612ae5b0d1ff8c4b6e083e12472df3128e91b450e9fc8a6f2",
+  "frozen_after": "2b557cdc451e44b612ae5b0d1ff8c4b6e083e12472df3128e91b450e9fc8a6f2",
+  "protected_files_unchanged": true,
+  "reward_roundtrip_exact": true,
+  "reward_sha256": "8dc0cfc3d040e8c2139cb362da954eecf653339354918bc5b353d32e739ee30c",
+  "memory": {
+    "jax": {
+      "num_allocs": 1877770,
+      "bytes_in_use": 1163112960,
+      "peak_bytes_in_use": 1457050112,
+      "largest_alloc_size": 1073741824,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 2413821952,
+      "peak_pool_bytes": 2413821952
+    },
+    "host_rss_bytes": 4184965120,
+    "host_peak_rss_bytes": 4184354816,
+    "nvidia_smi_memory_used_total_mib": "8096, 12227"
+  }
+}

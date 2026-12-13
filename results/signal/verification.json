@@ -1,0 +1,53 @@
+{
+  "checkpoints": 72,
+  "protocol": "4bef127167e8defdb486ac4958f0389ab7137bf67f228b5c557e60c0be7f8222",
+  "counts": {
+    "actions": [
+      969283,
+      1238083
+    ],
+    "policies": [
+      2143050,
+      3431844
+    ],
+    "sleep": 985015,
+    "terminal": [
+      26112,
+      121438
+    ],
+    "extra": [
+      240741,
+      320924
+    ]
+  },
+  "files": 1359,
+  "prefix": {
+    "0": {
+      "common": 21855,
+      "diff": 32,
+      "censored": 0,
+      "steps": 26112
+    },
+    "1": {
+      "common": 46366,
+      "diff": 8814,
+      "censored": 0,
+      "steps": 121438
+    }
+  },
+  "source": {
+    "signal_diagnostics_common.py": "b9546f53a1a905ab985960cc9fc9e0473704cbf1fc328caf89d3fb44d36126e9",
+    "signal_diagnostics_contexts.py": "9e8dafcedf17f53d64c8aea2f042a1f1bf212a9f2c1fc1c35ebc82ad98d162df",
+    "signal_diagnostics_experiment.py": "9cfa0e1a22f34dd853328fe144df49288c39f6ecf1d5d8a1759657e5ccdce14b",
+    "signal_diagnostics_explore.py": "719cd20e7701bdfd7d6203833329c2da28f446d8adfb44febf95ea6ef6469a7c",
+    "signal_diagnostics_extra.py": "7a2c2571054fcd673f84958bef702aabc2e7756cb7ed05458ec4f5274863c2db",
+    "signal_diagnostics_metrics.py": "061ce2a6993caa1c5c0f3ecdcf8e2ddbd9563b2e434fa2052723c3604a57aea6",
+    "signal_diagnostics_protocol.py": "24652e9d34f0ddb97ae56246bf228bafb152b451e09fa2cad9530ebdcc33499b",
+    "signal_diagnostics_roll.py": "e01441bbc7b07e9c91fa178e162d49aa8a9d15df1c75250b31002f775713d747",
+    "signal_diagnostics_run.py": "e92268a2c2fc443b4e959ca2a0fbf95b18f19f8e564ec5b675d3a5c1661d75f5",
+    "signal_diagnostics_sleep.py": "05aad3cfffbffd683c73f3d73669082171e12fcf481e653d346a49f1621ba3ac",
+    "signal_diagnostics_stats.py": "202d8f996d1ab615b099bf6e8a6d4a7f6cccb053af5fe023ca2d4e7320649a1d",
+    "signal_diagnostics_verify.py": "45c6d0e689bf05ba7adcd066b4a8e7853fca65dcb37514ce0c0450a8a0b2ea08"
+  },
+  "tests": "all weights and native inputs, H16 pair/sign/regret and lambda expansion, four sleep reward identities/score/22 rates, H64 gaps, H128 boot EV/bias/r, terminal completion"
+}

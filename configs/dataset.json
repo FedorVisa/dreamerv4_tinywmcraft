@@ -1,0 +1,58 @@
+{
+  "eval.npz": {
+    "size_bytes": 419434008,
+    "array_crc32": {
+      "tile_tex": "384aa906",
+      "tile_night": "dbdc3006",
+      "hud_tpl": "6d74f333",
+      "play_frames": "a5a64865",
+      "play_actions": "16356326",
+      "play_rewards": "a1fb6bf7",
+      "play_dones": "2f1f6946",
+      "play_valid_len": "60a3dff5",
+      "play_event": "bd1ee91f",
+      "play_src": "698270c5",
+      "logic_frames": "966c36cd",
+      "logic_actions": "a02b1a63",
+      "logic_family": "17d11e6c",
+      "logic_cell": "a0ae440e",
+      "logic_slots": "ca17f56f",
+      "logic_hud": "eb70aa9b",
+      "logic_tile": "407c4241",
+      "logic_sleep": "4d0a9753",
+      "logic_light": "8e7fa84f",
+      "logic_changed": "bdc574ba",
+      "logic_src": "6c33d19d",
+      "logic_families": "730db7a6",
+      "memory_frames": "cacec87a",
+      "memory_actions": "5011e599",
+      "memory_light": "f965589c",
+      "memory_checks": "2e6a6d54",
+      "memory_prior": "7430d832",
+      "memory_src": "e02e9c42",
+      "long_frames": "38477bae",
+      "long_actions": "db351f48",
+      "long_light": "3bd29e49",
+      "long_checks": "be3dcfcf",
+      "long_prior": "5132ca64",
+      "long_src": "06ff18d5",
+      "meta": "9273e96a",
+      "memory_self": "678c6fc6",
+      "long_self": "1e67e66b"
+    },
+    "sha256": "f81b0e69012071aead3ec65459abd49c2b8a2c764be75d8b99a3fc2b8035b773"
+  },
+  "train.npz": {
+    "size_bytes": 1367039725,
+    "array_crc32": {
+      "meta": "6cb9ef5a",
+      "frames": "66e4f43a",
+      "actions": "40d466be",
+      "dones": "0e4ef04d",
+      "truncated": "fa5bb209",
+      "starts": "80d1bd97",
+      "rewards": "00fa5032"
+    },
+    "meta_sha256": "829244b2b595edbcd3134c8f553be5da898aee69575f108aa086a59c7c425828"
+  }
+}

@@ -1,0 +1,3546 @@
+{
+  "arms": {
+    "BC": {
+      "ret": 3.958666657432914,
+      "length": 164.8,
+      "r32": 1.8299999997019767,
+      "r64": 2.7029999991257987,
+      "r128": 3.6873333299408357,
+      "tail": 1.2556666583071152,
+      "wood_conditional": 106.2439024390244,
+      "wood_exposure": 151.97333333333333,
+      "wood_pre_fraction": 0.922168284789644,
+      "wood_by32": 0.0,
+      "wood_by64": 0.03333333333333333,
+      "wood_by128": 0.1,
+      "stone_conditional": 201.0,
+      "stone_exposure": 164.64,
+      "stone_pre_fraction": 0.9990291262135922,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 224,
+      "table_extra": 64,
+      "table_repeat": 0.2857142857142857,
+      "table_episodes": 0.17333333333333334,
+      "furnace_total": 7,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.14285714285714285,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 6.060922515504472,
+      "collect_wood": 0.93,
+      "place_table": 0.5333333333333333,
+      "eat_cow": 0.16,
+      "collect_sapling": 0.9366666666666666,
+      "collect_drink": 0.28,
+      "make_wood_pickaxe": 0.13666666666666666,
+      "make_wood_sword": 0.09666666666666666,
+      "place_plant": 0.8033333333333333,
+      "defeat_zombie": 0.4633333333333333,
+      "collect_stone": 0.07666666666666666,
+      "place_stone": 0.02666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.4066666666666667,
+      "place_furnace": 0.02,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.060922515504472
+    },
+    "A": {
+      "ret": 4.272266658539573,
+      "length": 163.72533333333334,
+      "r32": 2.1739333330988884,
+      "r64": 3.0989999989966552,
+      "r128": 4.028199997042616,
+      "tail": 1.1732666595429182,
+      "wood_conditional": 95.8203125,
+      "wood_exposure": 145.92666666666668,
+      "wood_pre_fraction": 0.8912894766845285,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.06333333333333334,
+      "wood_by128": 0.13333333333333333,
+      "stone_conditional": 116.5,
+      "stone_exposure": 163.63266666666667,
+      "stone_pre_fraction": 0.9994340114337834,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0006666666666666666,
+      "table_total": 1233,
+      "table_extra": 333,
+      "table_repeat": 0.27007299270072993,
+      "table_episodes": 0.18066666666666667,
+      "furnace_total": 74,
+      "furnace_extra": 17,
+      "furnace_repeat": 0.22972972972972974,
+      "furnace_episodes": 0.008666666666666666,
+      "score": 6.333245172937692,
+      "collect_wood": 0.908,
+      "place_table": 0.6,
+      "eat_cow": 0.17266666666666666,
+      "collect_sapling": 0.9646666666666667,
+      "collect_drink": 0.23333333333333334,
+      "make_wood_pickaxe": 0.17066666666666666,
+      "make_wood_sword": 0.104,
+      "place_plant": 0.916,
+      "defeat_zombie": 0.37733333333333335,
+      "collect_stone": 0.082,
+      "place_stone": 0.04533333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.008666666666666666,
+      "make_stone_pickaxe": 0.0013333333333333333,
+      "make_stone_sword": 0.0013333333333333333,
+      "wake_up": 0.58,
+      "place_furnace": 0.038,
+      "collect_coal": 0.012,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.408790542349923
+    },
+    "B": {
+      "ret": 4.146533322791258,
+      "length": 164.43333333333334,
+      "r32": 2.290666666348775,
+      "r64": 3.1977999984622003,
+      "r128": 3.9865333291987577,
+      "tail": 0.9487333243290583,
+      "wood_conditional": 95.28813559322033,
+      "wood_exposure": 145.34666666666666,
+      "wood_pre_fraction": 0.8839245894992905,
+      "wood_by32": 0.01,
+      "wood_by64": 0.06933333333333333,
+      "wood_by128": 0.14933333333333335,
+      "stone_conditional": 186.0,
+      "stone_exposure": 164.42066666666668,
+      "stone_pre_fraction": 0.9999229677680924,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 1415,
+      "table_extra": 436,
+      "table_repeat": 0.30812720848056535,
+      "table_episodes": 0.23066666666666666,
+      "furnace_total": 75,
+      "furnace_extra": 18,
+      "furnace_repeat": 0.24,
+      "furnace_episodes": 0.01,
+      "score": 6.16484193094161,
+      "collect_wood": 0.9053333333333333,
+      "place_table": 0.6526666666666666,
+      "eat_cow": 0.17266666666666666,
+      "collect_sapling": 0.99,
+      "collect_drink": 0.196,
+      "make_wood_pickaxe": 0.19666666666666666,
+      "make_wood_sword": 0.11133333333333334,
+      "place_plant": 0.974,
+      "defeat_zombie": 0.414,
+      "collect_stone": 0.07733333333333334,
+      "place_stone": 0.038,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.011333333333333334,
+      "make_stone_pickaxe": 0.0006666666666666666,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.29733333333333334,
+      "place_furnace": 0.038,
+      "collect_coal": 0.014,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.2341939883248605
+    },
+    "C": {
+      "ret": 4.3131333264609175,
+      "length": 164.26533333333333,
+      "r32": 2.1037999997437002,
+      "r64": 3.0759333325872817,
+      "r128": 4.0913999981582165,
+      "tail": 1.237199993873636,
+      "wood_conditional": 100.22594142259415,
+      "wood_exposure": 147.878,
+      "wood_pre_fraction": 0.9002386383006356,
+      "wood_by32": 0.0013333333333333333,
+      "wood_by64": 0.050666666666666665,
+      "wood_by128": 0.12133333333333333,
+      "stone_conditional": 231.0,
+      "stone_exposure": 164.20333333333335,
+      "stone_pre_fraction": 0.9996225618714437,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 1145,
+      "table_extra": 297,
+      "table_repeat": 0.2593886462882096,
+      "table_episodes": 0.16466666666666666,
+      "furnace_total": 81,
+      "furnace_extra": 28,
+      "furnace_repeat": 0.345679012345679,
+      "furnace_episodes": 0.013333333333333334,
+      "score": 6.473932415429369,
+      "collect_wood": 0.8886666666666667,
+      "place_table": 0.5653333333333334,
+      "eat_cow": 0.16666666666666666,
+      "collect_sapling": 0.95,
+      "collect_drink": 0.2633333333333333,
+      "make_wood_pickaxe": 0.15933333333333333,
+      "make_wood_sword": 0.09266666666666666,
+      "place_plant": 0.892,
+      "defeat_zombie": 0.354,
+      "collect_stone": 0.076,
+      "place_stone": 0.044,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.010666666666666666,
+      "make_stone_pickaxe": 0.0013333333333333333,
+      "make_stone_sword": 0.004,
+      "wake_up": 0.752,
+      "place_furnace": 0.035333333333333335,
+      "collect_coal": 0.016666666666666666,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.524970909034114
+    },
+    "D": {
+      "ret": 4.182866656358043,
+      "length": 166.12133333333333,
+      "r32": 2.2890666663597026,
+      "r64": 3.1645333320200444,
+      "r128": 4.033266662771503,
+      "tail": 1.018333324337999,
+      "wood_conditional": 92.4724409448819,
+      "wood_exposure": 150.06533333333334,
+      "wood_pre_fraction": 0.9033477538505992,
+      "wood_by32": 0.007333333333333333,
+      "wood_by64": 0.05333333333333334,
+      "wood_by128": 0.13866666666666666,
+      "stone_conditional": 204.33333333333334,
+      "stone_exposure": 165.74066666666667,
+      "stone_pre_fraction": 0.9977085022192614,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0013333333333333333,
+      "table_total": 1383,
+      "table_extra": 405,
+      "table_repeat": 0.2928416485900217,
+      "table_episodes": 0.21266666666666667,
+      "furnace_total": 52,
+      "furnace_extra": 12,
+      "furnace_repeat": 0.23076923076923078,
+      "furnace_episodes": 0.006,
+      "score": 6.235733529735301,
+      "collect_wood": 0.9173333333333333,
+      "place_table": 0.652,
+      "eat_cow": 0.18533333333333332,
+      "collect_sapling": 0.9833333333333333,
+      "collect_drink": 0.21733333333333332,
+      "make_wood_pickaxe": 0.16933333333333334,
+      "make_wood_sword": 0.09066666666666667,
+      "place_plant": 0.966,
+      "defeat_zombie": 0.43533333333333335,
+      "collect_stone": 0.07066666666666667,
+      "place_stone": 0.03,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.012,
+      "make_stone_pickaxe": 0.008,
+      "make_stone_sword": 0.0013333333333333333,
+      "wake_up": 0.3473333333333333,
+      "place_furnace": 0.02666666666666667,
+      "collect_coal": 0.012666666666666666,
+      "collect_iron": 0.0006666666666666666,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.2967729915765585
+    },
+    "A1500": {
+      "ret": 4.373666659702858,
+      "length": 162.98266666666666,
+      "r32": 2.1929333330541847,
+      "r64": 3.1489999993195137,
+      "r128": 4.129599997843306,
+      "tail": 1.2246666603833436,
+      "wood_conditional": 94.86923076923077,
+      "wood_exposure": 145.428,
+      "wood_pre_fraction": 0.8922912047906935,
+      "wood_by32": 0.002,
+      "wood_by64": 0.06666666666666667,
+      "wood_by128": 0.13533333333333333,
+      "stone_conditional": 201.75,
+      "stone_exposure": 162.78733333333332,
+      "stone_pre_fraction": 0.9988015085448759,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 1177,
+      "table_extra": 301,
+      "table_repeat": 0.25573491928632114,
+      "table_episodes": 0.16466666666666666,
+      "furnace_total": 85,
+      "furnace_extra": 28,
+      "furnace_repeat": 0.32941176470588235,
+      "furnace_episodes": 0.013333333333333334,
+      "score": 6.545375837846683,
+      "collect_wood": 0.8853333333333333,
+      "place_table": 0.584,
+      "eat_cow": 0.15666666666666668,
+      "collect_sapling": 0.972,
+      "collect_drink": 0.212,
+      "make_wood_pickaxe": 0.17333333333333334,
+      "make_wood_sword": 0.10466666666666667,
+      "place_plant": 0.932,
+      "defeat_zombie": 0.3913333333333333,
+      "collect_stone": 0.08,
+      "place_stone": 0.046,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0026666666666666666,
+      "make_stone_sword": 0.002,
+      "wake_up": 0.716,
+      "place_furnace": 0.038,
+      "collect_coal": 0.02,
+      "collect_iron": 0.0006666666666666666,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.632724668409675
+    },
+    "B1500": {
+      "ret": 4.115333322659135,
+      "length": 162.6,
+      "r32": 2.3123333330750464,
+      "r64": 3.1681999985575677,
+      "r128": 3.9585333287318547,
+      "tail": 0.9471333241015673,
+      "wood_conditional": 99.37818181818182,
+      "wood_exposure": 145.04466666666667,
+      "wood_pre_fraction": 0.8920336203362034,
+      "wood_by32": 0.005333333333333333,
+      "wood_by64": 0.050666666666666665,
+      "wood_by128": 0.14066666666666666,
+      "stone_conditional": 159.5,
+      "stone_exposure": 162.49733333333333,
+      "stone_pre_fraction": 0.9993685936859369,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 1370,
+      "table_extra": 394,
+      "table_repeat": 0.2875912408759124,
+      "table_episodes": 0.22,
+      "furnace_total": 55,
+      "furnace_extra": 13,
+      "furnace_repeat": 0.23636363636363636,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 5.956436120118324,
+      "collect_wood": 0.908,
+      "place_table": 0.6506666666666666,
+      "eat_cow": 0.19066666666666668,
+      "collect_sapling": 0.9926666666666667,
+      "collect_drink": 0.18733333333333332,
+      "make_wood_pickaxe": 0.18333333333333332,
+      "make_wood_sword": 0.12,
+      "place_plant": 0.974,
+      "defeat_zombie": 0.422,
+      "collect_stone": 0.06266666666666666,
+      "place_stone": 0.024666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.014,
+      "make_stone_pickaxe": 0.0013333333333333333,
+      "make_stone_sword": 0.0013333333333333333,
+      "wake_up": 0.288,
+      "place_furnace": 0.028,
+      "collect_coal": 0.008,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0,
+      "pooled_score": 6.012961889736129
+    }
+  },
+  "seeds": [
+    {
+      "arm": "BC",
+      "seed": 0,
+      "ret": 3.958666657432914,
+      "length": 164.8,
+      "r32": 1.8299999997019767,
+      "r64": 2.7029999991257987,
+      "r128": 3.6873333299408357,
+      "tail": 1.2556666583071152,
+      "wood_conditional": 106.2439024390244,
+      "wood_exposure": 151.97333333333333,
+      "wood_pre_fraction": 0.922168284789644,
+      "wood_by32": 0.0,
+      "wood_by64": 0.03333333333333333,
+      "wood_by128": 0.1,
+      "stone_conditional": 201.0,
+      "stone_exposure": 164.64,
+      "stone_pre_fraction": 0.9990291262135922,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 224,
+      "table_extra": 64,
+      "table_repeat": 0.2857142857142857,
+      "table_episodes": 0.17333333333333334,
+      "furnace_total": 7,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.14285714285714285,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 6.060922515504472,
+      "collect_wood": 0.93,
+      "place_table": 0.5333333333333333,
+      "eat_cow": 0.16,
+      "collect_sapling": 0.9366666666666666,
+      "collect_drink": 0.28,
+      "make_wood_pickaxe": 0.13666666666666666,
+      "make_wood_sword": 0.09666666666666666,
+      "place_plant": 0.8033333333333333,
+      "defeat_zombie": 0.4633333333333333,
+      "collect_stone": 0.07666666666666666,
+      "place_stone": 0.02666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.4066666666666667,
+      "place_furnace": 0.02,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6121201,
+      "ret": 4.170666658406456,
+      "length": 164.78333333333333,
+      "r32": 2.265333333114783,
+      "r64": 3.106333332459132,
+      "r128": 3.954333330417673,
+      "tail": 1.0643333259473244,
+      "wood_conditional": 93.66666666666667,
+      "wood_exposure": 147.18666666666667,
+      "wood_pre_fraction": 0.893213310407606,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.06,
+      "wood_by128": 0.12333333333333334,
+      "stone_conditional": null,
+      "stone_exposure": 164.78333333333333,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 213,
+      "table_extra": 50,
+      "table_repeat": 0.2347417840375587,
+      "table_episodes": 0.13666666666666666,
+      "furnace_total": 15,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.26666666666666666,
+      "furnace_episodes": 0.01,
+      "score": 6.035640444134425,
+      "collect_wood": 0.9,
+      "place_table": 0.5433333333333333,
+      "eat_cow": 0.12333333333333334,
+      "collect_sapling": 0.97,
+      "collect_drink": 0.23666666666666666,
+      "make_wood_pickaxe": 0.16,
+      "make_wood_sword": 0.09666666666666666,
+      "place_plant": 0.9333333333333333,
+      "defeat_zombie": 0.36666666666666664,
+      "collect_stone": 0.08666666666666667,
+      "place_stone": 0.04666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.6033333333333334,
+      "place_furnace": 0.03666666666666667,
+      "collect_coal": 0.0033333333333333335,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6121202,
+      "ret": 4.2746666589130955,
+      "length": 161.35666666666665,
+      "r32": 2.1793333330750464,
+      "r64": 3.0993333324044943,
+      "r128": 4.07599999755621,
+      "tail": 1.1753333265086015,
+      "wood_conditional": 101.36206896551724,
+      "wood_exposure": 142.43,
+      "wood_pre_fraction": 0.8827029148676844,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.07,
+      "wood_by128": 0.14666666666666667,
+      "stone_conditional": null,
+      "stone_exposure": 161.35666666666665,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 240,
+      "table_extra": 64,
+      "table_repeat": 0.26666666666666666,
+      "table_episodes": 0.17333333333333334,
+      "furnace_total": 18,
+      "furnace_extra": 5,
+      "furnace_repeat": 0.2777777777777778,
+      "furnace_episodes": 0.013333333333333334,
+      "score": 6.632288236451958,
+      "collect_wood": 0.8966666666666666,
+      "place_table": 0.5866666666666667,
+      "eat_cow": 0.18333333333333332,
+      "collect_sapling": 0.9766666666666667,
+      "collect_drink": 0.19333333333333333,
+      "make_wood_pickaxe": 0.19333333333333333,
+      "make_wood_sword": 0.10666666666666667,
+      "place_plant": 0.9266666666666666,
+      "defeat_zombie": 0.36333333333333334,
+      "collect_stone": 0.08666666666666667,
+      "place_stone": 0.043333333333333335,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.02,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.5766666666666667,
+      "place_furnace": 0.043333333333333335,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6121203,
+      "ret": 4.483999991044402,
+      "length": 165.23333333333332,
+      "r32": 2.22233333311975,
+      "r64": 3.172999998976787,
+      "r128": 4.16999999669691,
+      "tail": 1.3109999920676152,
+      "wood_conditional": 89.96551724137932,
+      "wood_exposure": 144.51,
+      "wood_pre_fraction": 0.874581400040347,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.07333333333333333,
+      "wood_by128": 0.16,
+      "stone_conditional": 101.0,
+      "stone_exposure": 164.84,
+      "stone_pre_fraction": 0.9976195279402864,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0033333333333333335,
+      "table_total": 281,
+      "table_extra": 83,
+      "table_repeat": 0.29537366548042704,
+      "table_episodes": 0.22,
+      "furnace_total": 19,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.10526315789473684,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.752992637951745,
+      "collect_wood": 0.9166666666666666,
+      "place_table": 0.66,
+      "eat_cow": 0.19,
+      "collect_sapling": 0.9833333333333333,
+      "collect_drink": 0.23,
+      "make_wood_pickaxe": 0.19333333333333333,
+      "make_wood_sword": 0.12666666666666668,
+      "place_plant": 0.9366666666666666,
+      "defeat_zombie": 0.4,
+      "collect_stone": 0.1,
+      "place_stone": 0.06666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.006666666666666667,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.5466666666666666,
+      "place_furnace": 0.056666666666666664,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6121204,
+      "ret": 4.298666658724348,
+      "length": 161.57666666666665,
+      "r32": 2.0939999998360874,
+      "r64": 3.0249999990314245,
+      "r128": 3.986666663934787,
+      "tail": 1.2736666596929231,
+      "wood_conditional": 105.32692307692308,
+      "wood_exposure": 145.58666666666667,
+      "wood_pre_fraction": 0.901037691085759,
+      "wood_by32": 0.006666666666666667,
+      "wood_by64": 0.05333333333333334,
+      "wood_by128": 0.12666666666666668,
+      "stone_conditional": 132.0,
+      "stone_exposure": 161.50666666666666,
+      "stone_pre_fraction": 0.999566769129206,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 234,
+      "table_extra": 60,
+      "table_repeat": 0.2564102564102564,
+      "table_episodes": 0.16666666666666666,
+      "furnace_total": 12,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.25,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.607865359025184,
+      "collect_wood": 0.9266666666666666,
+      "place_table": 0.58,
+      "eat_cow": 0.19,
+      "collect_sapling": 0.9366666666666666,
+      "collect_drink": 0.26,
+      "make_wood_pickaxe": 0.17333333333333334,
+      "make_wood_sword": 0.1,
+      "place_plant": 0.91,
+      "defeat_zombie": 0.37,
+      "collect_stone": 0.08333333333333333,
+      "place_stone": 0.05333333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.5866666666666667,
+      "place_furnace": 0.03,
+      "collect_coal": 0.02666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6121205,
+      "ret": 4.133333325609565,
+      "length": 165.67666666666668,
+      "r32": 2.108666666348775,
+      "r64": 3.091333332111438,
+      "r128": 3.9539999966075023,
+      "tail": 1.0419999934981268,
+      "wood_conditional": 86.5,
+      "wood_exposure": 149.92,
+      "wood_pre_fraction": 0.9048950767559302,
+      "wood_by32": 0.0,
+      "wood_by64": 0.06,
+      "wood_by128": 0.11,
+      "stone_conditional": null,
+      "stone_exposure": 165.67666666666668,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 265,
+      "table_extra": 76,
+      "table_repeat": 0.28679245283018867,
+      "table_episodes": 0.20666666666666667,
+      "furnace_total": 10,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.3,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 5.637439187125152,
+      "collect_wood": 0.9,
+      "place_table": 0.63,
+      "eat_cow": 0.17666666666666667,
+      "collect_sapling": 0.9566666666666667,
+      "collect_drink": 0.24666666666666667,
+      "make_wood_pickaxe": 0.13333333333333333,
+      "make_wood_sword": 0.09,
+      "place_plant": 0.8733333333333333,
+      "defeat_zombie": 0.38666666666666666,
+      "collect_stone": 0.05333333333333334,
+      "place_stone": 0.016666666666666666,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.5866666666666667,
+      "place_furnace": 0.023333333333333334,
+      "collect_coal": 0.01,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B",
+      "seed": 6121201,
+      "ret": 4.127333323086302,
+      "length": 166.82,
+      "r32": 2.298333333060145,
+      "r64": 3.2336666655292112,
+      "r128": 3.918999996383985,
+      "tail": 0.8936666575570901,
+      "wood_conditional": 98.30188679245283,
+      "wood_exposure": 152.07666666666665,
+      "wood_pre_fraction": 0.9116213083962754,
+      "wood_by32": 0.006666666666666667,
+      "wood_by64": 0.06333333333333334,
+      "wood_by128": 0.12666666666666668,
+      "stone_conditional": 186.0,
+      "stone_exposure": 166.75666666666666,
+      "stone_pre_fraction": 0.9996203492786636,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 288,
+      "table_extra": 95,
+      "table_repeat": 0.3298611111111111,
+      "table_episodes": 0.24,
+      "furnace_total": 10,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.2,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.0852503824496615,
+      "collect_wood": 0.9066666666666666,
+      "place_table": 0.6433333333333333,
+      "eat_cow": 0.17333333333333334,
+      "collect_sapling": 0.9933333333333333,
+      "collect_drink": 0.21333333333333335,
+      "make_wood_pickaxe": 0.17666666666666667,
+      "make_wood_sword": 0.09,
+      "place_plant": 0.9833333333333333,
+      "defeat_zombie": 0.42333333333333334,
+      "collect_stone": 0.05,
+      "place_stone": 0.023333333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.016666666666666666,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.32,
+      "place_furnace": 0.02666666666666667,
+      "collect_coal": 0.02,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B",
+      "seed": 6121202,
+      "ret": 4.113333323150873,
+      "length": 163.05,
+      "r32": 2.2433333330353102,
+      "r64": 3.187666665216287,
+      "r128": 3.9916666628668707,
+      "tail": 0.9256666579345862,
+      "wood_conditional": 87.09836065573771,
+      "wood_exposure": 142.43333333333334,
+      "wood_pre_fraction": 0.8735561688643565,
+      "wood_by32": 0.013333333333333334,
+      "wood_by64": 0.06666666666666667,
+      "wood_by128": 0.17333333333333334,
+      "stone_conditional": null,
+      "stone_exposure": 163.05,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 290,
+      "table_extra": 84,
+      "table_repeat": 0.2896551724137931,
+      "table_episodes": 0.24666666666666667,
+      "furnace_total": 12,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.08333333333333333,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 5.980692217301778,
+      "collect_wood": 0.9233333333333333,
+      "place_table": 0.6866666666666666,
+      "eat_cow": 0.14666666666666667,
+      "collect_sapling": 0.98,
+      "collect_drink": 0.17333333333333334,
+      "make_wood_pickaxe": 0.20333333333333334,
+      "make_wood_sword": 0.10666666666666667,
+      "place_plant": 0.9633333333333334,
+      "defeat_zombie": 0.39666666666666667,
+      "collect_stone": 0.08666666666666667,
+      "place_stone": 0.03333333333333333,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.3,
+      "place_furnace": 0.03666666666666667,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B",
+      "seed": 6121203,
+      "ret": 4.26533332315584,
+      "length": 163.66,
+      "r32": 2.3323333329707383,
+      "r64": 3.24399999824663,
+      "r128": 4.018999995638927,
+      "tail": 1.0213333249092102,
+      "wood_conditional": 103.72058823529412,
+      "wood_exposure": 140.47,
+      "wood_pre_fraction": 0.8583038005621411,
+      "wood_by32": 0.01,
+      "wood_by64": 0.08333333333333333,
+      "wood_by128": 0.14666666666666667,
+      "stone_conditional": null,
+      "stone_exposure": 163.66,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 291,
+      "table_extra": 90,
+      "table_repeat": 0.30927835051546393,
+      "table_episodes": 0.23333333333333334,
+      "furnace_total": 29,
+      "furnace_extra": 11,
+      "furnace_repeat": 0.3793103448275862,
+      "furnace_episodes": 0.02666666666666667,
+      "score": 6.702334375517636,
+      "collect_wood": 0.91,
+      "place_table": 0.67,
+      "eat_cow": 0.17,
+      "collect_sapling": 0.9966666666666667,
+      "collect_drink": 0.17666666666666667,
+      "make_wood_pickaxe": 0.22666666666666666,
+      "make_wood_sword": 0.13,
+      "place_plant": 0.98,
+      "defeat_zombie": 0.4033333333333333,
+      "collect_stone": 0.1,
+      "place_stone": 0.06333333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.2866666666666667,
+      "place_furnace": 0.06,
+      "collect_coal": 0.023333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B",
+      "seed": 6121204,
+      "ret": 4.178999989107251,
+      "length": 165.79333333333332,
+      "r32": 2.269666666363676,
+      "r64": 3.1603333317985136,
+      "r128": 4.0089999960859615,
+      "tail": 1.0186666573087375,
+      "wood_conditional": 90.48214285714286,
+      "wood_exposure": 147.43,
+      "wood_pre_fraction": 0.8892396155856689,
+      "wood_by32": 0.01,
+      "wood_by64": 0.07,
+      "wood_by128": 0.14666666666666667,
+      "stone_conditional": null,
+      "stone_exposure": 165.79333333333332,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 265,
+      "table_extra": 77,
+      "table_repeat": 0.29056603773584905,
+      "table_episodes": 0.20333333333333334,
+      "furnace_total": 15,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.2,
+      "furnace_episodes": 0.01,
+      "score": 6.436785309169991,
+      "collect_wood": 0.8933333333333333,
+      "place_table": 0.6266666666666667,
+      "eat_cow": 0.19,
+      "collect_sapling": 0.9866666666666667,
+      "collect_drink": 0.23,
+      "make_wood_pickaxe": 0.18666666666666668,
+      "make_wood_sword": 0.11666666666666667,
+      "place_plant": 0.96,
+      "defeat_zombie": 0.44,
+      "collect_stone": 0.08666666666666667,
+      "place_stone": 0.03,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.016666666666666666,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.31,
+      "place_furnace": 0.04,
+      "collect_coal": 0.02,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B",
+      "seed": 6121205,
+      "ret": 4.047666655456027,
+      "length": 162.84333333333333,
+      "r32": 2.3096666663140057,
+      "r64": 3.163333331520359,
+      "r128": 3.993999995018045,
+      "tail": 0.8843333239356677,
+      "wood_conditional": 95.91228070175438,
+      "wood_exposure": 144.32333333333332,
+      "wood_pre_fraction": 0.8862710580721758,
+      "wood_by32": 0.01,
+      "wood_by64": 0.06333333333333334,
+      "wood_by128": 0.15333333333333332,
+      "stone_conditional": null,
+      "stone_exposure": 162.84333333333333,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 281,
+      "table_extra": 90,
+      "table_repeat": 0.3202846975088968,
+      "table_episodes": 0.23,
+      "furnace_total": 9,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.1111111111111111,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 5.619147370268983,
+      "collect_wood": 0.8933333333333333,
+      "place_table": 0.6366666666666667,
+      "eat_cow": 0.18333333333333332,
+      "collect_sapling": 0.9933333333333333,
+      "collect_drink": 0.18666666666666668,
+      "make_wood_pickaxe": 0.19,
+      "make_wood_sword": 0.11333333333333333,
+      "place_plant": 0.9833333333333333,
+      "defeat_zombie": 0.4066666666666667,
+      "collect_stone": 0.06333333333333334,
+      "place_stone": 0.04,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.27,
+      "place_furnace": 0.02666666666666667,
+      "collect_coal": 0.0,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "C",
+      "seed": 6121201,
+      "ret": 4.2239999933292465,
+      "length": 164.68,
+      "r32": 2.1826666663835446,
+      "r64": 3.1463333326329788,
+      "r128": 4.0536666648586595,
+      "tail": 1.0776666606962682,
+      "wood_conditional": 89.8125,
+      "wood_exposure": 147.97666666666666,
+      "wood_pre_fraction": 0.8985709659136912,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.056666666666666664,
+      "wood_by128": 0.12666666666666668,
+      "stone_conditional": null,
+      "stone_exposure": 164.68,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 224,
+      "table_extra": 59,
+      "table_repeat": 0.26339285714285715,
+      "table_episodes": 0.16666666666666666,
+      "furnace_total": 14,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.2857142857142857,
+      "furnace_episodes": 0.01,
+      "score": 6.146879713674891,
+      "collect_wood": 0.8533333333333334,
+      "place_table": 0.55,
+      "eat_cow": 0.16666666666666666,
+      "collect_sapling": 0.95,
+      "collect_drink": 0.28,
+      "make_wood_pickaxe": 0.16,
+      "make_wood_sword": 0.08333333333333333,
+      "place_plant": 0.8933333333333333,
+      "defeat_zombie": 0.3433333333333333,
+      "collect_stone": 0.07333333333333333,
+      "place_stone": 0.04,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.006666666666666667,
+      "wake_up": 0.7566666666666667,
+      "place_furnace": 0.03333333333333333,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "C",
+      "seed": 6121202,
+      "ret": 4.277333326960603,
+      "length": 161.48,
+      "r32": 2.021666666517655,
+      "r64": 3.017999999523163,
+      "r128": 4.085333331674337,
+      "tail": 1.2593333274374405,
+      "wood_conditional": 97.18,
+      "wood_exposure": 143.55,
+      "wood_pre_fraction": 0.8889645776566758,
+      "wood_by32": 0.0,
+      "wood_by64": 0.06,
+      "wood_by128": 0.12666666666666668,
+      "stone_conditional": null,
+      "stone_exposure": 161.48,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 205,
+      "table_extra": 42,
+      "table_repeat": 0.2048780487804878,
+      "table_episodes": 0.12333333333333334,
+      "furnace_total": 29,
+      "furnace_extra": 14,
+      "furnace_repeat": 0.4827586206896552,
+      "furnace_episodes": 0.023333333333333334,
+      "score": 6.474308839289073,
+      "collect_wood": 0.9166666666666666,
+      "place_table": 0.5433333333333333,
+      "eat_cow": 0.15333333333333332,
+      "collect_sapling": 0.9466666666666667,
+      "collect_drink": 0.23333333333333334,
+      "make_wood_pickaxe": 0.16666666666666666,
+      "make_wood_sword": 0.08333333333333333,
+      "place_plant": 0.87,
+      "defeat_zombie": 0.3566666666666667,
+      "collect_stone": 0.08,
+      "place_stone": 0.03333333333333333,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.7566666666666667,
+      "place_furnace": 0.05,
+      "collect_coal": 0.023333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "C",
+      "seed": 6121203,
+      "ret": 4.337333326339722,
+      "length": 166.52666666666667,
+      "r32": 2.086333333104849,
+      "r64": 3.091666665747762,
+      "r128": 4.064333331584931,
+      "tail": 1.24566666059196,
+      "wood_conditional": 103.9090909090909,
+      "wood_exposure": 153.27,
+      "wood_pre_fraction": 0.9203931302293927,
+      "wood_by32": 0.0,
+      "wood_by64": 0.04666666666666667,
+      "wood_by128": 0.10666666666666667,
+      "stone_conditional": 186.0,
+      "stone_exposure": 166.41,
+      "stone_pre_fraction": 0.9992994115056647,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 241,
+      "table_extra": 69,
+      "table_repeat": 0.2863070539419087,
+      "table_episodes": 0.17666666666666667,
+      "furnace_total": 9,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.3333333333333333,
+      "furnace_episodes": 0.01,
+      "score": 6.407383122044268,
+      "collect_wood": 0.8833333333333333,
+      "place_table": 0.5733333333333334,
+      "eat_cow": 0.2,
+      "collect_sapling": 0.9633333333333334,
+      "collect_drink": 0.27,
+      "make_wood_pickaxe": 0.14666666666666667,
+      "make_wood_sword": 0.10333333333333333,
+      "place_plant": 0.8966666666666666,
+      "defeat_zombie": 0.3433333333333333,
+      "collect_stone": 0.07,
+      "place_stone": 0.04,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.74,
+      "place_furnace": 0.02,
+      "collect_coal": 0.023333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "C",
+      "seed": 6121204,
+      "ret": 4.324666659931342,
+      "length": 163.91,
+      "r32": 2.102333333020409,
+      "r64": 3.012333332747221,
+      "r128": 4.050666665161649,
+      "tail": 1.3123333271841209,
+      "wood_conditional": 108.88372093023256,
+      "wood_exposure": 150.92666666666668,
+      "wood_pre_fraction": 0.9207898643564558,
+      "wood_by32": 0.0,
+      "wood_by64": 0.03,
+      "wood_by128": 0.10333333333333333,
+      "stone_conditional": 276.0,
+      "stone_exposure": 163.71666666666667,
+      "stone_pre_fraction": 0.9988204909198137,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 232,
+      "table_extra": 60,
+      "table_repeat": 0.25862068965517243,
+      "table_episodes": 0.17,
+      "furnace_total": 11,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.2727272727272727,
+      "furnace_episodes": 0.01,
+      "score": 6.5730981391552685,
+      "collect_wood": 0.88,
+      "place_table": 0.5733333333333334,
+      "eat_cow": 0.15333333333333332,
+      "collect_sapling": 0.9366666666666666,
+      "collect_drink": 0.27666666666666667,
+      "make_wood_pickaxe": 0.14333333333333334,
+      "make_wood_sword": 0.09333333333333334,
+      "place_plant": 0.8966666666666666,
+      "defeat_zombie": 0.37,
+      "collect_stone": 0.07,
+      "place_stone": 0.043333333333333335,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.02,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.78,
+      "place_furnace": 0.02666666666666667,
+      "collect_coal": 0.016666666666666666,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "C",
+      "seed": 6121205,
+      "ret": 4.402333325743675,
+      "length": 164.73,
+      "r32": 2.1259999996920427,
+      "r64": 3.111333332285285,
+      "r128": 4.202999997511506,
+      "tail": 1.2909999934583902,
+      "wood_conditional": 102.4074074074074,
+      "wood_exposure": 143.66666666666666,
+      "wood_pre_fraction": 0.8721341993969931,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.06,
+      "wood_by128": 0.14333333333333334,
+      "stone_conditional": null,
+      "stone_exposure": 164.73,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 243,
+      "table_extra": 67,
+      "table_repeat": 0.2757201646090535,
+      "table_episodes": 0.18666666666666668,
+      "furnace_total": 18,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.2222222222222222,
+      "furnace_episodes": 0.013333333333333334,
+      "score": 6.767992262983344,
+      "collect_wood": 0.91,
+      "place_table": 0.5866666666666667,
+      "eat_cow": 0.16,
+      "collect_sapling": 0.9533333333333334,
+      "collect_drink": 0.25666666666666665,
+      "make_wood_pickaxe": 0.18,
+      "make_wood_sword": 0.1,
+      "place_plant": 0.9033333333333333,
+      "defeat_zombie": 0.3566666666666667,
+      "collect_stone": 0.08666666666666667,
+      "place_stone": 0.06333333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.006666666666666667,
+      "wake_up": 0.7266666666666667,
+      "place_furnace": 0.04666666666666667,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6121201,
+      "ret": 4.309666657174627,
+      "length": 168.14666666666668,
+      "r32": 2.324666666338841,
+      "r64": 3.21166666559875,
+      "r128": 4.151666663388411,
+      "tail": 1.097999991575877,
+      "wood_conditional": 89.34920634920636,
+      "wood_exposure": 147.92333333333335,
+      "wood_pre_fraction": 0.8797280152248037,
+      "wood_by32": 0.006666666666666667,
+      "wood_by64": 0.07,
+      "wood_by128": 0.17333333333333334,
+      "stone_conditional": 142.0,
+      "stone_exposure": 167.29,
+      "stone_pre_fraction": 0.9949052414558719,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0033333333333333335,
+      "table_total": 270,
+      "table_extra": 81,
+      "table_repeat": 0.3,
+      "table_episodes": 0.22333333333333333,
+      "furnace_total": 13,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.15384615384615385,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.649059552947464,
+      "collect_wood": 0.9133333333333333,
+      "place_table": 0.63,
+      "eat_cow": 0.16333333333333333,
+      "collect_sapling": 0.9833333333333333,
+      "collect_drink": 0.21333333333333335,
+      "make_wood_pickaxe": 0.21,
+      "make_wood_sword": 0.08666666666666667,
+      "place_plant": 0.97,
+      "defeat_zombie": 0.41,
+      "collect_stone": 0.07333333333333333,
+      "place_stone": 0.03,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.01,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.49,
+      "place_furnace": 0.03666666666666667,
+      "collect_coal": 0.023333333333333334,
+      "collect_iron": 0.0033333333333333335,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6121202,
+      "ret": 3.9786666559924684,
+      "length": 160.14666666666668,
+      "r32": 2.2403333329906068,
+      "r64": 3.0659999984751143,
+      "r128": 3.8883333290865023,
+      "tail": 0.9126666575173537,
+      "wood_conditional": 97.93617021276596,
+      "wood_exposure": 145.27,
+      "wood_pre_fraction": 0.9071059861793356,
+      "wood_by32": 0.006666666666666667,
+      "wood_by64": 0.04,
+      "wood_by128": 0.12666666666666668,
+      "stone_conditional": 258.0,
+      "stone_exposure": 160.12,
+      "stone_pre_fraction": 0.999833485971193,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 254,
+      "table_extra": 75,
+      "table_repeat": 0.2952755905511811,
+      "table_episodes": 0.19333333333333333,
+      "furnace_total": 9,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.2222222222222222,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 5.615264550655401,
+      "collect_wood": 0.93,
+      "place_table": 0.5966666666666667,
+      "eat_cow": 0.14666666666666667,
+      "collect_sapling": 0.98,
+      "collect_drink": 0.22333333333333333,
+      "make_wood_pickaxe": 0.15666666666666668,
+      "make_wood_sword": 0.09333333333333334,
+      "place_plant": 0.9633333333333334,
+      "defeat_zombie": 0.4266666666666667,
+      "collect_stone": 0.07333333333333333,
+      "place_stone": 0.01,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.2733333333333333,
+      "place_furnace": 0.023333333333333334,
+      "collect_coal": 0.01,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6121203,
+      "ret": 4.228999989554286,
+      "length": 165.20666666666668,
+      "r32": 2.2989999996870756,
+      "r64": 3.2093333321313064,
+      "r128": 4.097666662757596,
+      "tail": 1.0196666574229796,
+      "wood_conditional": 94.38297872340425,
+      "wood_exposure": 150.59333333333333,
+      "wood_pre_fraction": 0.9115451353859811,
+      "wood_by32": 0.01,
+      "wood_by64": 0.05,
+      "wood_by128": 0.12,
+      "stone_conditional": 203.66666666666666,
+      "stone_exposure": 164.72666666666666,
+      "stone_pre_fraction": 0.9970945482426052,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 304,
+      "table_extra": 92,
+      "table_repeat": 0.3026315789473684,
+      "table_episodes": 0.22333333333333333,
+      "furnace_total": 14,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.2857142857142857,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.316067400214242,
+      "collect_wood": 0.92,
+      "place_table": 0.7066666666666667,
+      "eat_cow": 0.19333333333333333,
+      "collect_sapling": 0.9866666666666667,
+      "collect_drink": 0.19666666666666666,
+      "make_wood_pickaxe": 0.15666666666666668,
+      "make_wood_sword": 0.09333333333333334,
+      "place_plant": 0.97,
+      "defeat_zombie": 0.43333333333333335,
+      "collect_stone": 0.07,
+      "place_stone": 0.04,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.01,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.3466666666666667,
+      "place_furnace": 0.03333333333333333,
+      "collect_coal": 0.01,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6121204,
+      "ret": 4.1623333225150905,
+      "length": 166.93,
+      "r32": 2.2829999997466803,
+      "r64": 3.1133333319425582,
+      "r128": 4.021999995882313,
+      "tail": 1.048999990572532,
+      "wood_conditional": 84.06382978723404,
+      "wood_exposure": 152.11333333333334,
+      "wood_pre_fraction": 0.9112402404201362,
+      "wood_by32": 0.01,
+      "wood_by64": 0.05333333333333334,
+      "wood_by128": 0.14,
+      "stone_conditional": 209.5,
+      "stone_exposure": 166.70666666666668,
+      "stone_pre_fraction": 0.9986621138601011,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0033333333333333335,
+      "table_total": 282,
+      "table_extra": 78,
+      "table_repeat": 0.2765957446808511,
+      "table_episodes": 0.20666666666666667,
+      "furnace_total": 10,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.3,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.196488013268814,
+      "collect_wood": 0.9266666666666666,
+      "place_table": 0.68,
+      "eat_cow": 0.21,
+      "collect_sapling": 0.98,
+      "collect_drink": 0.19,
+      "make_wood_pickaxe": 0.15666666666666668,
+      "make_wood_sword": 0.09,
+      "place_plant": 0.9466666666666667,
+      "defeat_zombie": 0.46,
+      "collect_stone": 0.07,
+      "place_stone": 0.04,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.02,
+      "make_stone_pickaxe": 0.006666666666666667,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.2966666666666667,
+      "place_furnace": 0.023333333333333334,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6121205,
+      "ret": 4.234666656553745,
+      "length": 170.17666666666668,
+      "r32": 2.29833333303531,
+      "r64": 3.2223333319524925,
+      "r128": 4.006666662742695,
+      "tail": 1.012333324601253,
+      "wood_conditional": 97.38,
+      "wood_exposure": 154.42666666666668,
+      "wood_pre_fraction": 0.9074491215011851,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.05333333333333334,
+      "wood_by128": 0.13333333333333333,
+      "stone_conditional": 246.0,
+      "stone_exposure": 169.86,
+      "stone_pre_fraction": 0.9981391886862672,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 273,
+      "table_extra": 79,
+      "table_repeat": 0.2893772893772894,
+      "table_episodes": 0.21666666666666667,
+      "furnace_total": 6,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.16666666666666666,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 6.401788131590582,
+      "collect_wood": 0.8966666666666666,
+      "place_table": 0.6466666666666666,
+      "eat_cow": 0.21333333333333335,
+      "collect_sapling": 0.9866666666666667,
+      "collect_drink": 0.2633333333333333,
+      "make_wood_pickaxe": 0.16666666666666666,
+      "make_wood_sword": 0.09,
+      "place_plant": 0.98,
+      "defeat_zombie": 0.44666666666666666,
+      "collect_stone": 0.06666666666666667,
+      "place_stone": 0.03,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.016666666666666666,
+      "make_stone_pickaxe": 0.01,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.33,
+      "place_furnace": 0.016666666666666666,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A1500",
+      "seed": 6121201,
+      "ret": 4.284666659732659,
+      "length": 162.13666666666666,
+      "r32": 2.185999999716878,
+      "r64": 3.1036666658023995,
+      "r128": 4.148333331048488,
+      "tail": 1.1809999939302604,
+      "wood_conditional": 88.16,
+      "wood_exposure": 145.30666666666667,
+      "wood_pre_fraction": 0.8961986801258198,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.08,
+      "wood_by128": 0.13333333333333333,
+      "stone_conditional": 154.0,
+      "stone_exposure": 161.98333333333332,
+      "stone_pre_fraction": 0.9990542957587221,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 223,
+      "table_extra": 55,
+      "table_repeat": 0.24663677130044842,
+      "table_episodes": 0.15666666666666668,
+      "furnace_total": 10,
+      "furnace_extra": 3,
+      "furnace_repeat": 0.3,
+      "furnace_episodes": 0.01,
+      "score": 6.093379607224881,
+      "collect_wood": 0.8966666666666666,
+      "place_table": 0.56,
+      "eat_cow": 0.16333333333333333,
+      "collect_sapling": 0.9633333333333334,
+      "collect_drink": 0.24666666666666667,
+      "make_wood_pickaxe": 0.16666666666666666,
+      "make_wood_sword": 0.10333333333333333,
+      "place_plant": 0.9233333333333333,
+      "defeat_zombie": 0.3466666666666667,
+      "collect_stone": 0.07666666666666666,
+      "place_stone": 0.04666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.7133333333333334,
+      "place_furnace": 0.023333333333333334,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A1500",
+      "seed": 6121202,
+      "ret": 4.443666660636663,
+      "length": 165.02666666666667,
+      "r32": 2.223333333109816,
+      "r64": 3.187666666333874,
+      "r128": 4.152333331803481,
+      "tail": 1.2559999943027893,
+      "wood_conditional": 105.22448979591837,
+      "wood_exposure": 148.71,
+      "wood_pre_fraction": 0.9011270905712209,
+      "wood_by32": 0.006666666666666667,
+      "wood_by64": 0.06333333333333334,
+      "wood_by128": 0.12333333333333334,
+      "stone_conditional": 186.0,
+      "stone_exposure": 164.84333333333333,
+      "stone_pre_fraction": 0.9988890684333845,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 230,
+      "table_extra": 56,
+      "table_repeat": 0.24347826086956523,
+      "table_episodes": 0.16,
+      "furnace_total": 19,
+      "furnace_extra": 8,
+      "furnace_repeat": 0.42105263157894735,
+      "furnace_episodes": 0.016666666666666666,
+      "score": 6.567217244410113,
+      "collect_wood": 0.8933333333333333,
+      "place_table": 0.58,
+      "eat_cow": 0.19666666666666666,
+      "collect_sapling": 0.9733333333333334,
+      "collect_drink": 0.19333333333333333,
+      "make_wood_pickaxe": 0.16333333333333333,
+      "make_wood_sword": 0.09,
+      "place_plant": 0.94,
+      "defeat_zombie": 0.42333333333333334,
+      "collect_stone": 0.07666666666666666,
+      "place_stone": 0.03666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.006666666666666667,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.75,
+      "place_furnace": 0.03666666666666667,
+      "collect_coal": 0.03333333333333333,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A1500",
+      "seed": 6121203,
+      "ret": 4.484999992102384,
+      "length": 164.27333333333334,
+      "r32": 2.233666666348775,
+      "r64": 3.1769999993095794,
+      "r128": 4.06599999755621,
+      "tail": 1.307999992792805,
+      "wood_conditional": 99.06060606060606,
+      "wood_exposure": 143.16666666666666,
+      "wood_pre_fraction": 0.871514954750213,
+      "wood_by32": 0.0,
+      "wood_by64": 0.07666666666666666,
+      "wood_by128": 0.15666666666666668,
+      "stone_conditional": 233.5,
+      "stone_exposure": 163.63333333333333,
+      "stone_pre_fraction": 0.9961040542185788,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 242,
+      "table_extra": 61,
+      "table_repeat": 0.25206611570247933,
+      "table_episodes": 0.17,
+      "furnace_total": 23,
+      "furnace_extra": 6,
+      "furnace_repeat": 0.2608695652173913,
+      "furnace_episodes": 0.01,
+      "score": 7.302362035511852,
+      "collect_wood": 0.8866666666666667,
+      "place_table": 0.6033333333333334,
+      "eat_cow": 0.14,
+      "collect_sapling": 0.9766666666666667,
+      "collect_drink": 0.21666666666666667,
+      "make_wood_pickaxe": 0.22,
+      "make_wood_sword": 0.08666666666666667,
+      "place_plant": 0.9433333333333334,
+      "defeat_zombie": 0.4,
+      "collect_stone": 0.10666666666666667,
+      "place_stone": 0.06666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.013333333333333334,
+      "make_stone_pickaxe": 0.006666666666666667,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.6633333333333333,
+      "place_furnace": 0.056666666666666664,
+      "collect_coal": 0.04,
+      "collect_iron": 0.0033333333333333335,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A1500",
+      "seed": 6121204,
+      "ret": 4.258333326503634,
+      "length": 155.32,
+      "r32": 2.150666666428248,
+      "r64": 3.1439999992897114,
+      "r128": 4.111999997769793,
+      "tail": 1.114333327213923,
+      "wood_conditional": 90.8125,
+      "wood_exposure": 138.67666666666668,
+      "wood_pre_fraction": 0.8928448793887888,
+      "wood_by32": 0.0,
+      "wood_by64": 0.056666666666666664,
+      "wood_by128": 0.13333333333333333,
+      "stone_conditional": null,
+      "stone_exposure": 155.32,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 224,
+      "table_extra": 50,
+      "table_repeat": 0.22321428571428573,
+      "table_episodes": 0.14,
+      "furnace_total": 13,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.3076923076923077,
+      "furnace_episodes": 0.013333333333333334,
+      "score": 6.008602792682141,
+      "collect_wood": 0.88,
+      "place_table": 0.58,
+      "eat_cow": 0.13,
+      "collect_sapling": 0.9666666666666667,
+      "collect_drink": 0.20666666666666667,
+      "make_wood_pickaxe": 0.16,
+      "make_wood_sword": 0.11666666666666667,
+      "place_plant": 0.9233333333333333,
+      "defeat_zombie": 0.36333333333333334,
+      "collect_stone": 0.056666666666666664,
+      "place_stone": 0.03666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.006666666666666667,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.7366666666666667,
+      "place_furnace": 0.03,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "A1500",
+      "seed": 6121205,
+      "ret": 4.396666659538945,
+      "length": 168.15666666666667,
+      "r32": 2.1709999996672074,
+      "r64": 3.132666665862004,
+      "r128": 4.169333331038555,
+      "tail": 1.2639999936769406,
+      "wood_conditional": 89.46808510638297,
+      "wood_exposure": 151.28,
+      "wood_pre_fraction": 0.8996372430471584,
+      "wood_by32": 0.0,
+      "wood_by64": 0.056666666666666664,
+      "wood_by128": 0.13,
+      "stone_conditional": null,
+      "stone_exposure": 168.15666666666667,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 258,
+      "table_extra": 79,
+      "table_repeat": 0.3062015503875969,
+      "table_episodes": 0.19666666666666666,
+      "furnace_total": 20,
+      "furnace_extra": 7,
+      "furnace_repeat": 0.35,
+      "furnace_episodes": 0.016666666666666666,
+      "score": 6.755317509404425,
+      "collect_wood": 0.87,
+      "place_table": 0.5966666666666667,
+      "eat_cow": 0.15333333333333332,
+      "collect_sapling": 0.98,
+      "collect_drink": 0.19666666666666666,
+      "make_wood_pickaxe": 0.15666666666666668,
+      "make_wood_sword": 0.12666666666666668,
+      "place_plant": 0.93,
+      "defeat_zombie": 0.42333333333333334,
+      "collect_stone": 0.08333333333333333,
+      "place_stone": 0.043333333333333335,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.02,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.006666666666666667,
+      "wake_up": 0.7166666666666667,
+      "place_furnace": 0.043333333333333335,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B1500",
+      "seed": 6121201,
+      "ret": 4.110999990080794,
+      "length": 160.43333333333334,
+      "r32": 2.3466666664679847,
+      "r64": 3.197333332101504,
+      "r128": 3.9466666624695064,
+      "tail": 0.9136666579792897,
+      "wood_conditional": 93.75409836065573,
+      "wood_exposure": 140.59666666666666,
+      "wood_pre_fraction": 0.8763557033035528,
+      "wood_by32": 0.01,
+      "wood_by64": 0.07666666666666666,
+      "wood_by128": 0.16666666666666666,
+      "stone_conditional": 175.0,
+      "stone_exposure": 160.36333333333334,
+      "stone_pre_fraction": 0.9995636816954083,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 283,
+      "table_extra": 84,
+      "table_repeat": 0.2968197879858657,
+      "table_episodes": 0.23,
+      "furnace_total": 7,
+      "furnace_extra": 1,
+      "furnace_repeat": 0.14285714285714285,
+      "furnace_episodes": 0.0033333333333333335,
+      "score": 5.997669645691424,
+      "collect_wood": 0.9133333333333333,
+      "place_table": 0.6633333333333333,
+      "eat_cow": 0.17666666666666667,
+      "collect_sapling": 0.9933333333333333,
+      "collect_drink": 0.19666666666666666,
+      "make_wood_pickaxe": 0.20333333333333334,
+      "make_wood_sword": 0.11333333333333333,
+      "place_plant": 0.9633333333333334,
+      "defeat_zombie": 0.4066666666666667,
+      "collect_stone": 0.07666666666666666,
+      "place_stone": 0.02666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.0033333333333333335,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.27666666666666667,
+      "place_furnace": 0.02,
+      "collect_coal": 0.013333333333333334,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B1500",
+      "seed": 6121202,
+      "ret": 4.098333322554827,
+      "length": 160.88333333333333,
+      "r32": 2.279666666413347,
+      "r64": 3.1616666651765506,
+      "r128": 3.907333328525225,
+      "tail": 0.9366666573782761,
+      "wood_conditional": 109.1923076923077,
+      "wood_exposure": 146.88333333333333,
+      "wood_pre_fraction": 0.9129804205946338,
+      "wood_by32": 0.0,
+      "wood_by64": 0.04666666666666667,
+      "wood_by128": 0.12333333333333334,
+      "stone_conditional": null,
+      "stone_exposure": 160.88333333333333,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 260,
+      "table_extra": 68,
+      "table_repeat": 0.26153846153846155,
+      "table_episodes": 0.20333333333333334,
+      "furnace_total": 11,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.18181818181818182,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.036828183606868,
+      "collect_wood": 0.9066666666666666,
+      "place_table": 0.64,
+      "eat_cow": 0.17666666666666667,
+      "collect_sapling": 0.99,
+      "collect_drink": 0.19,
+      "make_wood_pickaxe": 0.17333333333333334,
+      "make_wood_sword": 0.11333333333333333,
+      "place_plant": 0.97,
+      "defeat_zombie": 0.43,
+      "collect_stone": 0.05,
+      "place_stone": 0.02666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0033333333333333335,
+      "wake_up": 0.31333333333333335,
+      "place_furnace": 0.03,
+      "collect_coal": 0.016666666666666666,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B1500",
+      "seed": 6121203,
+      "ret": 4.090333322708806,
+      "length": 162.98333333333332,
+      "r32": 2.3183333330104747,
+      "r64": 3.135666665111979,
+      "r128": 3.869333328579863,
+      "tail": 0.9546666575968266,
+      "wood_conditional": 95.33928571428571,
+      "wood_exposure": 143.22666666666666,
+      "wood_pre_fraction": 0.8787810614582268,
+      "wood_by32": 0.01,
+      "wood_by64": 0.05,
+      "wood_by128": 0.14333333333333334,
+      "stone_conditional": null,
+      "stone_exposure": 162.98333333333332,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 268,
+      "table_extra": 83,
+      "table_repeat": 0.30970149253731344,
+      "table_episodes": 0.22333333333333333,
+      "furnace_total": 14,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.2857142857142857,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 6.044838412941548,
+      "collect_wood": 0.87,
+      "place_table": 0.6166666666666667,
+      "eat_cow": 0.20666666666666667,
+      "collect_sapling": 0.9933333333333333,
+      "collect_drink": 0.17,
+      "make_wood_pickaxe": 0.18666666666666668,
+      "make_wood_sword": 0.12666666666666668,
+      "place_plant": 0.9833333333333333,
+      "defeat_zombie": 0.42,
+      "collect_stone": 0.06,
+      "place_stone": 0.023333333333333334,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.023333333333333334,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.31333333333333335,
+      "place_furnace": 0.03333333333333333,
+      "collect_coal": 0.006666666666666667,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B1500",
+      "seed": 6121204,
+      "ret": 4.077333322912454,
+      "length": 161.50666666666666,
+      "r32": 2.288666666398446,
+      "r64": 3.1233333320667347,
+      "r128": 3.9943333288282155,
+      "tail": 0.95399999084572,
+      "wood_conditional": 100.3061224489796,
+      "wood_exposure": 146.98666666666668,
+      "wood_pre_fraction": 0.9100965904400231,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.03,
+      "wood_by128": 0.12333333333333334,
+      "stone_conditional": 144.0,
+      "stone_exposure": 161.06333333333333,
+      "stone_pre_fraction": 0.9972550152728473,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 258,
+      "table_extra": 66,
+      "table_repeat": 0.2558139534883721,
+      "table_episodes": 0.20333333333333334,
+      "furnace_total": 12,
+      "furnace_extra": 4,
+      "furnace_repeat": 0.3333333333333333,
+      "furnace_episodes": 0.01,
+      "score": 5.803115717088827,
+      "collect_wood": 0.9133333333333333,
+      "place_table": 0.64,
+      "eat_cow": 0.18,
+      "collect_sapling": 0.9966666666666667,
+      "collect_drink": 0.18666666666666668,
+      "make_wood_pickaxe": 0.16333333333333333,
+      "make_wood_sword": 0.10333333333333333,
+      "place_plant": 0.9733333333333334,
+      "defeat_zombie": 0.4166666666666667,
+      "collect_stone": 0.06333333333333334,
+      "place_stone": 0.02666666666666667,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.01,
+      "make_stone_pickaxe": 0.0033333333333333335,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.31,
+      "place_furnace": 0.02666666666666667,
+      "collect_coal": 0.0033333333333333335,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    },
+    {
+      "arm": "B1500",
+      "seed": 6121205,
+      "ret": 4.1996666550387936,
+      "length": 167.19333333333333,
+      "r32": 2.3283333330849807,
+      "r64": 3.22299999833107,
+      "r128": 4.074999995256464,
+      "tail": 0.9766666567077239,
+      "wood_conditional": 99.6140350877193,
+      "wood_exposure": 147.53,
+      "wood_pre_fraction": 0.8823916424099845,
+      "wood_by32": 0.0033333333333333335,
+      "wood_by64": 0.05,
+      "wood_by128": 0.14666666666666667,
+      "stone_conditional": null,
+      "stone_exposure": 167.19333333333333,
+      "stone_pre_fraction": 1.0,
+      "stone_by32": 0.0,
+      "stone_by64": 0.0,
+      "stone_by128": 0.0,
+      "table_total": 301,
+      "table_extra": 93,
+      "table_repeat": 0.3089700996677741,
+      "table_episodes": 0.24,
+      "furnace_total": 11,
+      "furnace_extra": 2,
+      "furnace_repeat": 0.18181818181818182,
+      "furnace_episodes": 0.006666666666666667,
+      "score": 5.8997286412629535,
+      "collect_wood": 0.9366666666666666,
+      "place_table": 0.6933333333333334,
+      "eat_cow": 0.21333333333333335,
+      "collect_sapling": 0.99,
+      "collect_drink": 0.19333333333333333,
+      "make_wood_pickaxe": 0.19,
+      "make_wood_sword": 0.14333333333333334,
+      "place_plant": 0.98,
+      "defeat_zombie": 0.43666666666666665,
+      "collect_stone": 0.06333333333333334,
+      "place_stone": 0.02,
+      "eat_plant": 0.0,
+      "defeat_skeleton": 0.023333333333333334,
+      "make_stone_pickaxe": 0.0,
+      "make_stone_sword": 0.0,
+      "wake_up": 0.22666666666666666,
+      "place_furnace": 0.03,
+      "collect_coal": 0.0,
+      "collect_iron": 0.0,
+      "collect_diamond": 0.0,
+      "make_iron_pickaxe": 0.0,
+      "make_iron_sword": 0.0
+    }
+  ],
+  "names": [
+    "collect_wood",
+    "place_table",
+    "eat_cow",
+    "collect_sapling",
+    "collect_drink",
+    "make_wood_pickaxe",
+    "make_wood_sword",
+    "place_plant",
+    "defeat_zombie",
+    "collect_stone",
+    "place_stone",
+    "eat_plant",
+    "defeat_skeleton",
+    "make_stone_pickaxe",
+    "make_stone_sword",
+    "wake_up",
+    "place_furnace",
+    "collect_coal",
+    "collect_iron",
+    "collect_diamond",
+    "make_iron_pickaxe",
+    "make_iron_sword"
+  ],
+  "effects": {
+    "A-BC": {
+      "delta": 0.3136000011066593,
+      "per_seed": [
+        0.21200000097354232,
+        0.3160000014801816,
+        0.525333333611488,
+        0.34000000129143393,
+        0.17466666817665066
+      ],
+      "ci": [
+        0.07212999967486074,
+        0.5564000011523563
+      ],
+      "seed_ci": [
+        [
+          -0.04499999973985077,
+          0.46566666804626283
+        ],
+        [
+          0.06633333458565113,
+          0.563666668121394
+        ],
+        [
+          0.2693333338679098,
+          0.7833333329626688
+        ],
+        [
+          0.058666667798529824,
+          0.6236666680425416
+        ],
+        [
+          -0.08099999877562304,
+          0.42300000112193004
+        ]
+      ],
+      "family_ci": [
+        -0.0203621411120783,
+        0.652259286737742
+      ],
+      "score_delta": 0.2723226574332207,
+      "score_ci": [
+        -0.6102642349370794,
+        1.1427177888178737
+      ]
+    },
+    "B-BC": {
+      "delta": 0.18786666535834468,
+      "per_seed": [
+        0.16866666565338795,
+        0.15466666571795917,
+        0.306666665722926,
+        0.22033333167433744,
+        0.08899999802311287
+      ],
+      "ci": [
+        -0.04440333468466883,
+        0.4181333331098138
+      ],
+      "seed_ci": [
+        [
+          -0.0913333342243001,
+          0.427333331934486
+        ],
+        [
+          -0.08633333467133672,
+          0.3976666658911861
+        ],
+        [
+          0.042666666228325024,
+          0.5740083336923281
+        ],
+        [
+          -0.04700833676259026,
+          0.4846666641204308
+        ],
+        [
+          -0.1663333360180284,
+          0.3416666652634733
+        ]
+      ],
+      "family_ci": [
+        -0.1282197633657613,
+        0.5031530939112788
+      ],
+      "score_delta": 0.10391941543713834,
+      "score_ci": [
+        -0.7309752280612472,
+        0.9853337008947137
+      ]
+    },
+    "C-BC": {
+      "delta": 0.3544666690280038,
+      "per_seed": [
+        0.26533333589633257,
+        0.3186666695276892,
+        0.37866666890680767,
+        0.36600000249842823,
+        0.4436666683107613
+      ],
+      "ci": [
+        0.1321316686006868,
+        0.5757333341112947
+      ],
+      "seed_ci": [
+        [
+          0.012333335148791213,
+          0.5210000016788614
+        ],
+        [
+          0.051333337278418135,
+          0.5866666694314471
+        ],
+        [
+          0.11733333552380594,
+          0.6406666694401468
+        ],
+        [
+          0.10133333657992068,
+          0.6313333357988516
+        ],
+        [
+          0.192000001907964,
+          0.6940000019328061
+        ]
+      ],
+      "family_ci": [
+        0.04750452551735148,
+        0.6584576222689549
+      ],
+      "score_delta": 0.413009899924897,
+      "score_ci": [
+        -0.4212531551377309,
+        1.2347253051315032
+      ]
+    },
+    "D-BC": {
+      "delta": 0.2241999989251294,
+      "per_seed": [
+        0.3509999997417128,
+        0.019999998559554477,
+        0.27033333212137167,
+        0.20366666508217657,
+        0.2759999991208315
+      ],
+      "ci": [
+        -0.019468335156763706,
+        0.4640666663918646
+      ],
+      "seed_ci": [
+        [
+          0.09966666747008643,
+          0.6039999989923114
+        ],
+        [
+          -0.23300833566238477,
+          0.27233333180534125
+        ],
+        [
+          0.00999999991804168,
+          0.5290083330931735
+        ],
+        [
+          -0.03333333540583885,
+          0.43899999889296293
+        ],
+        [
+          0.01832499829120693,
+          0.5386666640061873
+        ]
+      ],
+      "family_ci": [
+        -0.11176214363108432,
+        0.5552683322231857
+      ],
+      "score_delta": 0.174811014230829,
+      "score_ci": [
+        -0.7624568958011743,
+        1.063147019214997
+      ]
+    },
+    "A1500-BC": {
+      "delta": 0.41500000226994327,
+      "per_seed": [
+        0.32600000229974535,
+        0.48500000320374914,
+        0.5263333346694705,
+        0.29966666907072037,
+        0.43800000210603107
+      ],
+      "ci": [
+        0.18099833612827326,
+        0.6479350029792629
+      ],
+      "seed_ci": [
+        [
+          0.07066666850012991,
+          0.576000002659236
+        ],
+        [
+          0.21400000457589638,
+          0.7550000038569179
+        ],
+        [
+          0.2473333343329524,
+          0.810341669392459
+        ],
+        [
+          0.03900000374019382,
+          0.5570000026188818
+        ],
+        [
+          0.1906666698306787,
+          0.6863333360906702
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": 0.48445332234221095,
+      "score_ci": [
+        -0.4697394731643323,
+        1.4132068279656913
+      ]
+    },
+    "B1500-BC": {
+      "delta": 0.1566666652262209,
+      "per_seed": [
+        0.15233333264787996,
+        0.13966666512191273,
+        0.13166666527589177,
+        0.11866666547954052,
+        0.24099999760587965
+      ],
+      "ci": [
+        -0.07026666777009838,
+        0.3794016661215557
+      ],
+      "seed_ci": [
+        [
+          -0.10533333341591362,
+          0.40266666680698737
+        ],
+        [
+          -0.11000000218674806,
+          0.3890083328603439
+        ],
+        [
+          -0.1423416690466309,
+          0.4059999978598187
+        ],
+        [
+          -0.1373333344676837,
+          0.3686750001211954
+        ],
+        [
+          -0.01066666938488765,
+          0.49299999805912015
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": -0.10448639538614746,
+      "score_ci": [
+        -0.9141622159737834,
+        0.6964765340723079
+      ]
+    },
+    "B-A": {
+      "delta": -0.12573333574831463,
+      "per_seed": [
+        -0.043333335320154376,
+        -0.16133333576222242,
+        -0.21866666788856204,
+        -0.11966666961709649,
+        -0.0856666701535378
+      ],
+      "ci": [
+        -0.2970016692421088,
+        0.04399999690440588
+      ],
+      "seed_ci": [
+        [
+          -0.30233333635578813,
+          0.21899999797219882
+        ],
+        [
+          -0.39700833656949497,
+          0.07199999739912857
+        ],
+        [
+          -0.48933333488801806,
+          0.05499999840868406
+        ],
+        [
+          -0.39000000345707025,
+          0.15133332958941642
+        ],
+        [
+          -0.32100000444365234,
+          0.15566666305375235
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": -0.16840324199608236,
+      "score_ci": [
+        -0.7364362230171723,
+        0.4004667294875228
+      ]
+    },
+    "C-A": {
+      "delta": 0.04086666792134448,
+      "per_seed": [
+        0.05333333492279024,
+        0.002666668047507592,
+        -0.14666666470468037,
+        0.026000001206994305,
+        0.26900000013411063
+      ],
+      "ci": [
+        -0.15326833279753949,
+        0.23467000146445982
+      ],
+      "seed_ci": [
+        [
+          -0.1856666662438481,
+          0.2926666673781952
+        ],
+        [
+          -0.2533333327254904,
+          0.2570000009747836
+        ],
+        [
+          -0.4033333312086747,
+          0.11000833681908924
+        ],
+        [
+          -0.23400833196751808,
+          0.2880000017434313
+        ],
+        [
+          0.03133333408894436,
+          0.5093333327528096
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": 0.1406872424916763,
+      "score_ci": [
+        -0.5395203647106421,
+        0.8219423764249015
+      ]
+    },
+    "D-B": {
+      "delta": 0.03633333356678472,
+      "per_seed": [
+        0.18233333408832486,
+        -0.1346666671584047,
+        -0.03633333360155433,
+        -0.016666666592160873,
+        0.18700000109771864
+      ],
+      "ci": [
+        -0.14046833368179723,
+        0.21706833446622006
+      ],
+      "seed_ci": [
+        [
+          -0.04666666651889371,
+          0.4116750024215688
+        ],
+        [
+          -0.34533333436089264,
+          0.07866666729561822
+        ],
+        [
+          -0.26834166793649555,
+          0.19433333372510783
+        ],
+        [
+          -0.21934166681207828,
+          0.18266666703485193
+        ],
+        [
+          -0.037333332873880944,
+          0.4170000018229083
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": 0.07089159879369067,
+      "score_ci": [
+        -0.5923296819235542,
+        0.7367771673263352
+      ]
+    },
+    "D-C": {
+      "delta": -0.13026667010287438,
+      "per_seed": [
+        0.08566666384538024,
+        -0.2986666709681347,
+        -0.108333336785436,
+        -0.16233333741625167,
+        -0.16766666918992978
+      ],
+      "ci": [
+        -0.3324016705957538,
+        0.07866666354003024
+      ],
+      "seed_ci": [
+        [
+          -0.18134167074350058,
+          0.34966666221184245
+        ],
+        [
+          -0.5463333380743879,
+          -0.054000003933285856
+        ],
+        [
+          -0.38000000335586503,
+          0.1609999964889149
+        ],
+        [
+          -0.40833333855991594,
+          0.07934166465389199
+        ],
+        [
+          -0.42466666902912426,
+          0.09066666549195952
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": -0.238198885694068,
+      "score_ci": [
+        -0.9508530393623752,
+        0.5150759400220204
+      ]
+    },
+    "C-A1500": {
+      "delta": -0.060533333241939505,
+      "per_seed": [
+        -0.06066666640341278,
+        -0.16633333367605996,
+        -0.14766666576266285,
+        0.06633333342770786,
+        0.00566666620473022
+      ],
+      "ci": [
+        -0.23353500009204053,
+        0.11100166695925213
+      ],
+      "seed_ci": [
+        [
+          -0.30366666617679355,
+          0.18199999906184425
+        ],
+        [
+          -0.3969999992760534,
+          0.06366666526657636
+        ],
+        [
+          -0.41799999915994834,
+          0.11966666794754618
+        ],
+        [
+          -0.17366666701994754,
+          0.3116750009513186
+        ],
+        [
+          -0.23100000168942497,
+          0.23833333271493304
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": -0.07144342241731394,
+      "score_ci": [
+        -0.7658967397537888,
+        0.5846619295053017
+      ]
+    },
+    "D-B1500": {
+      "delta": 0.06753333369890849,
+      "per_seed": [
+        0.19866666709383285,
+        -0.11966666656235825,
+        0.1386666668454799,
+        0.08499999960263604,
+        0.03500000151495186
+      ],
+      "ci": [
+        -0.10786666647518847,
+        0.23753500004609326
+      ],
+      "seed_ci": [
+        [
+          -0.016666665951408977,
+          0.41800000074133303
+        ],
+        [
+          -0.3466750019006421,
+          0.11266666713543574
+        ],
+        [
+          -0.11966666629227618,
+          0.3940000006562726
+        ],
+        [
+          -0.13633333303717565,
+          0.3053333326218025
+        ],
+        [
+          -0.1739999984713903,
+          0.2486666684125895
+        ]
+      ],
+      "family_ci": null,
+      "score_delta": 0.27929740961697647,
+      "score_ci": [
+        -0.3643973405557104,
+        0.8832604074326574
+      ]
+    },
+    "balanced": {
+      "delta": -0.1280000029255945,
+      "per_seed": [
+        0.021166664262612933,
+        -0.23000000336517856,
+        -0.16350000233699902,
+        -0.14100000351667408,
+        -0.1266666696717338
+      ],
+      "ci": [
+        -0.27573416923607463,
+        0.022067497794206428
+      ],
+      "seed_ci": [
+        [
+          -0.17566666851875765,
+          0.22050416464979208
+        ],
+        [
+          -0.4121666701749604,
+          -0.04750000342012663
+        ],
+        [
+          -0.3710041693551486,
+          0.04700416392615738
+        ],
+        [
+          -0.33900000270611413,
+          0.05499999656404002
+        ],
+        [
+          -0.3076708366883289,
+          0.059999997136184535
+        ]
+      ],
+      "family_ci": [
+        -0.33989547960902056,
+        0.08577202142924842
+      ],
+      "score_delta": -0.20330106384507518,
+      "score_ci": [
+        -0.7255261734389928,
+        0.33022212162663195
+      ]
+    },
+    "warmup": {
+      "delta": 0.0386000007440646,
+      "per_seed": [
+        0.11783333450555755,
+        -0.06599999955544855,
+        -0.09149999915311735,
+        0.004666667307416716,
+        0.22800000061591463
+      ],
+      "ci": [
+        -0.10766666593570337,
+        0.18760083482433026
+      ],
+      "seed_ci": [
+        [
+          -0.0404999990174553,
+          0.2771666674613953
+        ],
+        [
+          -0.23933333291641157,
+          0.10983333420008236
+        ],
+        [
+          -0.2629999993772573,
+          0.0823333347948862
+        ],
+        [
+          -0.1585041661526395,
+          0.16750416768559798
+        ],
+        [
+          0.06366249992511984,
+          0.39383333492993183
+        ]
+      ],
+      "family_ci": [
+        -0.16543333266050342,
+        0.24904857166183286
+      ],
+      "score_delta": 0.10578942064268348,
+      "score_ci": [
+        -0.4442927571295958,
+        0.6650153408318895
+      ]
+    },
+    "interaction": {
+      "delta": -0.004533334354559759,
+      "per_seed": [
+        0.12899999916553462,
+        -0.1373333352059123,
+        0.11033333110312604,
+        -0.04266666779915518,
+        -0.08199999903639199
+      ],
+      "ci": [
+        -0.23207000188939367,
+        0.22620166707411518
+      ],
+      "seed_ci": [
+        [
+          -0.21666666791836317,
+          0.4719999991673981
+        ],
+        [
+          -0.4520083350098345,
+          0.18099999792998045
+        ],
+        [
+          -0.24000000217308592,
+          0.45500833177442557
+        ],
+        [
+          -0.381008335164442,
+          0.28599999892648736
+        ],
+        [
+          -0.41399999952129707,
+          0.24700000090028204
+        ]
+      ],
+      "family_ci": [
+        -0.3293152381827581,
+        0.32606666520472344
+      ],
+      "score_delta": -0.06979564369798563,
+      "score_ci": [
+        -0.8353845440999416,
+        0.7000176787543404
+      ]
+    }
+  },
+  "intervals": {
+    "BC": {
+      "ret": [
+        3.7639999903924766,
+        4.162999990320455
+      ],
+      "score": [
+        5.281096228780284,
+        6.766591022056805
+      ],
+      "per_seed": [
+        [
+          3.7639999903924766,
+          4.162999990320455
+        ],
+        [
+          3.7639999903924766,
+          4.162999990320455
+        ],
+        [
+          3.7639999903924766,
+          4.162999990320455
+        ],
+        [
+          3.7639999903924766,
+          4.162999990320455
+        ],
+        [
+          3.7639999903924766,
+          4.162999990320455
+        ]
+      ],
+      "achievements": [
+        [
+          0.8999999999999997,
+          0.9566666666666667
+        ],
+        [
+          0.4766666666666669,
+          0.5900000000000001
+        ],
+        [
+          0.11999999999999995,
+          0.2033333333333332
+        ],
+        [
+          0.9066666666666667,
+          0.9633333333333328
+        ],
+        [
+          0.22999999999999982,
+          0.3333333333333332
+        ],
+        [
+          0.09999999999999996,
+          0.17666666666666658
+        ],
+        [
+          0.06333333333333334,
+          0.13
+        ],
+        [
+          0.7566666666666667,
+          0.8466666666666667
+        ],
+        [
+          0.40666666666666684,
+          0.5200000000000002
+        ],
+        [
+          0.046666666666666676,
+          0.10666666666666666
+        ],
+        [
+          0.01,
+          0.04666666666666667
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.023333333333333334
+        ],
+        [
+          0.0,
+          0.01
+        ],
+        [
+          0.0,
+          0.01
+        ],
+        [
+          0.3500000000000001,
+          0.4633333333333334
+        ],
+        [
+          0.006666666666666667,
+          0.03666666666666667
+        ],
+        [
+          0.0033333333333333335,
+          0.026666666666666672
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "A": {
+      "ret": [
+        4.0822666592367,
+        4.472733324547981
+      ],
+      "score": [
+        5.682885443261526,
+        6.8816537020774025
+      ],
+      "per_seed": [
+        [
+          3.952999992022911,
+          4.3870083265130715
+        ],
+        [
+          4.051999992055818,
+          4.504333325880269
+        ],
+        [
+          4.264999990363917,
+          4.708666658205289
+        ],
+        [
+          4.073666659715274,
+          4.524666658715033
+        ],
+        [
+          3.9399999925587306,
+          4.325999992440764
+        ]
+      ],
+      "achievements": [
+        [
+          0.8806666666666664,
+          0.9333333333333332
+        ],
+        [
+          0.5446666666666669,
+          0.6553333333333332
+        ],
+        [
+          0.1366666666666666,
+          0.20866666666666653
+        ],
+        [
+          0.9426666666666654,
+          0.9826666666666664
+        ],
+        [
+          0.1926666666666665,
+          0.2746666666666666
+        ],
+        [
+          0.13466666666666666,
+          0.2079999999999999
+        ],
+        [
+          0.07933333333333333,
+          0.13066666666666663
+        ],
+        [
+          0.8820000000000001,
+          0.9433333333333332
+        ],
+        [
+          0.33933333333333326,
+          0.4160000000000002
+        ],
+        [
+          0.05733333333333333,
+          0.108
+        ],
+        [
+          0.025333333333333336,
+          0.06799999999999999
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.002,
+          0.018666666666666665
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.532666666666667,
+          0.626
+        ],
+        [
+          0.022000000000000002,
+          0.05733333333333333
+        ],
+        [
+          0.0033333333333333335,
+          0.024666666666666667
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "B": {
+      "ret": [
+        3.9741333223696786,
+        4.324066656203568
+      ],
+      "score": [
+        5.572172432193454,
+        6.6712095676591785
+      ],
+      "per_seed": [
+        [
+          3.932666656695925,
+          4.325333323681105
+        ],
+        [
+          3.9219916559991717,
+          4.309999989147606
+        ],
+        [
+          4.036999989507718,
+          4.497666655935349
+        ],
+        [
+          3.9683333226287076,
+          4.3923333228137365
+        ],
+        [
+          3.8446666557304563,
+          4.2573333230397346
+        ]
+      ],
+      "achievements": [
+        [
+          0.877333333333333,
+          0.9313333333333329
+        ],
+        [
+          0.6060000000000003,
+          0.6973333333333336
+        ],
+        [
+          0.1406666666666666,
+          0.20599999999999988
+        ],
+        [
+          0.9786666666666664,
+          0.9979999999999997
+        ],
+        [
+          0.15733333333333324,
+          0.23799999999999988
+        ],
+        [
+          0.1613333333333333,
+          0.23333333333333317
+        ],
+        [
+          0.08399999999999999,
+          0.14066666666666663
+        ],
+        [
+          0.9566666666666668,
+          0.9873333333333332
+        ],
+        [
+          0.3746666666666668,
+          0.45400000000000024
+        ],
+        [
+          0.052000000000000005,
+          0.10468333333333431
+        ],
+        [
+          0.022,
+          0.057999999999999996
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.004,
+          0.02066666666666667
+        ],
+        [
+          0.0,
+          0.004
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.2519999999999999,
+          0.34466666666666645
+        ],
+        [
+          0.02066666666666667,
+          0.05800000000000001
+        ],
+        [
+          0.004,
+          0.027333333333333334
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "C": {
+      "ret": [
+        4.141598326285182,
+        4.48753332574591
+      ],
+      "score": [
+        5.862567779421577,
+        6.977929793275084
+      ],
+      "per_seed": [
+        [
+          4.006333327083536,
+          4.444999992779768
+        ],
+        [
+          4.063999993920324,
+          4.496999994046361
+        ],
+        [
+          4.124666659553222,
+          4.55199999258605
+        ],
+        [
+          4.10433332633848,
+          4.550666659750663
+        ],
+        [
+          4.182666659751286,
+          4.62533332598085
+        ]
+      ],
+      "achievements": [
+        [
+          0.853333333333333,
+          0.9199999999999995
+        ],
+        [
+          0.520666666666667,
+          0.6093333333333335
+        ],
+        [
+          0.13599999999999993,
+          0.2013333333333332
+        ],
+        [
+          0.9279999999999995,
+          0.9693333333333336
+        ],
+        [
+          0.2239999999999998,
+          0.30466666666666664
+        ],
+        [
+          0.1293333333333333,
+          0.19133333333333324
+        ],
+        [
+          0.06999999999999999,
+          0.1173333333333333
+        ],
+        [
+          0.861333333333334,
+          0.9199999999999997
+        ],
+        [
+          0.31799999999999995,
+          0.3906666666666668
+        ],
+        [
+          0.05533333333333334,
+          0.09866666666666665
+        ],
+        [
+          0.027333333333333334,
+          0.06333333333333332
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0033333333333333335,
+          0.021333333333333333
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.0,
+          0.009333333333333334
+        ],
+        [
+          0.7113333333333329,
+          0.7919999999999999
+        ],
+        [
+          0.019333333333333334,
+          0.05466666666666667
+        ],
+        [
+          0.006666666666666667,
+          0.029333333333333336
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "D": {
+      "ret": [
+        3.998933323080214,
+        4.366266655656696
+      ],
+      "score": [
+        5.558250342461948,
+        6.770981340375933
+      ],
+      "per_seed": [
+        [
+          4.108333323795969,
+          4.515999990085759
+        ],
+        [
+          3.7906666564419838,
+          4.169333322683347
+        ],
+        [
+          4.029666657190767,
+          4.431999990051614
+        ],
+        [
+          3.977333322635541,
+          4.352999988286444
+        ],
+        [
+          4.0316666571293025,
+          4.443333322855333
+        ]
+      ],
+      "achievements": [
+        [
+          0.8893333333333329,
+          0.9420000000000001
+        ],
+        [
+          0.5979999999999999,
+          0.7053333333333334
+        ],
+        [
+          0.14799999999999994,
+          0.22333333333333324
+        ],
+        [
+          0.9706666666666659,
+          0.9933333333333335
+        ],
+        [
+          0.17599999999999993,
+          0.2606666666666666
+        ],
+        [
+          0.13399999999999995,
+          0.20733333333333318
+        ],
+        [
+          0.06866666666666667,
+          0.11466666666666663
+        ],
+        [
+          0.9459999999999993,
+          0.9826666666666664
+        ],
+        [
+          0.39466666666666683,
+          0.4773333333333334
+        ],
+        [
+          0.05,
+          0.09333333333333332
+        ],
+        [
+          0.015316666666666758,
+          0.048
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.004,
+          0.022000000000000002
+        ],
+        [
+          0.002,
+          0.016
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.27599999999999986,
+          0.4320000000000001
+        ],
+        [
+          0.014,
+          0.042
+        ],
+        [
+          0.004666666666666667,
+          0.023333333333333334
+        ],
+        [
+          0.0,
+          0.004
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "A1500": {
+      "ret": [
+        4.192599992631498,
+        4.562133326217531
+      ],
+      "score": [
+        5.849760937686183,
+        7.157011950757808
+      ],
+      "per_seed": [
+        [
+          4.08166665963642,
+          4.489999992849927
+        ],
+        [
+          4.22733332740329,
+          4.663666661011674
+        ],
+        [
+          4.239333325102925,
+          4.734999991755309
+        ],
+        [
+          4.055999993954474,
+          4.465999993658314
+        ],
+        [
+          4.177666658571608,
+          4.6213333256822064
+        ]
+      ],
+      "achievements": [
+        [
+          0.8560000000000002,
+          0.9119999999999999
+        ],
+        [
+          0.5393333333333334,
+          0.6286666666666672
+        ],
+        [
+          0.1233333333333333,
+          0.19266666666666654
+        ],
+        [
+          0.9566666666666657,
+          0.9853333333333327
+        ],
+        [
+          0.1746666666666666,
+          0.2513333333333332
+        ],
+        [
+          0.13799999999999996,
+          0.21266666666666662
+        ],
+        [
+          0.07866666666666666,
+          0.13266666666666663
+        ],
+        [
+          0.908,
+          0.9533333333333326
+        ],
+        [
+          0.34533333333333344,
+          0.43733333333333346
+        ],
+        [
+          0.05533333333333334,
+          0.10733333333333331
+        ],
+        [
+          0.028000000000000004,
+          0.066
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.002666666666666667,
+          0.02
+        ],
+        [
+          0.0,
+          0.008
+        ],
+        [
+          0.0,
+          0.007333333333333334
+        ],
+        [
+          0.6680000000000001,
+          0.7613333333333336
+        ],
+        [
+          0.022,
+          0.05733333333333333
+        ],
+        [
+          0.006,
+          0.038000000000000006
+        ],
+        [
+          0.0,
+          0.004
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "B1500": {
+      "ret": [
+        3.962733322937287,
+        4.26906832287088
+      ],
+      "score": [
+        5.500140915722598,
+        6.294233081107162
+      ],
+      "per_seed": [
+        [
+          3.9213333239275974,
+          4.303008323987326
+        ],
+        [
+          3.91166665548769,
+          4.2873333228907216
+        ],
+        [
+          3.8736666562358524,
+          4.313333322060601
+        ],
+        [
+          3.8859999894586705,
+          4.273333322902518
+        ],
+        [
+          4.009333321126797,
+          4.393666655102741
+        ]
+      ],
+      "achievements": [
+        [
+          0.8753333333333334,
+          0.9366666666666665
+        ],
+        [
+          0.602666666666667,
+          0.6986666666666663
+        ],
+        [
+          0.15933333333333322,
+          0.2239999999999999
+        ],
+        [
+          0.9846666666666659,
+          0.9986666666666664
+        ],
+        [
+          0.1546666666666666,
+          0.22133333333333322
+        ],
+        [
+          0.15133333333333326,
+          0.2166666666666666
+        ],
+        [
+          0.09266666666666665,
+          0.1499999999999999
+        ],
+        [
+          0.9579999999999996,
+          0.9873333333333332
+        ],
+        [
+          0.3826666666666668,
+          0.462
+        ],
+        [
+          0.044666666666666674,
+          0.08266666666666664
+        ],
+        [
+          0.014666666666666668,
+          0.036000000000000004
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.004666666666666667,
+          0.02666666666666667
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.0,
+          0.005333333333333334
+        ],
+        [
+          0.23733333333333323,
+          0.3386666666666666
+        ],
+        [
+          0.017333333333333333,
+          0.04066666666666667
+        ],
+        [
+          0.0013333333333333335,
+          0.018
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}

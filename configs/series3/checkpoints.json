@@ -1,0 +1,1964 @@
+{
+  "weights": [
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/A-sync/1000/policy.npz",
+      "sha256": "95634b125de04e899dcc33be3fbb9310425ff41df7ddf345f1d43606cb1a0300",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "A-sync",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/A-sync/1000/value.npz",
+      "sha256": "6feb7a97658cf2a5304534575cb6ff0e11a59e6ce78e8d6dd4d2af16a1fc9cef",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "A-sync",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/G970/1000/policy.npz",
+      "sha256": "b3bd5551c775ee947fc83a5e01ce1948fdcb073915e79eb7b7297f26f4525ab8",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "G970",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/G970/1000/value.npz",
+      "sha256": "cf7713134639028c92bdf614782d82578c4ff2b1b557cb9b667f6530f03fa066",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "G970",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/G990/1000/policy.npz",
+      "sha256": "4c70c33705dbec5512289f748ae9c7873dfd026e5d83c494034ced733d1fb7e8",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "G990",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/G990/1000/value.npz",
+      "sha256": "0027e945109187041439bb10908f651dd791e2e1762d15168a86b731ee7c0eba",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "G990",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-Control/1000/policy.npz",
+      "sha256": "4410288f44b482909e84b05f94c6519bfb41ba59f2c5a3b99735b46b5dfd9cf9",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-Control",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-Control/1000/value.npz",
+      "sha256": "d275b7deb7bb384083a7ba5b7eb160be79541bed21dcfc8061cff57796599180",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-Control",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-Control-CRN/1000/policy.npz",
+      "sha256": "dee753c82109c950e5c75d28612745b964299e3ee64a67f901df35d6e1836190",
+      "bytes": 857792,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-Control-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-Control-CRN/1000/value.npz",
+      "sha256": "5a68b3559025e617f563d14f923c3eadc61df9ef38190ab09878d7993296cb90",
+      "bytes": 1591788,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-Control-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-LOO/1000/policy.npz",
+      "sha256": "36ab7ca1f5ea58a83962dd9367eac01547d5ba453e80bd92adab2bdb1695d506",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-LOO",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-LOO/1000/value.npz",
+      "sha256": "ecfed7b67ce76e403b270381e3d2804a18581d9c12e6a15f758f6d000cf45f12",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-LOO",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-LOO-CRN/1000/policy.npz",
+      "sha256": "ddda26888acba93c78d9c2840fb1a6e007c38eff1d80bdaf3a44159aa9bf88b4",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-LOO-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121201/K4-LOO-CRN/1000/value.npz",
+      "sha256": "a9af9e68f567abc98c66337ec61f391ff430fa009863def4e5912c9cd6a0a5c9",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121201,
+        "arm": "K4-LOO-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/A-sync/1000/policy.npz",
+      "sha256": "d7ada02fd2aa494dcc5f115b76337abf66577249b986b4a33f3e2a7855489d96",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "A-sync",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/A-sync/1000/value.npz",
+      "sha256": "297fe0eff77f8151050756de9725dc44161531ed3fcda275714b0f76925fe0f6",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "A-sync",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/G970/1000/policy.npz",
+      "sha256": "a14e809f22f307ce7eb61b3d9951ecb2cd258a293b6754b19ef7176e5da8ad2d",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "G970",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/G970/1000/value.npz",
+      "sha256": "d7491d5a881d9400eb8321b0c4ae33a741afe3762106dd198b041c525aa84fa9",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "G970",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/G990/1000/policy.npz",
+      "sha256": "bac6e4b1d06b60ec5e9041112a71922183e5f99fefff335e43f30b23f312498e",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "G990",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/G990/1000/value.npz",
+      "sha256": "6be17bebf38c34aec12da3c41e3a5b00d4c41ab19dbe31ce90d0a6b0d294d25b",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "G990",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-Control/1000/policy.npz",
+      "sha256": "7280673662c5a583996e12325316f4c83d74626b95e364c26a0c391ebc00970f",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-Control",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-Control/1000/value.npz",
+      "sha256": "a8740b1facfd55e74f3ecf2b72201a06221a006cd97622797317a61ea5f4c79a",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-Control",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-Control-CRN/1000/policy.npz",
+      "sha256": "b88295cbb581770adead1006f8fce4944453a169e7f03048d23038795c9a864c",
+      "bytes": 857792,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-Control-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-Control-CRN/1000/value.npz",
+      "sha256": "c042138d9ba524bbe903b23ba3b3b8b47339a28acc5c3bb5df7db9327fcc77d3",
+      "bytes": 1591788,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-Control-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-LOO/1000/policy.npz",
+      "sha256": "ec8bde8e440150e702f081c158363422516557ee70e06e1a16c964b52ca15178",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-LOO",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-LOO/1000/value.npz",
+      "sha256": "728e042b8577fa29ec0f5b81026a9f0301e66dc318b305547d131a2b1687a762",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-LOO",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-LOO-CRN/1000/policy.npz",
+      "sha256": "3f56ebb1d2db70f24dd517fa6c7e867d47968fa0ae9959d698732d8fbb9807ba",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-LOO-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121202/K4-LOO-CRN/1000/value.npz",
+      "sha256": "f9d14ae94cc3b971e933a3cbc5222273a2383cdb6cc8aea63c7b04040a74789b",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121202,
+        "arm": "K4-LOO-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/A-sync/1000/policy.npz",
+      "sha256": "f3efe1b1a72e286a4dc5c3408a187d724381fe224d4005921bdea191292e7036",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "A-sync",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/A-sync/1000/value.npz",
+      "sha256": "8c53bab25f80eda79b8c27ce60ea93a521b280d1185e3fe706f1510b67590ebd",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "A-sync",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/G970/1000/policy.npz",
+      "sha256": "1bfdbf43735c7d8ae12aca1a07b9f85da3d26718827ff3d7a5f70c4d05b9d5f1",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "G970",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/G970/1000/value.npz",
+      "sha256": "18ff941b90e9599c65cbfe2f3fc20c92c0e21673dca02857d49e6c666b5d937c",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "G970",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/G990/1000/policy.npz",
+      "sha256": "4c862727069fe64a4bfd38a0e09e78d3fb583f62a80f5ebf073c5ed477922349",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "G990",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/G990/1000/value.npz",
+      "sha256": "239976cbb1139e5ecae3b9c0fbc31f9bb022f7d4cb62482ba387d70e1b76f369",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "G990",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-Control/1000/policy.npz",
+      "sha256": "611b7a075146337c5ec0097cb0ed4bf492bae5f4ed9835b796e74f1c1521fb6e",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-Control",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-Control/1000/value.npz",
+      "sha256": "2c7e06dab3561351fb0b1a62c9055809fef19d67d3293784fc61f5f394888799",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-Control",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-Control-CRN/1000/policy.npz",
+      "sha256": "e58a0db63e7b09fabcdf85b3039903e75acabb5a774255a0796247d43c0ec4cd",
+      "bytes": 857792,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-Control-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-Control-CRN/1000/value.npz",
+      "sha256": "5829f52b9621275fe7a6ee172281100db39a99806afc29135e1e2e07e07ccf4c",
+      "bytes": 1591788,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-Control-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-LOO/1000/policy.npz",
+      "sha256": "d905bb5b4fbfd7425ebf70c98f9a30237e2b16286d3283a785c05a9e2fa0c167",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-LOO",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-LOO/1000/value.npz",
+      "sha256": "364e782b2c42ae3da16a2082106d0b792c8c5e3512347c2ba3f1b4ff84308918",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-LOO",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-LOO-CRN/1000/policy.npz",
+      "sha256": "1195c972c4982fb017147d15652fa06af9df9c75584efdddb87e058f810f882c",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-LOO-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121203/K4-LOO-CRN/1000/value.npz",
+      "sha256": "99d7d07af01ea2173740feb642d3b7d2fcfc10a6d535ad2986f12ed0a8aa7817",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121203,
+        "arm": "K4-LOO-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/A-sync/1000/policy.npz",
+      "sha256": "501471e4f77cbc4ff8666f8e3df0dff9b7eb9b865a799369cd1785ac853d8e87",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "A-sync",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/A-sync/1000/value.npz",
+      "sha256": "36329116eb20dfc152fd5d87a2d89e136b0cd429bb468bf815cff453dfc601ac",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "A-sync",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/G970/1000/policy.npz",
+      "sha256": "e55c514fb6e59a88abaa822c71a5bd7e352dd0c9978662ac6022a295d1c43633",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "G970",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/G970/1000/value.npz",
+      "sha256": "8f4b1949f924bba325e45917555f87e1cb16e7b6ca016069f5114a8258fc5f58",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "G970",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/G990/1000/policy.npz",
+      "sha256": "7ca7c252638f2562bf5622470f998006b181f1fce3617f73f8961772b80312b6",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "G990",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/G990/1000/value.npz",
+      "sha256": "d5e9b6ae30edda6291daf1c06ccf84a7e03cca426df40d44df15d6ef1e6c18d9",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "G990",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-Control/1000/policy.npz",
+      "sha256": "8455dfb3d722040525689c79f7323de56aabc12030727f4c039aa842502898b3",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-Control",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-Control/1000/value.npz",
+      "sha256": "170ad9f69b28e421521906d5b6e92814a65f3f883a1abf4bbbc7c65768388214",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-Control",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-Control-CRN/1000/policy.npz",
+      "sha256": "edcaa4914d37fb2742778aff75367a0c0dc365fec2e7a8b97cf6c0dd3cacc4dc",
+      "bytes": 857792,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-Control-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-Control-CRN/1000/value.npz",
+      "sha256": "74d816a368f06682f599432eb83aac1e251af296dade5b178ca4ac97793e1f75",
+      "bytes": 1591788,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-Control-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-LOO/1000/policy.npz",
+      "sha256": "705bee22d38a1c34fb28394c88622b51a06afbe4a838db786ca8c074293079eb",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-LOO",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-LOO/1000/value.npz",
+      "sha256": "6525294814423892acbc1780255f3e9b13ba5e0a27f274be1279fc705575a47d",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-LOO",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-LOO-CRN/1000/policy.npz",
+      "sha256": "a9b8063204c54dc55814b3538af993337f5b0273d325de7ef67e66ba694d1ed2",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-LOO-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121204/K4-LOO-CRN/1000/value.npz",
+      "sha256": "9b40f3385f591cae722191ae176ea145c3a754c7cf21c7549ae7c717936c0ee2",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121204,
+        "arm": "K4-LOO-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/A-sync/1000/policy.npz",
+      "sha256": "53d5f64ef8cb2e60e5607c6d92fc7bf80af4e4d97ba057522dbf2e2cb967d977",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "A-sync",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/A-sync/1000/value.npz",
+      "sha256": "f29adf41abebd42db9273ebcc18cd12361fa05dd18ce6505db204c81db997330",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "A-sync",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/G970/1000/policy.npz",
+      "sha256": "1d3e5c07cdc7b6867c394c987804ed9cb5783167d8bc05c1c1c06fc76c64b2a4",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "G970",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/G970/1000/value.npz",
+      "sha256": "be4dd66a17127cf19457f27824462b042b1685cbc22b8902225ddf824fd161a4",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "G970",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/G990/1000/policy.npz",
+      "sha256": "cf82e1982fb83292cf13e9d2a04a39408bf43c803e7917c6ae08b5737d4d1649",
+      "bytes": 857752,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "G990",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/G990/1000/value.npz",
+      "sha256": "7ef0e0543d106ca66028237f8f9af3e96f3a2a303f3cb4e9f1b989e3684cfaba",
+      "bytes": 1591748,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "G990",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-Control/1000/policy.npz",
+      "sha256": "46ce9f78f3881e581b1a0a669682a9bce2e331d7b2b7d2baceac89a0c935bba9",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-Control",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-Control/1000/value.npz",
+      "sha256": "bd00167df587b4964147fae10c58df1a7073ec64423a6d86e6264f7a6d712dd9",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-Control",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-Control-CRN/1000/policy.npz",
+      "sha256": "121ea4d87a4c08df84ed253bb9feef72920b7c17d7032931e6199dfc9dc24331",
+      "bytes": 857792,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-Control-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-Control-CRN/1000/value.npz",
+      "sha256": "d41f6fa9854b2ccf9b513e33744396ddb2f963c7c08f31efe366c550126b9c8a",
+      "bytes": 1591788,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-Control-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-LOO/1000/policy.npz",
+      "sha256": "c9a9335fd6b354a08f593cf3d6d7e6aa1daad2c4e6450f0394f59585aabb1d75",
+      "bytes": 857760,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-LOO",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-LOO/1000/value.npz",
+      "sha256": "85184e92e9c4b4ae698fc87caf35c8c6da95d509043d9fd8102ebc1598c138af",
+      "bytes": 1591756,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-LOO",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-LOO-CRN/1000/policy.npz",
+      "sha256": "7451ac50160fad7ceedec3f01529485c41a5f7b0899641ff48543635c54c47ab",
+      "bytes": 857776,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-LOO-CRN",
+        "kind": "frozen_bc_policy_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    },
+    {
+      "path": "runs/imagination-series3-20261212-v1/train/6121205/K4-LOO-CRN/1000/value.npz",
+      "sha256": "9c8abe2872e9970ea5c118381ad30bf02f9efbf17846827e76b43f826b4e3c62",
+      "bytes": 1591772,
+      "metadata": {
+        "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+        "source_bc_sha256": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271",
+        "protocol_sha256": "133e124adbff8b52de76704b123aeba40ec8e2c7632239ed3a8c822947f2330d",
+        "seed": 6121205,
+        "arm": "K4-LOO-CRN",
+        "kind": "imagination_value_v1",
+        "completed_steps": 1000,
+        "optimizer_state_paths": [
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='count'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='mu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='hidden'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='norm'), DictKey(key='scale'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "(DictKey(key='opt_state'), DictKey(key=1), DictKey(key=0), DictKey(key='nu'), DictKey(key='output'), DictKey(key='kernel'), GetAttrKey(name='value'))",
+          "(DictKey(key='step'), GetAttrKey(name='value'))"
+        ]
+      }
+    }
+  ]
+}

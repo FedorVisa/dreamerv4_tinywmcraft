@@ -1,0 +1,47 @@
+{
+  "kind": "transition_reward_twohot_v1",
+  "backbone_sha256": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+  "model": "runs/original-ft-full-seed0/model.npz",
+  "protected_files": {
+    "runs/original-ft-full-seed0/model.npz": "eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9",
+    "runs/bc-frozen-original-ft-full-seed0-10000/policy.npz": "8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271"
+  },
+  "data_fingerprint": {
+    "path": "tinywmcraft\\data\\train.npz",
+    "size_bytes": 1367039725,
+    "meta_sha256": "829244b2b595edbcd3134c8f553be5da898aee69575f108aa086a59c7c425828",
+    "array_crc32": {
+      "meta": "6cb9ef5a",
+      "frames": "66e4f43a",
+      "actions": "40d466be",
+      "dones": "0e4ef04d",
+      "truncated": "fa5bb209",
+      "starts": "80d1bd97",
+      "rewards": "00fa5032"
+    }
+  },
+  "raw_cache_sha256": "6674e7545ac5b7b521bf174b2089fdae7812477057d58caf424f540798317a4e",
+  "architecture": "RMSNorm256 + onehot17 -> Linear273,256 -> GELU -> Linear256,255",
+  "bins": 255,
+  "symlog_limit": 20.0,
+  "action_conditioning": "outgoing action supplied only to reward head",
+  "total_steps": 10000,
+  "batch_windows": 64,
+  "peak_lr": 0.0003,
+  "warmup": 100,
+  "seed": 0,
+  "train_streams": 250,
+  "holdout_streams": 0,
+  "loss": "unweighted masked twohot symlog CE",
+  "terminal_targets_included": 802,
+  "nonzero_terminal_targets": 688,
+  "reward_event_threshold": 0.05,
+  "selection": "final fixed step, not selected by diagnostic loss",
+  "long_evaluation": "replayed real diagnostic episodes, never used for updates; horizons64/128, context32",
+  "updates": {
+    "reward": true,
+    "tokenizer": false,
+    "dynamics": false,
+    "policy": false
+  }
+}

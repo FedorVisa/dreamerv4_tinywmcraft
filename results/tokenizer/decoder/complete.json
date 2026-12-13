@@ -1,0 +1,16 @@
+{
+  "stage": "frozen_encoder_decoder_probe",
+  "arm": "original_ft",
+  "completed_steps": 9000,
+  "optimizer_steps": 9000,
+  "base_sha256": "54846886270241da0433cb7b18211d27d99de2b05f4567ab86a4e1f2b0c9a2f6",
+  "frozen_encoder_sha256": "94a24bb6f89871e1b4dccd48e835aaaffd9956c58541aa676ebada769e798c20",
+  "source_state_unchanged": true,
+  "control_encoder_unchanged": true,
+  "initial_trainable_sha256": "ae25d33bff39e49e532cff2109073d4a50fdc3931c5e0ca04ae891c6d941eed8",
+  "final_trainable_sha256": "22b3724716c83f6789504fe2cfeccd85ca11be2f62da35a92bf5588c712d9cca",
+  "checkpoint_sha256": {
+    "decoder.npz": "524baf6a5bddc989ff448d1087aba556cd7f668df447f6d474806758626e1e34",
+    "training-state.npz": "a5755c7aaa6e3c5fd355a682d8de9de89eecfb34b4c0fb6a02c4a0e60ade1b97"
+  }
+}

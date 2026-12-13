@@ -1,0 +1,342 @@
+{
+  "cache_resident": {
+    "jax": {
+      "num_allocs": 6210,
+      "bytes_in_use": 1150359552,
+      "peak_bytes_in_use": 2224101376,
+      "largest_alloc_size": 1073741824,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 2279604224,
+      "peak_pool_bytes": 2279604224
+    },
+    "host_rss_bytes": 4445470720,
+    "host_peak_rss_bytes": 4444393472,
+    "nvidia_smi_memory_used_total_mib": "5148, 12227"
+  },
+  "step1000": {
+    "jax": {
+      "num_allocs": 13040,
+      "bytes_in_use": 1192109312,
+      "peak_bytes_in_use": 3690036480,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5708443648,
+    "host_peak_rss_bytes": 5708488704,
+    "nvidia_smi_memory_used_total_mib": "9375, 12227"
+  },
+  "step2000": {
+    "jax": {
+      "num_allocs": 15720,
+      "bytes_in_use": 1192196608,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5712793600,
+    "host_peak_rss_bytes": 5712732160,
+    "nvidia_smi_memory_used_total_mib": "9366, 12227"
+  },
+  "step3000": {
+    "jax": {
+      "num_allocs": 18400,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5709467648,
+    "host_peak_rss_bytes": 5712732160,
+    "nvidia_smi_memory_used_total_mib": "9364, 12227"
+  },
+  "step4000": {
+    "jax": {
+      "num_allocs": 21080,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5721169920,
+    "host_peak_rss_bytes": 5721001984,
+    "nvidia_smi_memory_used_total_mib": "9360, 12227"
+  },
+  "step5000": {
+    "jax": {
+      "num_allocs": 23760,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5727293440,
+    "host_peak_rss_bytes": 5726998528,
+    "nvidia_smi_memory_used_total_mib": "9364, 12227"
+  },
+  "step6000": {
+    "jax": {
+      "num_allocs": 26440,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5734047744,
+    "host_peak_rss_bytes": 5733920768,
+    "nvidia_smi_memory_used_total_mib": "9365, 12227"
+  },
+  "step7000": {
+    "jax": {
+      "num_allocs": 29120,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5746294784,
+    "host_peak_rss_bytes": 5746208768,
+    "nvidia_smi_memory_used_total_mib": "9367, 12227"
+  },
+  "step8000": {
+    "jax": {
+      "num_allocs": 31800,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5747073024,
+    "host_peak_rss_bytes": 5747118080,
+    "nvidia_smi_memory_used_total_mib": "9315, 12227"
+  },
+  "step9000": {
+    "jax": {
+      "num_allocs": 34480,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5755269120,
+    "host_peak_rss_bytes": 5755142144,
+    "nvidia_smi_memory_used_total_mib": "9315, 12227"
+  },
+  "step10000": {
+    "jax": {
+      "num_allocs": 37160,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5756022784,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9317, 12227"
+  },
+  "step11000": {
+    "jax": {
+      "num_allocs": 39840,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5712535552,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9316, 12227"
+  },
+  "step12000": {
+    "jax": {
+      "num_allocs": 42520,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5723795456,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9310, 12227"
+  },
+  "step13000": {
+    "jax": {
+      "num_allocs": 45200,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5737254912,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9314, 12227"
+  },
+  "step14000": {
+    "jax": {
+      "num_allocs": 47880,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5745352704,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9349, 12227"
+  },
+  "step15000": {
+    "jax": {
+      "num_allocs": 50560,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5754544128,
+    "host_peak_rss_bytes": 5755912192,
+    "nvidia_smi_memory_used_total_mib": "9317, 12227"
+  },
+  "step16000": {
+    "jax": {
+      "num_allocs": 53240,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5772644352,
+    "host_peak_rss_bytes": 5772533760,
+    "nvidia_smi_memory_used_total_mib": "9317, 12227"
+  },
+  "step17000": {
+    "jax": {
+      "num_allocs": 55920,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5790638080,
+    "host_peak_rss_bytes": 5790703616,
+    "nvidia_smi_memory_used_total_mib": "9316, 12227"
+  },
+  "step18000": {
+    "jax": {
+      "num_allocs": 58600,
+      "bytes_in_use": 1192111616,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5809225728,
+    "host_peak_rss_bytes": 5809340416,
+    "nvidia_smi_memory_used_total_mib": "9311, 12227"
+  },
+  "step19000": {
+    "jax": {
+      "num_allocs": 61280,
+      "bytes_in_use": 1192112128,
+      "peak_bytes_in_use": 3690335488,
+      "largest_alloc_size": 2428432384,
+      "bytes_limit": 9615360000,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 0,
+      "pool_bytes": 6574571520,
+      "peak_pool_bytes": 6574571520
+    },
+    "host_rss_bytes": 5723430912,
+    "host_peak_rss_bytes": 5809340416,
+    "nvidia_smi_memory_used_total_mib": "9311, 12227"
+  }
+}

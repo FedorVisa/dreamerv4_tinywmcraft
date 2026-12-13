@@ -1,0 +1,10 @@
+{
+  "actor_weights_equal": false,
+  "max_absolute_parameter_difference": 0.0017297416925430298,
+  "actor_optimizer_equal": false,
+  "context_samples_first500_equal": true,
+  "metadata_excluded": true,
+  "old_policy_sha256": "ce37afac0bb1faabb6800b6f706fa5075955b9f6b9735ff0d15fa8e6f560dea4",
+  "new_checkpoint_sha256": "58facbbd5ba8ad5add23d1e7ef767e561390fd99f48b5b0dc2eed14b38a28750",
+  "evaluate_new_checkpoint500": true
+}
