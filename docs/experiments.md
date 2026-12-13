@@ -1,164 +1,170 @@
-# Diagnostic experiments
+# Дополнительные эксперименты
 
-All comparisons below are development experiments. The frozen backbone and BC are shared. The five training seeds vary the imagination stage only. None of the archived seed sets should be reused as fresh test worlds. The recorded JSON plans describe the original runs. The entry points use CLI arguments and named constants, with new outputs under `runs/`.
+В трёх сериях использовались общая модель мира и одна исходная политика BC. В пяти запусках менялось начальное значение генератора для этапа обучения внутри модели. Эти миры использовались для разработки и не входят в [финальную оценку](../results/final/main.csv). Планы в JSON описывают исходные запуски. Новые результаты сохраняются в `runs/`.
 
-## Saved-data checks
-
-```bash
-python check_results.py
-python check_results.py --bootstrap
-```
-
-The first command recomputes pilot intervals, Series 1 returns, scores, achievement rates and paired effects, plus Series 2 ranking, sign and sleep estimates. The second additionally runs the original 50,000-draw crossed bootstrap. Both read compact exports without training or environment calls. The complete trajectory-level audits require regenerating the underlying waves.
-
-## BC and reward controls
-
-After the [main BC run](reproduction.md), train an independent 3,000-update head. With the full weight bundle, restore `all` and skip the first command. The ten worlds 910000–910009 are reused development examples. This older video recorder expects the standard Debian/Ubuntu DejaVu Sans Mono installation (package `fonts-dejavu-core`) and FFmpeg with libx264. The final video exporter has a font fallback.
+## Проверка готовых результатов
 
 ```bash
-python train_bc_frozen.py --steps 3000
-python evaluate_bc_real.py --ffmpeg ffmpeg
+python -m tools.check_results
+python -m tools.check_results --bootstrap
 ```
 
-[Native results](../results/behavior_cloning/native.json) include Random, BC3000 and BC10000. [BC curves](../figures/bc.png) and [full training metrics](../results/behavior_cloning/bc10000/full-train-metrics.json) measure offline action prediction.
+Первая команда пересчитывает интервалы пилота, результаты первой серии, ранжирование действий и показатели сна. Вторая дополнительно повторяет бутстрэп с 50 000 перевыборок. Для проверки нужны только сохранённые данные и NumPy. Чтобы проверить каждый переход, потребуется заново получить траектории.
 
-For the optional reward controls, keep the full raw cache, training data and newly generated native traces. The separate action-conditioned readout and fine-tuned copy of the post-state reward head are evaluated alongside the inherited head. The main actor always uses the inherited head.
+## Проверки BC и награды
+
+После [обучения BC10000](reproduction.md#обучение-с-нуля) обучите отдельную политику с 3 000 обновлений. Если восстановили `all` из [полного архива](checkpoints.md), пропустите первую команду. Для старого скрипта записи видео нужны FFmpeg с libx264 и шрифт DejaVu Sans Mono из пакета `fonts-dejavu-core` в Ubuntu.
 
 ```bash
-python replay_bc_observations.py
-python train_reward_twohot.py
-python evaluate_reward_long.py
-python finetune_reward_post.py
-python evaluate_reward_post.py
-python prepare_reward_control_probes.py
-python evaluate_reward_control_probes.py
-python summarize_reward_control_probes.py
-python reward_choice_value.py
+python -m dreamerv4.policy.train_bc_frozen --steps 3000
+python -m dreamerv4.policy.evaluate_bc_real --ffmpeg ffmpeg
 ```
 
-[Long predictions](../results/reward/twohot/summary.json) · [Post-state comparison](../results/reward/post/summary.json) · [Branch ranking and death windows](../results/reward/control/summary.json) · [Choice value](../results/reward/control/choice-value.json) · [Diagnostics](../figures/reward-control.png). Four anchors per world give 40 paired BC/random choices at H8, H16 and H32. Cluster resampling keeps starts from a world together.
+[Сравнение в среде](../results/behavior_cloning/native.json) охватывает случайную политику, BC3000 и BC10000 на десяти мирах с 910000 по 910009. [Кривые обучения](../figures/bc.png) и [метрики BC](../results/behavior_cloning/bc10000/full-train-metrics.json) отражают предсказание действий по записям.
 
-## Horizon and budget
-
-Use [H16-1000](reproduction.md) and its paired evaluation first. These extra trainings start independently from BC10000 with the same seed 20261208. After restoring `pilots` skip both training commands. The last probe requires the newly trained pilot's sampled context IDs and latent cache.
+Для проверки награды нужны полные обучающие данные, кэш латентов и записи предыдущего запуска. Сравниваются исходный модуль модели мира, отдельный прогноз по текущему состоянию и действию и дообученная копия модуля для следующего состояния. В финальном обучении агента используется исходный модуль.
 
 ```bash
-python train_imagination.py --stage pilot --steps 500 --horizon 16 --out runs/imagination-h16-pilot-seed20261208
-python train_imagination.py --stage pilot --steps 1000 --horizon 8 --out runs/imagination-h8-1000-seed20261208
-python evaluate_imagination.py
-python evaluate_imagination.py --rl runs/imagination-h8-1000-seed20261208/policy.npz --name H8-1000 --out runs/imagination-h8-1000-real-seed920000
-python evaluate_imagination.py --rl runs/imagination-h16-1000-seed20261208/checkpoints/policy-step00500.npz --checkpoint-step 500 --name H16-rerun500 --out runs/imagination-h16-rerun500-real-seed920000
-python probe_imagination.py --batches 4 --horizon 16 --policies configs/evaluation/probe-policies.json --out runs/horizon-probe
+python -m dreamerv4.policy.replay_bc_observations
+python -m dreamerv4.reward.train_reward_twohot
+python -m dreamerv4.reward.evaluate_reward_long
+python -m dreamerv4.reward.finetune_reward_post
+python -m dreamerv4.reward.evaluate_reward_post
+python -m dreamerv4.reward.prepare_reward_control_probes
+python -m dreamerv4.reward.evaluate_reward_control_probes
+python -m dreamerv4.reward.summarize_reward_control_probes
+python -m dreamerv4.reward.reward_choice_value
 ```
 
-H8-1000 and H16-500 each schedule 128,000 transitions, with different counts of updates and context starts. H16-1000 schedules 256,000. The original pilot and the [rerun at 500](../results/ablations/horizon/checkpoint500-comparison.json) have different weights. The [pilot training curves](../figures/h16-500.png) and [horizon figure](../figures/horizon.png) show the two scopes. The [historical comparison](../results/ablations/horizon/result.json) uses the pilot's BC return 3.9033. The [H16-1000 paired run](../results/imagination/h16-1000/native.json) uses its own BC mean 3.9450. Pair by world and repeat, keeping all three repeats together across 10,000 resamples of the 20 worlds 920000–920019. Intervals are descriptive and unadjusted. The [model probe](../results/ablations/horizon/fixed-model-probe.json) evaluates short continuations from offline contexts. Its scale differs from full native episodes.
+[Длинные траектории](../results/reward/twohot/summary.json) · [Прогноз по следующему состоянию](../results/reward/post/summary.json) · [Ранжирование и смерть агента](../results/reward/control/summary.json) · [Ценность выбора](../results/reward/control/choice-value.json) · [График](../figures/reward-control.png)
 
-## Series 1 · Sampling and critic warmup
+Для сравнения BC со случайной политикой выбраны четыре состояния в каждом из десяти миров. Для всех 40 пар оценены горизонты 8, 16 и 32. При перевыборке состояния из одного мира остаются вместе.
 
-[Training protocol](../configs/sampling/protocol.json) · [Native plan](../configs/sampling/native-plan-v2.json) · [All contrasts](../results/sampling/results.json) · [Episode rows](../results/sampling/episodes.csv)
+## Горизонт и число обновлений
 
-| Arm | Start sampling | Critic-only updates | Actor updates |
+Сначала выполните [пилот H16-1000 и его оценку](reproduction.md#проверка-модели-и-пилота). Два дополнительных обучения начинаются с BC10000 при seed 20261208. После восстановления `pilots` пропустите первые две команды. Для последней проверки нужны индексы контекстов и кэш от собственного обучения пилота.
+
+```bash
+python -m dreamerv4.policy.train_imagination --stage pilot --steps 500 --horizon 16 --out runs/imagination-h16-pilot-seed20261208
+python -m dreamerv4.policy.train_imagination --stage pilot --steps 1000 --horizon 8 --out runs/imagination-h8-1000-seed20261208
+python -m dreamerv4.policy.evaluate_imagination
+python -m dreamerv4.policy.evaluate_imagination --rl runs/imagination-h8-1000-seed20261208/policy.npz --name H8-1000 --out runs/imagination-h8-1000-real-seed920000
+python -m dreamerv4.policy.evaluate_imagination --rl runs/imagination-h16-1000-seed20261208/checkpoints/policy-step00500.npz --checkpoint-step 500 --name H16-rerun500 --out runs/imagination-h16-rerun500-real-seed920000
+python -m dreamerv4.policy.probe_imagination --batches 4 --horizon 16 --policies configs/evaluation/probe-policies.json --out runs/horizon-probe
+```
+
+H8-1000 и H16-500 предусматривают по 128 000 переходов, H16-1000 предусматривает 256 000. [Повторный запуск на шаге 500](../results/ablations/horizon/checkpoint500-comparison.json) отличается от исходного пилота. В [первом сравнении](../results/ablations/horizon/result.json) BC получила 3,9033 балла, а в [парном запуске H16-1000](../results/imagination/h16-1000/native.json) 3,9450. В каждой из 10 000 перевыборок 20 миров с 920000 по 920019 три повтора одного мира остаются вместе. Интервалы приведены без поправки на число сравнений.
+
+[Обучение пилота](../figures/h16-500.png) · [Сравнение горизонтов](../figures/horizon.png) · [Короткие продолжения в модели](../results/ablations/horizon/fixed-model-probe.json)
+
+## Серия 1. Выбор контекстов и предварительное обучение критика
+
+[План обучения](../configs/sampling/protocol.json) · [Оценка в среде](../configs/sampling/native-plan-v2.json) · [Все сравнения](../results/sampling/results.json) · [Эпизоды](../results/sampling/episodes.csv)
+
+| Вариант | Выбор контекстов | Предварительных шагов критика | Обновлений политики |
 |---|---|---:|---:|
-| A | Uniform endpoints | 0 | 1,000 |
-| B | Mixture | 0 | 1,000 |
-| C | Uniform endpoints | 500 | 1,000 |
-| D | Mixture | 500 | 1,000 |
-| A1500 / B1500 | Continue A / B | 0 | 1,500 |
+| A | Равномерный | 0 | 1 000 |
+| B | Смешанный | 0 | 1 000 |
+| C | Равномерный | 500 | 1 000 |
+| D | Смешанный | 500 | 1 000 |
+| A1500 и B1500 | Продолжение A и B | 0 | 1 500 |
 
-A Bernoulli draw per mixture batch selects either the uniform pool or endpoints without any pickaxe, with equal probability. [Inventory extraction](../prepare_data.py) uses eight exact training RGB slots and the evaluator's identical sprite templates. Only training data supplies the inventory labels. Each extracted array is checked against the historical sampling inputs. No goal-conditioned policy is involved.
+При смешанном выборе каждый пакет с равной вероятностью берётся из всех контекстов или только из контекстов без кирки. [Извлечение инвентаря](../dreamerv4/data/prepare_data.py) использует восемь участков изображения и шаблоны проверяющей программы. Все метки получены из обучающих записей.
 
-Start from a newly trained H16-1000, its cache and data. Leave `IMPROVEMENTS_DIR` unset throughout both series. The preflight checks dataset alignment, path and weight hashes, the H16 protocol, context boundaries and sampled pixels. Historical controller comparisons and the prior workspace's seed scan remain in the [original audit](../configs/sampling/audit.json) only.
-
-```bash
-unset IMPROVEMENTS_DIR
-python prepare_data.py --inventory
-python improvements_audit.py
-python improvements_train.py
-python improvements_real.py
-python improvements_probe.py
-python improvements_stats.py
-python improvements_behavior.py
-python improvements_verify.py
-python improvements_figures.py
-```
-
-Training seeds 6121201–6121205 are paired across arms. The working native evaluator uses 300 worlds 958000–958299, actor key 470512, batch 30 and one episode per policy and world. BC contributes 300 episodes once. The six RL evaluations contribute 9,000. Score is the geometric mean of one plus the 22 achievement percentages, minus one, averaged over training seeds. The bootstrap independently resamples seed and world indices using common draws across policies, with BC reused. Seven primary contrasts use Bonferroni-adjusted percentile intervals. Other contrasts are exploratory.
-
-C minus A is +0.041 [−0.153, +0.235] at fixed actor updates. C minus A1500 is −0.061 [−0.234, +0.111] at fixed scheduled transitions. The data do not isolate an incremental benefit of critic warmup.
-
-[Returns](../figures/sampling/returns.png) · [Actor and critic curves](../figures/sampling/training.png) · [Sampling and advantages](../figures/sampling/contexts-advantages.png) · [Critic probe](../figures/sampling/critic-mc.png) · [Achievements](../figures/sampling/achievements.png)
-
-## Series 2 · Signal diagnostics
-
-After a fresh Series 1 run, continue directly to the runner below. Alternatively, in a fresh copy with the release weights, regenerate only the native waves and summary first.
+Для полного запуска нужны H16-1000, его кэш и датасет. Предварительная проверка сверяет хеши, границы контекстов и пиксели. В [архивном аудите](../configs/sampling/audit.json) упомянуты отдельные эксперименты с составной политикой. Она не участвует в этой серии.
 
 ```bash
 unset IMPROVEMENTS_DIR
-python checkpoints.py --group series --restore
-python improvements_real.py
-python improvements_stats.py
+python -m dreamerv4.data.prepare_data --inventory
+python -m experiments.sampling.improvements_audit
+python -m experiments.sampling.improvements_train
+python -m experiments.sampling.improvements_real
+python -m experiments.sampling.improvements_probe
+python -m experiments.sampling.improvements_stats
+python -m experiments.sampling.improvements_behavior
+python -m experiments.sampling.improvements_verify
+python -m experiments.sampling.improvements_figures
 ```
 
-This shortcut uses [compact BC rewards and value predictions](../results/sampling/probe-inputs.npz) for the prior-series audit only when the exact original protocol hash matches. The full route uses its own probe outputs. Use a fresh Series 2 output directory. The protocol is write-once. The runner logs each stage and passes through failures.
+Использованы пять значений seed с 6121201 по 6121205 и 300 миров с 958000 по 958299. Размер пакета равен 30, ключ политики 470512. На BC приходится 300 эпизодов, на шесть вариантов RL суммарно 9 000. При расчёте интервалов миры и запуски перевыбираются независимо, а индексы миров одинаковы для всех политик. Для семи основных сравнений применена поправка Бонферрони.
+
+При одинаковом числе обновлений политики C опередил A на 0,041 [−0,153, +0,235]. При одинаковом числе запланированных переходов разница C и A1500 составила −0,061 [−0,234, +0,111]. Оба интервала включают ноль.
+
+[Награды](../figures/sampling/returns.png) · [Обучение](../figures/sampling/training.png) · [Контексты](../figures/sampling/contexts-advantages.png) · [Критик](../figures/sampling/critic-mc.png) · [Достижения](../figures/sampling/achievements.png)
+
+## Серия 2. Проверка сигнала награды
+
+После первой серии переходите сразу к блоку с `set -e`. Если начинаете с [архивных весов](checkpoints.md), в чистой копии сначала восстановите первую серию и заново получите результаты игры.
+
+```bash
+unset IMPROVEMENTS_DIR
+python -m tools.checkpoints --group series --restore
+python -m experiments.sampling.improvements_real
+python -m experiments.sampling.improvements_stats
+```
+
+Для проверки архивного варианта используются [предсказания критика и награды BC](../results/sampling/probe-inputs.npz) при совпадении хеша исходного протокола. При новом обучении нужны собственные прогнозы. Начните с пустого каталога второй серии. Каждый этап ведёт отдельный журнал. Протокол создаётся один раз.
 
 ```bash
 set -e
-python signal_diagnostics_run.py common
-python signal_diagnostics_run.py roll
-python signal_diagnostics_run.py sleep smoke
-python signal_diagnostics_run.py protocol
-python signal_diagnostics_run.py contexts
-python signal_diagnostics_run.py experiment actions
-python signal_diagnostics_run.py sleep
-python signal_diagnostics_run.py experiment policies
-python signal_diagnostics_run.py experiment terminal
-python signal_diagnostics_run.py extra
-python signal_diagnostics_run.py stats
-python signal_diagnostics_run.py explore
-python signal_diagnostics_run.py verify
-python signal_diagnostics_run.py figures
-python signal_diagnostics_run.py tables
+python -m experiments.signal.signal_diagnostics_run common
+python -m experiments.signal.signal_diagnostics_run roll
+python -m experiments.signal.signal_diagnostics_run sleep smoke
+python -m experiments.signal.signal_diagnostics_run protocol
+python -m experiments.signal.signal_diagnostics_run contexts
+python -m experiments.signal.signal_diagnostics_run experiment actions
+python -m experiments.signal.signal_diagnostics_run sleep
+python -m experiments.signal.signal_diagnostics_run experiment policies
+python -m experiments.signal.signal_diagnostics_run experiment terminal
+python -m experiments.signal.signal_diagnostics_run extra
+python -m experiments.signal.signal_diagnostics_run stats
+python -m experiments.signal.signal_diagnostics_run explore
+python -m experiments.signal.signal_diagnostics_run verify
+python -m experiments.signal.signal_diagnostics_run figures
+python -m experiments.signal.signal_diagnostics_run tables
 ```
 
-The [protocol](../configs/signal/protocol.json) reuses the same 300 worlds and five training seeds. No parameters change. Main estimates use paired percentile intervals from 5,000 resamples of worlds and, where applicable, training seeds. Action alternatives and Monte Carlo draws stay within their cluster. Blank CSV cells denote unavailable statistics. The historical protocol predates fixes to padding, masking and terminal-prefix checks. Some archived figures retain their original Russian labels. [Verification](../results/signal/verification.json) records the source snapshot used for the final analysis.
+[План](../configs/signal/protocol.json) использует те же 300 миров и пять запусков. Веса фиксированы. Для парных интервалов выполнено 5 000 перевыборок с сохранением групп действий и повторов. Пустая ячейка CSV означает, что показатель недоступен. [Проверка](../results/signal/verification.json) фиксирует исходники после исправления масок и обработки конца эпизода.
 
-| Question | Design and outputs |
+| Проверка | Результат и данные |
 |---|---|
-| Can the WM rank actions? | [256 primary starts](../configs/signal/contexts.json), four actions and eight draws each. BC also has 41 progression and 64 sleep starts. H16 BC pair agreement 56.45%, half credit for ties. [Ranking](../results/signal/ranking.csv) · [Figure](../figures/signal/01-ranking.png) |
-| Does the PMPO sign agree? | C seed 6121201. At H16 the uncentered λ-advantage sign agrees with native subset-centered action values 51.56% of the time [48.93%, 54.30%]. [Raw and centered variants](../results/signal/signal.csv) · [Figure](../figures/signal/02-sign.png) |
-| Does SLEEP explain changes? | 6,000 new paired episodes on reused worlds. Replace only SLEEP odds between B and C. [Episodes](../results/signal/sleep-episodes.csv) · [Estimates](../results/signal/sleep.csv) · [Figure](../figures/signal/06-sleep.png) |
-| Is the critic calibrated? | 192 contexts, four draws and horizons up to 128. Compare truncated and bootstrapped targets. A separate [terminal subset](../results/signal/terminal.csv) uses 16 contexts and one seed. [Calibration](../figures/signal/08-calibration.png) |
-| Does prediction error grow? | A1500 minus BC on discounted H64 continuations is +0.524 in imagination and +0.199 in the environment. This gap alone does not establish increasing exploitation. [Policy metrics](../results/signal/policies.csv) · [Figure](../figures/signal/11-gap.png) |
+| Ранжирование действий | [256 начальных состояний](../configs/signal/contexts.json), по четыре действия и восемь продолжений. На H16 совпадение порядка пар для BC составило 56,45%. Ничья даёт 0,5 балла. [Таблица](../results/signal/ranking.csv) · [График](../figures/signal/01-ranking.png) |
+| Знак преимущества PMPO | Вариант C, seed 6121201, H16. Совпадение знака с оценкой действий в среде составило 51,56% [48,93%, 54,30%]. [Варианты центрирования](../results/signal/signal.csv) · [График](../figures/signal/02-sign.png) |
+| Сон | В 6 000 парных эпизодах менялись только шансы действия SLEEP между B и C. [Эпизоды](../results/signal/sleep-episodes.csv) · [Оценки](../results/signal/sleep.csv) · [График](../figures/signal/06-sleep.png) |
+| Калибровка критика | 192 контекста, четыре продолжения и горизонты до 128. [Подвыборка завершений](../results/signal/terminal.csv) включает 16 контекстов и один запуск. [График](../figures/signal/08-calibration.png) |
+| Точность прогноза | На H64 разность дисконтированной награды A1500 и BC составила +0,524 в модели и +0,199 в игре. Этого недостаточно для вывода об эксплуатации ошибок модели. [Таблица](../results/signal/policies.csv) · [График](../figures/signal/11-gap.png) |
 
-[Forced sleep](../results/signal/forced.csv) and [gap decomposition](../results/signal/partition.csv) are post hoc analyses. In terminal extensions, recompilation changed some action prefixes. See the [prefix audit](../results/signal/prefix.csv). Regenerated trajectories can change subgroup sizes. The scripts derive the last sleep block from the observed row count and expect 64 eligible extra starts.
+[Принудительный сон](../results/signal/forced.csv) и [разложение ошибки](../results/signal/partition.csv) изучались после основных проверок. В анализе до конца эпизода повторная компиляция изменила часть действий. При воспроизведении размер подгрупп может меняться. [Сверка действий](../results/signal/prefix.csv).
 
-## Series 3 · Discount, grouping and termination
+## Серия 3. Дисконтирование, группы и завершение эпизода
 
-[Protocol](../configs/series3/protocol.json) · [Group amendment](../configs/series3/group-amendment.json) · [Calibration](../configs/series3/calibrator.json) · [Verification](../results/series3/verification.json) · [Source and artifact digests](../results/series3/archive.json)
+[Протокол](../configs/series3/protocol.json) · [Изменение группового расчёта](../configs/series3/group-amendment.json) · [Калибровка](../configs/series3/calibrator.json) · [Проверка](../results/series3/verification.json) · [Контрольные суммы](../results/series3/archive.json)
 
-On 962000–962299 the common BC averaged 3.7933, A997 averaged 4.2030 and A1500 averaged 4.2537. Each trained method used five seeds. The 46 policies played 13,800 episodes. The original run checked 138 independent replays. G990 and G970 change the discount. K4 repeats four distinct contexts four times. LOO changes the actor advantage at the first action. CRN shares generation noise within groups. The synchronized control repeats the original recipe with the newer numerical execution. The four registered contrasts all include zero after Bonferroni adjustment. The held-out NLL criterion failed, so CAL997 did not proceed to a full training run.
+На 300 мирах с 962000 по 962299 BC получила 3,7933 балла, A997 получила 4,2030, A1500 получила 4,2537. Всего 46 политик сыграли 13 800 эпизодов. Из них 138 воспроизведены независимо.
 
-[Summary](../results/series3/summary.csv) · [Per seed](../results/series3/by-seed.csv) · [Effects](../results/series3/effects.csv) · [Hazards](../results/series3/hazard.csv) · [Figures](../figures/series3/) · [Selected ablations](../results/final/ablations.csv)
+G990 и G970 меняют коэффициент дисконтирования. K4 повторяет каждый из четырёх контекстов четыре раза. LOO меняет оценку преимущества первого действия, CRN задаёт общий шум внутри группы. После поправки Бонферрони все четыре основных интервала включают ноль. Калибровка не прошла критерий NLL на отложенных данных. Полного обучения CAL997 не было.
 
-For an independent development reproduction, complete the full training routes for Series 1 and 2 in a fresh copy first. This requires original data, raw cache, H16 context index, complete training histories and diagnostic arrays. The final-only bundle is for Part 4. The following order describes the archived branch with the calibration gate closed. Run stages from the root. The runner retains separate logs and exits on a failed stage. Generated protocols will reflect the sources and weights in that working copy.
+Для повторения сначала выполните полный путь первых двух серий в чистой копии. Нужны данные, кэш, индексы H16, истории обучения и диагностические массивы. Ниже приведён порядок исходного запуска, в котором калибровка не прошла отбор.
 
 ```bash
-python series3_run.py test
-python series3_run.py audit
-python series3_run.py common
-python series3_run.py train discount
-python series3_run.py group smoke
-python series3_run.py group group
-python series3_run.py calibration
-python series3_run.py group crn
-python series3_run.py real
-python series3_run.py probe fixed variance paths
-python series3_run.py diagnostics
-python series3_run.py stats
-python series3_run.py hazard
-python series3_run.py verify
-python series3_run.py paired
-python series3_run.py figures
+python -m experiments.series3.series3_run test
+python -m experiments.series3.series3_run audit
+python -m experiments.series3.series3_run common
+python -m experiments.series3.series3_run train discount
+python -m experiments.series3.series3_run group smoke
+python -m experiments.series3.series3_run group group
+python -m experiments.series3.series3_run calibration
+python -m experiments.series3.series3_run group crn
+python -m experiments.series3.series3_run real
+python -m experiments.series3.series3_run probe fixed variance paths
+python -m experiments.series3.series3_run diagnostics
+python -m experiments.series3.series3_run stats
+python -m experiments.series3.series3_run hazard
+python -m experiments.series3.series3_run verify
+python -m experiments.series3.series3_run paired
+python -m experiments.series3.series3_run figures
 ```
 
-The code includes the shared initial value fix from the amendment. The archived full run discarded a partial 74-step attempt. Compact exports omit raw trajectories, optimizer snapshots, intermediate weights and the original report-specific scripts. The [checkpoint index](../configs/series3/checkpoints.json) contains the final 35 new actor/value pairs as metadata and hashes. The archived training controls A997 and A1500 came from Series 1. No diagnostic episode enters the [final evaluation](../results/final/main.csv).
+В код включено исправление общей начальной оценки ценности. Незавершённый запуск на 74 шага исключён. В [индексе весов](../configs/series3/checkpoints.json) перечислены 35 новых пар с хешами. В архив входят их метаданные. Контрольные варианты A997 и A1500 взяты из первой серии.
+
+[Сводка](../results/series3/summary.csv) · [Отдельные запуски](../results/series3/by-seed.csv) · [Разности](../results/series3/effects.csv) · [Риск завершения](../results/series3/hazard.csv) · [Графики](../figures/series3/) · [Выбранные абляции](../results/final/ablations.csv)

@@ -1,32 +1,36 @@
-# Architecture and training boundaries
+# Архитектура и обучение
 
-## Pixels and the selected tokenizer
+## Токенизатор
 
-[train.Tokenizer](../train.py) takes uint8 RGB frames of shape 63 × 63 × 3. It splits the image into 9 × 9 tiles of 7 × 7 pixels, projects 147 inputs through widths 64 and 128, and mixes tiles with six transformer blocks. A stride-two convolution and four residual blocks produce 4 × 4 tokens with 32 channels each. The RGB decoder mirrors this layout.
+[Энкодер](../dreamerv4/world_model/train.py) принимает RGB-кадр 63 × 63 × 3 в формате uint8. Он делит изображение на сетку 9 × 9 из фрагментов 7 × 7. Каждый фрагмент содержит 147 значений. Первый линейный слой сжимает 147 значений до 64, второй расширяет представление до 128 признаков. Шесть блоков трансформера обмениваются информацией между фрагментами. Свёртка с шагом 2 и четыре остаточных блока формируют сетку 4 × 4 из 32-мерных векторов.
 
-[train_tokenizer_hud.py](../train_tokenizer_hud.py) initializes a fresh tokenizer with seed 0. The assignment's `joint_aux` run uses the original clean, masked and noisy RGB reconstruction objective plus 0.001 times a 16-slot categorical cross-entropy on the clean subset. The auxiliary head, initialized with seed 1, reads 512 latent features through RMSNorm and a 256-unit hidden layer. Classes are exact training RGB patches. The head is discarded for inference.
+В [обучении токенизатора](../dreamerv4/world_model/train_tokenizer_hud.py) для варианта `joint_aux` использованы чистые, частично скрытые и зашумлённые кадры. К ошибке восстановления добавлена кросс-энтропия с весом 0,001 для 16 ячеек интерфейса на чистых кадрах. Дополнительная сеть получает 512 признаков и содержит RMSNorm и скрытый слой из 256 нейронов. Категории соответствуют точным образцам RGB из обучающих данных. После обучения эта сеть больше не используется.
 
-[decoder_probe.py](../decoder_probe.py) starts from that tokenizer and updates only `dec`, `tile` and `bias` on the bottom 14 rows. The [assembled tokenizer](../original_ft_tokenizer.py) retains the joint encoder and original map decoder for rows 0–48. The fine-tuned decoder supplies rows 49–62. Both share one 32-channel transform. Raw caches precede normalization. The final model fits population statistics over 8,004,000 positions per channel on all 250 streams.
+[Дообучение декодера](../dreamerv4/world_model/decoder_probe.py) меняет только `dec`, `tile` и `bias` для нижних 14 строк. [Итоговый токенизатор](../dreamerv4/world_model/original_ft_tokenizer.py) берёт верхние 49 строк у исходного декодера и нижние 14 у дообученного. У обеих ветвей один энкодер. Кэш хранит векторы до нормализации. Для каждого канала статистики рассчитаны по 8 004 000 позициям из 250 потоков.
 
-## Dynamics and reward
+## Динамика и награда
 
-[WorldModel](../train.py) projects 16 tokens per frame to width 256. Six blocks with eight heads mix spatial information and attend causally across a 32-frame window. Inputs include spatial and temporal positions, the incoming action embedding (17 actions), a noise-level embedding and a step-size signal. Flow matching predicts clean latents. A shortcut objective periodically compares one step with two half steps. Generation uses eight Euler steps. [kernels.py](../kernels.py) contains the GPU kernels.
+[Модель мира](../dreamerv4/world_model/train.py) переводит 16 векторов кадра в пространство размерности 256. В каждом из шести блоков восемь голов внимания. Пространственное внимание связывает позиции кадра, временное использует только текущие и предыдущие позиции окна из 32 кадров. Модель учитывает положение в пространстве и времени, одно из 17 действий, уровень сигнала и размер шага.
 
-The frame summary is the mean over the 16 normalized token features. The inherited reward MLP maps 256 → 256 → 255 logits over symlog bins from −20 to 20. Decoding applies symexp to the expected bin value. The done MLP takes the summary and the chosen action embedding, 512 → 256 → 1.
+При обучении методом Flow Matching модель восстанавливает чистое представление по смеси сигнала и шума. Дополнительная функция потерь сопоставляет результат одного шага с двумя полушагами. Генерация следующего состояния занимает восемь шагов Эйлера. [Вычислительные ядра](../dreamerv4/world_model/kernels.py).
 
-`incoming_labels` moves outgoing dataset labels into incoming slots. In `wm_loss`, the validity product masks the new frame at a packed boundary and subsequent frames in the window. There are 688 nonzero reward labels on boundary transitions in the source archive. The mask omits those reward targets. The preceding feature can still train done, with truncations excluded. The frozen backbone retains this limitation. [Separate reward probes](experiments.md) evaluate other readouts.
+По 16 нормализованным векторам кадра вычисляется среднее. Предсказатель награды переводит его через слои 256, 256 и 255 в логиты для равномерной сетки symlog от −20 до 20. К взвешенному среднему значений сетки применяется symexp. Модуль завершения эпизода получает признаки текущего кадра и вектор выбранного действия. Размерности его слоёв равны 512, 256 и 1.
 
-## Behavior cloning
+Функция `incoming_labels` связывает каждый кадр с действием, которое к нему привело. Маска в `wm_loss` исключает из обучения награды кадр на границе эпизодов и оставшуюся часть окна. На границах в исходном архиве встречаются 688 ненулевых наград. Модуль завершения может обучаться по предыдущему состоянию. Усечённые эпизоды в этой функции потерь не учитываются. [Проверки предсказания наград](experiments.md#проверки-bc-и-награды).
 
-[train_bc_frozen.py](../train_bc_frozen.py) shuffles 16,325 non-overlapping episode-bounded windows per epoch. Raw latents are normalized once. At frame t the model receives the previous action, with NOOP at resets. The outgoing action at t is the target. Causal features use signal 0.9 and delta 0. The only trainable module is `PolicyHead`, RMSNorm → Linear(256, 256) → GELU → Linear(256, 17). The loss is categorical negative log-likelihood over valid positions. BC10000 is the last scheduled update.
+## Имитация действий
 
-## Imagination
+[Обучение BC](../dreamerv4/policy/train_bc_frozen.py) использует 16 325 непересекающихся окон за эпоху. Окно не переходит границу эпизода. В момент t модель получает предыдущее действие, а при сбросе NOOP. Целью служит действие, выбранное в момент t. При извлечении признаков уровень сигнала равен 0,9, шаг равен нулю.
 
-[train_imagination.py](../train_imagination.py) loads BC10000 twice into independent actor and prior modules. `context_index` includes each offline outgoing endpoint once with up to 32 history frames. Sampling with replacement shares a context length within each batch while preserving uniform endpoint marginals. The [sampling variants](../improvements_train.py) change this distribution or add value-only updates.
+Обучается только `PolicyHead`. После RMSNorm и линейного слоя 256 × 256 применяются GELU и проекция на 17 действий. Минимизируется среднее отрицательное логарифмическое правдоподобие на действительных позициях. BC10000 соответствует последнему из 10 000 обновлений.
 
-1. Sample an action at temperature 1 from the actor. Sample done from the inherited pre-transition hazard.
-2. Generate the next latent with [evaluate_reward_long.imagine](../evaluate_reward_long.py). Decode reward on the next summary, including the terminal transition. Later padding contributes zero.
-3. `ValueHead` uses RMSNorm, a 256-unit GELU layer and 255 initially zero output logits. It learns two-hot targets by cross-entropy. The implementation uses next-state indexing, with continuation c equal to zero on termination.
+## Обучение в воображении
+
+[Основной скрипт](../dreamerv4/policy/train_imagination.py) создаёт две копии BC10000. Первая задаёт начальную политику, вторая остаётся неизменной для расчёта KL. При равномерном выборе каждый допустимый переход датасета имеет одинаковую вероятность стать началом продолжения. Длина истории в одном пакете общая. [Первая серия](../experiments/sampling/improvements_train.py) также проверяет другие способы выбора контекстов и предварительное обучение критика.
+
+1. Политика выбирает действие с температурой 1. Модель предсказывает вероятность завершения по текущему состоянию и действию. Случайное испытание Бернулли определяет, будет ли переход последним.
+2. [Генератор](../dreamerv4/reward/evaluate_reward_long.py) создаёт следующее состояние. Награда вычисляется по его признакам, в том числе для последнего перехода. После завершения вклад оставшихся позиций равен нулю.
+3. Критик `ValueHead` с RMSNorm, скрытым слоем из 256 нейронов и GELU выдаёт 255 логитов. Начальные логиты нулевые. Целевой λ-возврат кодируется весами двух соседних точек сетки. Для обучения используется кросс-энтропия.
 
 ```text
 G_H = V(s_H)
@@ -36,10 +40,12 @@ L_actor = 0.5 mean_{A<0}(log π) − 0.5 mean_{A≥0}(log π)
           + 0.3 mean_active KL(π || π_BC)
 ```
 
-Only active transitions enter either group. An empty group contributes zero. The [H16 protocol](../configs/imagination/h16-1000.json) sets γ = 0.997, λ = 0.95, batch 16 and horizon 16. Adam learning rates are 3e-5 for the actor and 3e-4 for value, with global gradient norm clipping at 1. Both gradients use the same pre-update rollout. Features, prior probabilities, targets and advantages are detached. Explicit optimization barriers preserve BF16 layer boundaries.
+В формулах c равно нулю при завершении эпизода. PMPO отдельно усредняет логарифмы вероятностей для действий с отрицательным и неотрицательным преимуществом. Пустая группа даёт нулевой вклад. Для KL используются все активные переходы.
 
-The adaptation uses TinyWMCraft summaries in place of dedicated agent tokens, a one-step BC prior, sampled termination and a short imagination horizon. The tokenizer, dynamics, normalization, reward, done and prior stay frozen. Native evaluation encodes real observations and uses each policy's own action history.
+[Настройки H16](../configs/imagination/h16-1000.json) задают γ = 0,997, λ = 0,95, размер пакета 16 и горизонт 16. Скорость обучения Adam равна 0,00003 для политики и 0,0003 для критика. Норма градиента ограничена единицей. Обе сети используют одну траекторию до обновления весов. Градиенты через признаки, исходную политику, целевые значения и преимущества отключены.
 
-### Connection to DreamerV4
+## Связь с DreamerV4
 
-[Section 3.3, equations 10–11](https://arxiv.org/pdf/2509.24527v1#page=7) motivates the frozen prior, one continuation per sampled context, two-hot critic and sign-balanced PMPO with KL from actor to prior. Equation 10 in v1 prints the current value in the mixture. Here reward is indexed by the outgoing action, so the one-step target at λ = 0 uses the **next** value, as tested in [the numerical contracts](../test_imagination.py). The shared frame summary and one-step predictors reuse the existing backbone without adding agent tokens or joint multi-step fine-tuning. The 16-step rollout bounds generation cost. The critic supplies a tail estimate and sampled termination excludes later rewards. These choices do not establish that the tail estimate is accurate.
+Из [раздела 3.3 статьи](https://arxiv.org/pdf/2509.24527v1#page=7) взяты фиксированная опорная политика, одно продолжение на контекст, критик с двухточечными целями и PMPO со штрафом KL от текущей политики к BC. В формуле 10 версии v1 записано текущее значение. В проекте награда индексируется по исходящему действию, поэтому при λ = 0 используется ценность следующего состояния. Это проверяет [тест индексации](../tests/test_imagination.py).
+
+Агент использует средние признаки кадра без отдельных токенов агента. Токенизатор, динамика, нормализация и модули награды и завершения остаются фиксированными. Горизонт в 16 шагов ограничивает стоимость генерации. Для живых траекторий критик оценивает оставшуюся награду за пределами горизонта. Точность этой оценки проверяется отдельно.

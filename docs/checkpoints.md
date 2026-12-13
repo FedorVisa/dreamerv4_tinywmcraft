@@ -1,57 +1,75 @@
-# Checkpoints
+# Веса моделей
 
-## Install a delivery bundle
+Для повторения финальной оценки достаточно скачать **[weights-final.zip](https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/download/v1.0.0/weights-final.zip)**. Если нужны и ранние эксперименты, выберите полный архив. В нём уже есть все финальные веса.
 
-The full submission archive (`mini-dreamerv4-full.zip`) already contains the local weights. Extract it and enter `mini-dreamerv4/`. For a Git checkout or `mini-dreamerv4-source.zip`, obtain **one** companion archive from the sender. Extract it from the project root, alongside `README.md`. Both archives begin with `checkpoints/local/runs/`. Do not add a directory named after the ZIP. Verify the archive against the sender's SHA256SUMS.txt before extraction.
-
-| Companion | Files | Use |
+| Архив из [релиза v1.0.0](https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/tag/v1.0.0) | Размер | Содержимое |
 |---|---:|---|
-| `weights-final.zip` | 12 | Final native evaluation and forecasts |
-| `weights-all.zip` | 80 | Includes the final 12 and development checkpoints listed below |
+| [weights-final.zip](https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/download/v1.0.0/weights-final.zip) | 69,7 МБ | 12 файлов. Модель мира, BC10000 и пять пар «политика и критик» |
+| [weights-all.zip](https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/download/v1.0.0/weights-all.zip) | 123,7 МБ | 80 файлов. Финальные веса, BC3000, пилотные модели и первая серия |
+
+## Установка
+
+После клонирования репозитория откройте его корень в Linux или WSL. Следующие команды скачивают один архив и [файл контрольных сумм](https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/download/v1.0.0/SHA256SUMS.txt). Для полного набора в первой строке замените `final` на `all`.
 
 ```bash
-# Example for a source checkout with the companion in its parent directory
-unzip ../weights-final.zip
-python checkpoints.py --group final --restore
+group=final
+url=https://github.com/FedorVisa/dreamerv4_tinywmcraft/releases/download/v1.0.0
+archive="weights-$group.zip"
+curl -fL "$url/$archive" -o "$archive" &&
+curl -fL "$url/SHA256SUMS.txt" -o weights.sha256 &&
+grep -F "  $archive" weights.sha256 | sha256sum -c - &&
+unzip -n "$archive"
 ```
 
-For the larger archive, substitute `weights-all.zip` and restore with `python checkpoints.py --group all --restore`. Use a fresh project root for training. A release can attach these archives and their checksum list without committing any weights. The metadata sidecars are included with the source.
+Если архив уже скачан через браузер, распакуйте его рядом с `README.md`. Не добавляйте внешнюю папку с названием архива. Проверьте путь к модели мира.
 
-## Inventory
+```text
+checkpoints/local/runs/original-ft-full-seed0/model.npz
+```
 
-The [machine-readable manifest](../checkpoints/manifest.json) records 85 artifacts. Each entry gives the training stage, seed, update count, initialization, compatible architecture, configuration, file size, SHA-256 and runtime path. A null group identifies an intermediate or optional head that must be regenerated. The assembled raw tokenizer has no separate training seed.
+В полном комплекте для локальной сдачи файлы уже распакованы. В клоне Git и в архиве исходников GitHub весов нет.
 
-The local bundle contains 80 NPZ files (161,604,074 bytes) under `checkpoints/local/runs/`. It is ignored by Git. There is no public weight download. For distribution, preserve that directory layout in a separate release or explicitly opt the selected weights into Git LFS. Include the manifest and matching configuration files.
-
-| Cumulative group | Contents |
-|---|---|
-| `world` | OriginalFT full250 model with tokenizer, normalization, dynamics, reward and done |
-| `bc` | Adds BC10000 |
-| `pilots` | Adds H16-500, H8-1000 and H16-1000 actor/value pairs and the distinct H16 rerun actor at 500 |
-| `series` | Adds 35 pairs required by Series 2, covering all five seeds and A500, A, B, C, D, A1500 and B1500 |
-| `all` | Adds BC3000 for the early native comparison |
+**Для финальной оценки** выполните команду из корня проекта.
 
 ```bash
-python checkpoints.py
-python checkpoints.py --group pilots --restore
+python -m tools.checkpoints --group final --restore
 ```
 
-The first command verifies the local files and 44 metadata sidecars. The second copies the requested subset to `runs/`, rechecks hashes and refuses incompatible destinations. No network or JAX is needed. The default group is `all`. Use the first command with `--group world` to check a partial bundle. The archive is separate from fresh training outputs.
+**Для всех доступных экспериментов** после распаковки полного архива выполните другую команду.
 
-| Main file | SHA-256 |
+```bash
+python -m tools.checkpoints --group all --restore
+```
+
+Скрипт на Python 3.12 сверяет размеры и SHA-256, копирует файлы из `checkpoints/local/runs/` в `runs/` и повторно проверяет копии. Метаданные он берёт из репозитория. При совпадении имён и разных контрольных суммах скрипт останавливается без перезаписи. Для проверки без копирования уберите `--restore`. Интернет, JAX и GPU для этой команды не требуются.
+
+Дальше можно [запустить оценку](reproduction.md#финальная-оценка). Для нового обучения используйте отдельную чистую копию проекта.
+
+## Как выбрать подмножество
+
+Флаг `--group` задаёт набор. Группа `final` использует [отдельный список](../checkpoints/final.json). Остальные группы в таблице включают все предыдущие строки.
+
+| Группа | Какие веса добавляет |
 |---|---|
-| `runs/original-ft-full-seed0/model.npz` | `eb4b3e956cd54e701c8f2ff21eeb0e4dba367fbf726675b40b30fe6bac8b06d9` |
-| `runs/bc-frozen-original-ft-full-seed0-10000/policy.npz` | `8eb20df33f5ebb7dcff7a32ac1d8810ddddfbeabf73d82b1a849db6ceb4ce271` |
+| `world` | OriginalFT на 250 потоках с токенизатором, нормализацией, динамикой, предсказанием награды и конца эпизода |
+| `bc` | Политику BC10000 |
+| `pilots` | Пары политики и критика H16-500, H8-1000, H16-1000 и отдельную политику повторного запуска H16 на шаге 500 |
+| `series` | 35 пар первой серии для [второй серии](../configs/signal/protocol.json), по пять запусков A500, A, B, C, D, A1500 и B1500 |
+| `all` | BC3000 для раннего сравнения. Эта группа выбрана по умолчанию |
 
-## Loading
+В [общем манифесте](../checkpoints/manifest.json) 85 записей о весах. Для каждой указаны этап, инициализация, архитектура, конфигурация, число обновлений, размер, путь и SHA-256. У пяти промежуточных моделей группа равна `null`. Их можно получить при повторном обучении. Полный набор включает 80 NPZ общим объёмом 161 604 074 байта и использует 44 файла метаданных из репозитория.
 
-NPZ files contain ordered `arr_N` leaves and a JSON `meta` scalar. Some heads also retain `optimizer_N` leaves as part of the original file. The loader reconstructs the Flax NNX tree. Model and head files must come from the same backbone. Preserve exact plan bytes for protocol hashes. Use the following in the GPU environment after restoring `pilots`.
+[Модели третьей серии](../configs/series3/checkpoints.json) описаны отдельно. Эти 35 дополнительных пар в релиз не входят. Для финальной игры они не нужны. Архивы предназначены для оценки. Для продолжения прерванного обучения нужны промежуточные состояния оптимизатора из каталога самого запуска.
+
+## Загрузка в Python
+
+После восстановления `pilots` или `all` можно загрузить модель, BC и пилотный H16. В NPZ параметры записаны как `arr_N`, метаданные хранятся в поле `meta`. Проверка хеша защищает от смешивания весов разных моделей мира.
 
 ```python
 from pathlib import Path
-import train
-import train_bc_frozen as bc
-from train_imagination import load_value
+from dreamerv4.world_model import train
+from dreamerv4.policy import train_bc_frozen as bc
+from dreamerv4.policy.train_imagination import load_value
 
 path = Path("runs/original-ft-full-seed0/model.npz")
 model = train.load_model(path)
@@ -63,18 +81,10 @@ critic, metadata = load_value(run / "value.npz")
 assert metadata["backbone_sha256"] == backbone
 ```
 
-Series directories are keyed by actor updates. C and D at 1,000 actor updates have 1,500 critic updates. The [Series 2 weight list](../configs/signal/protocol.json) ties each pair to the exact Series 1 run. Earlier periodic snapshots, warmup boundaries and full optimizer histories are excluded. The release supports inference and the Series 2 evaluation route. Resuming interrupted Series 1 training requires the original training output tree produced by a new run.
+## Что используется в финальном сравнении
 
-## Final-only restoration
+- `runs/original-ft-full-seed0/model.npz` содержит общую модель мира.
+- `runs/bc-frozen-original-ft-full-seed0-10000/policy.npz` содержит базовую политику.
+- `runs/imagination-improvements-20261212-v1/train/<seed>/A/1000/` содержит `policy.npz` и `value.npz` для каждого из пяти запусков с 6121201 по 6121205. При игре выбор действий зависит от политики. Критик загружается для проверки целостности.
 
-The [final manifest](../checkpoints/final.json) selects 12 NPZ files from the original manifest. Place each file at `checkpoints/local/<path>` where `path` includes the leading `runs/`. The restore command checks sizes and SHA-256, rejects existing conflicts, and copies a small [pilot plan](../configs/imagination/h16-1000.json) used during imports.
-
-```bash
-python checkpoints.py --group final --restore
-```
-
-- `runs/original-ft-full-seed0/model.npz` contains the tokenizer, dynamics, reward and termination weights.
-- `runs/bc-frozen-original-ft-full-seed0-10000/policy.npz` supplies the common BC.
-- `runs/imagination-improvements-20261212-v1/train/<seed>/A/1000/{policy,value}.npz` supplies five pairs, seeds 6121201 through 6121205. Value weights are loaded for integrity checks only. The restore check covers the original optimizer bytes as well.
-
-The [training protocol](../configs/sampling/protocol.json) links the BC and WM hashes to the head metadata. [Series 3 metadata](../configs/series3/checkpoints.json) identifies 35 additional pairs from the diagnostic archive. Those files are outside both release bundles. No Series 3 weight enters final inference.
+Метаданные связывают эти файлы с [планом обучения](../configs/sampling/protocol.json). В названиях каталогов указано число обновлений политики. В вариантах C и D на 1 000 обновлений политики приходится 1 500 обновлений критика.
