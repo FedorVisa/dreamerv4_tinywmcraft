@@ -9,7 +9,7 @@
 [![Первые восемь секунд на одной карте. Слева случайные действия, в центре имитация, справа имитация с последующим обучением внутри модели мира.](videos/previews/policies.gif)](videos/final/matched.mp4)
 
 <p align="center">
-  <a href="videos/final/matched.mp4"><strong>▶ Сравнить полные эпизоды</strong></a> ·
+  <a href="videos/final/matched.mp4"><strong>Сравнить полные эпизоды</strong></a> ·
   <a href="videos/final/Random-real.mp4">Случайная политика</a> ·
   <a href="videos/final/BC10000-real.mp4">BC</a> ·
   <a href="videos/final/A997-6121201-real.mp4">BC + PMPO</a>
@@ -84,8 +84,8 @@
 [![Восемь секунд игры агента A997 и два продолжения из одного начального кадра внутри модели мира](videos/previews/prediction.gif)](videos/README.md)
 
 <p align="center">
-  <a href="videos/final/A997-6121201-open.mp4">▶ Повтор действий</a> ·
-  <a href="videos/final/A997-6121201-closed.mp4">▶ Самостоятельный выбор</a> ·
+  <a href="videos/final/A997-6121201-open.mp4">Повтор действий</a> ·
+  <a href="videos/final/A997-6121201-closed.mp4">Самостоятельный выбор</a> ·
   <a href="videos/README.md">Все записи</a>
 </p>
 
